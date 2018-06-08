@@ -3,13 +3,13 @@
 - [[White Paper|A-Brief-History-of-MinbleWimble-White-Paper]]
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [[Introduction|Introduction]] 
+    - [IntroductionIntroduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [Releases](https://github.com/mimblewimble/grin/releases)
 - [[How to use grin|How-to-use-grin]]
 - [[Hacking and contributing|Hacking-and-contributing]]
 - [[Test Network|Test-Network]]
 - [[FAQs|FAQ]]
-- [[Code of Conduct|CODE_OF_CONDUCT]]
+- [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
 
 **R&D**
 
@@ -27,32 +27,17 @@
 - [[Monetary Policy|Monetary-Policy]]
 - [[No this, no that|No-this,-no-that]]
 - [Mining](https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152)
-- [[Licensing|LICENSE]]
+- [Licensing](https://github.com/mimblewimble/docs/blob/master/LICENSE)
 
 **Grin Technologies**
-- [[Merkle Mountain Range|mmr]]
-- [[Transaction|transaction]]
-- [[Block and Block Header]]
-- [[Range Proof|rangeproofs]]
-- [[Output Lock Heights|coinbase_maturity]]
-- [[Atomic Swaps|contractideas]]
-- [[Smart Contract|contracts]]
-- [[Chain Sync|chain_sync]]
-- [[Block Fast Sync|fast-sync]]
-- [[More about Sync|blocks_and_headers]]
-- [[State and Storage|state]]
-- [[Pruning Chain Data|pruning]]
-- [[Wallet|wallet]]
-- [[Wallet Design|design]]
-- [[Dandelion in Grin|dandelion]]
-- [[Dandelion Simulation|simulation]]
+- [[Table Of Contents|Table-Of-Contents]]
 
 **Grin Researches**
 - [[MimbleWimble/Grin vs ZCash|Grin-and-MimbleWimble-vs-ZCash]]
 - [[Debated possible attacks|Debated-possible-attacks]]
 
 **Proof Of Work**
-- [[Proof Of Work|pow]]
+- [Proof Of Workpow](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 
 **Misc**
