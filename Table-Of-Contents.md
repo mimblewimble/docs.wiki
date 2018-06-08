@@ -1,10 +1,5 @@
 **Draft**
 
-This is a first attempt at a table of content for a more exhaustive technical
-documentation of Grin (we'd call it a white paper if we had to do an ICO).
-This should get progressively filled up, until we're ready to advertize it
-more widely.
-
 * What is Grin?
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 * Cryptographic Primitives
