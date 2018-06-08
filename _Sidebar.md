@@ -3,19 +3,19 @@
 - [[White Paper|A-Brief-History-of-MinbleWimble-White-Paper]]
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [IntroductionIntroduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
+    - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [Releases](https://github.com/mimblewimble/grin/releases)
 - [[How to use grin|How-to-use-grin]]
 - [[Hacking and contributing|Hacking-and-contributing]]
-- [[Test Network|Test-Network]]
+- [Test Network](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
 - [[FAQs|FAQ]]
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
 
 **R&D**
 
-- [[Building|Building]]
-- [[Code Structure|Code-Structure]]
-- [[Contributing Guide|Contributing-Guide]]
+- [Building](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
+- [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
+- [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [[Design discussions|Design-discussions]]
 - [[Build & run automation|Testnet1---build-and-run-automation]]
 - [[Troubleshooting|Troubleshooting]]
@@ -37,7 +37,7 @@
 - [[Debated possible attacks|Debated-possible-attacks]]
 
 **Proof Of Work**
-- [Proof Of Workpow](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
+- [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 
 **Misc**
