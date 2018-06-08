@@ -22,7 +22,7 @@ Grin is still an infant, much is left to be done and [contributions](CONTRIBUTIN
 
 ## Contributing
 
-To get involved, read our [[contributing docs|Contributing-Guide]].
+To get involved, read our [contributing docs](https://github.com/mimblewimble/docs/wiki/Hacking-and-contributing).
 
 Find us:
 
