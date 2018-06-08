@@ -33,7 +33,7 @@
 - [[Table Of Contents|Table-Of-Contents]]
 
 **Grin Researches**
-- [[MimbleWimble/Grin vs ZCash|Grin-and-MimbleWimble-vs-ZCash]]
+- [MimbleWimble/Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Debated possible attacks|Debated-possible-attacks]]
 
 **Proof Of Work**
