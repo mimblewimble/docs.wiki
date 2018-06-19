@@ -33,4 +33,4 @@ A list of resources to learn more about Mimblewimble/Grin.
 ## Other
 - [Coinjoin](https://bitcointalk.org/?topic=279249)
 - [Introduction to Elliptic Curve Cryptography](http://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/)
-- [Andrew Poelstra's directory of wizadry](https://download.wpsoftware.net/bitcoin/wizardry/)
+- [Andrew Poelstra's wizardry directory](https://download.wpsoftware.net/bitcoin/wizardry/)
