@@ -42,3 +42,17 @@ Big and/or user-visible changes in Testnet3 are:
  - sync: show progress more clearly
  - Wallet: improved robustness and cleanliness
  - optimizations
+
+## Future directions
+
+_Will grin get/make use of..._
+
+Instead of using any of these:
+
+ - DLC (Discreet Log Contracts)?
+ - MAST (Merkleized Abstract Syntax Trees?
+
+...we'll use Scripless Scripts on top of Schnorr aggregated signatures which is the faster and more compatible choice for a MimbleWimble protocol/chain.
+
+ - Vaults?
+   - Presumably yes. This would make grin wallets less attractive to steal, since if the theft is detected, the stolen coins can be "destroyed".
