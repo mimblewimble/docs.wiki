@@ -4,7 +4,7 @@
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
-- [Releases](https://github.com/mimblewimble/grin/releases)
+- [[Release history|Release-history]]
 - [[How to use grin|How-to-use-grin]]
 - [[Hacking and contributing|Hacking-and-contributing]]
 - [Test Network](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
