@@ -15,17 +15,31 @@ https://github.com/mimblewimble/grin/issues/750
 [Development completed](https://github.com/mimblewimble/grin/milestone/3?closed=1)
 Testnet2 is the [current release](https://github.com/mimblewimble/grin/releases).
 Big and/or user-visible changes in Testnet3 are:
- - Schnorr signatures
  - Bulletproofs
- - Fast-sync
- - Text-based user interface
+ - Block explorers
+ - Compact blocks
+ - Cumulative difficulty from required difficulty rather than block PoW difficulty, to avoid deep reorgs
+ - Dandelion protocol, improving transaction privacy
+ - Difficulty adjustment, to ensure Testnet2 launches with a high difficulty to avoid creating a multiple empty blocks instantly at launch
+ - Fast/abridged sync with zipped txhashsets
+ - Header-first sync
  - Merkle proofs
+ - Peer banning
+ - Rate limiting improved, hardening against DoS attacks
+ - Schnorr aggregated signatures
+ - Text-based user interface
 
 Testnet2 testing will soon be closed.
 
 ## Testnet3 (2018)
 Big and/or user-visible changes in Testnet3 are:
- - UTXO bitmaps
- - wallet API
- - initial browser based wallet
+ - mining pools
+ - Use PoW hash as block ID
+ - UTXO bitmaps, an optimization that saves both space and time
+ - wallet: API and browser based wallet
  - (and what more?)
+[Waiting to be implemented](https://github.com/mimblewimble/grin/milestone/5):
+ - PoW: allow various Cuckoo sizes
+ - sync: show progress more clearly
+ - Wallet: improved robustness and cleanliness
+ - optimizations
