@@ -24,7 +24,7 @@ Use cases:
  - Send some of the mined coins to Roe (who in turn brings bottled drinks that the gym then can sell to its customers)
 - Accept payments for drinks in grin, with the web wallet emitting different sounds for different incoming transactions (Example: "cheers!" for each incoming drink payment, or "eet smakelijk" for sandwich payments), making it possible for Sym to both work with customers and keep an eye and ear on the almost automated snacks bar side-business.
 
-## Pat the internet café owner
+## Pat the internet café attendant somewhere in Asia
 - The cafe's computers, when idle, run a "screen saver" that activates the grin-goldminer, ensuring the investment in good gaming computers is never cooling down too much. The café customers like it warm and toasty. 
 - Whether not trusting its multiple ISP uplinks or wanting to save on bandwidth, the café maintains its own local mining pool. That pool connects to 4 full grin nodes on different continents, making sure that even the worst possible internet weather and cut under-sea cables can't interrupt the continuous flow of grin blocks.
 
