@@ -6,7 +6,6 @@
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[Release history|Release-history]]
 - [[How to use grin|How-to-use-grin]]
-- [[Hacking and contributing|Hacking-and-contributing]]
 - [Test Network](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
 - [[FAQs|FAQ]]
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
@@ -17,9 +16,10 @@
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [[Design discussions|Design-discussions]]
+- [[Hacking and contributing|Hacking-and-contributing]]
 - [[Build & run automation|Testnet1---build-and-run-automation]]
 - [[Troubleshooting|Troubleshooting]]
-- [Roadmap]()
+- [Roadmap](https://github.com/mimblewimble/grin/milestones)
 
 **[[Community projects|Community-projects]]**
 
