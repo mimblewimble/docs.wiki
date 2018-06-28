@@ -19,6 +19,7 @@ Big and/or user-visible changes in Testnet3 are:
  - Bulletproofs
  - Fast-sync
  - Text-based user interface
+ - Merkle proofs
 
 Testnet2 testing will soon be closed.
 
