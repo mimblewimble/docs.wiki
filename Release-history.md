@@ -9,7 +9,6 @@ The Mimblewimble protocol or idea was dropped in an IRC chat as a text document 
 
 ## Testnet1 (2017)
 [Completed](https://github.com/mimblewimble/grin/milestone/2?closed=1)
-https://github.com/mimblewimble/grin/issues/750
 
 ## Testnet2 (2018)
 [Development completed](https://github.com/mimblewimble/grin/milestone/3?closed=1)
