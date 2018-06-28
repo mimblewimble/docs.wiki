@@ -8,6 +8,10 @@ The now modern on-boarding screens/animations that just take seconds to click th
 
 For users, the nicest option is to just pick out the software and start using it.
 
+Then, the best guide is perhaps one that follows the user and suggests what the user can do next, without forcing the user to do anything special.
+
+`git` is an example of a hard-to-understand blockchain-ish transaction-ish application that gives its users small hints on correcting user mistakes and getting good configuration settings where good defaults are not an option.
+
 # How will the first non-crypto fans be able to use grin?
 
 ## Sym the gym coach
