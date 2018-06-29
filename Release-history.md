@@ -45,6 +45,14 @@ Big and/or user-visible changes in Testnet3 are:
 
 ## Future directions
 
+See https://www.grin-forum.org/t/much-of-the-technology-behind-grin/127 for a baseline from around Testnet 1.
+
+Grin already has time-locked transactions (even with switch commitments and that stuff ripped out?) so maybe no need to look more at Nargle's private locktimed transactions construction? https://lists.launchpad.net/mimblewimble/msg00426.html
+
+Maybe use Reverse transactions creation.
+
+Light / hot wallet that makes use of http://grinbox.io/ and grin explorers to work on/offline and be maximally aware of current best known chain even right after coming back from being hibernated and offline.
+
 _Will grin get/make use of..._
 
 Instead of using any of these:
@@ -54,6 +62,9 @@ Instead of using any of these:
  - graftroot / taproot?
 
 ...we'll use Scripless Scripts on top of Schnorr aggregated signatures which is faster and more or less only real option for a MimbleWimble protocol/chain.
+
+ - Certifiable / provable transactions?
+   - Gameplan by @tromp here: https://lists.launchpad.net/mimblewimble/msg00091.html
 
  - Vaults?
    - Hopefully yes. This would make grin wallets less attractive to steal, since if the theft is detected, the stolen coins can be "destroyed".
