@@ -50,9 +50,13 @@ _Will grin get/make use of..._
 Instead of using any of these:
 
  - DLC (Discreet Log Contracts)?
- - MAST (Merkleized Abstract Syntax Trees?
+ - MAST (Merkleized Abstract Syntax Trees)?
+ - graftroot / taproot?
 
-...we'll use Scripless Scripts on top of Schnorr aggregated signatures which is the faster and more compatible choice for a MimbleWimble protocol/chain.
+...we'll use Scripless Scripts on top of Schnorr aggregated signatures which is faster and more or less only real option for a MimbleWimble protocol/chain.
 
  - Vaults?
-   - Presumably yes. This would make grin wallets less attractive to steal, since if the theft is detected, the stolen coins can be "destroyed".
+   - Hopefully yes. This would make grin wallets less attractive to steal, since if the theft is detected, the stolen coins can be "destroyed".
+
+ - Switch contracts that are not consuming any space and are not cryptographically vulnerable?
+   - Initially no, unless it becomes necessary. Something like [Tim Ruffing's suggestion](https://lists.launchpad.net/mimblewimble/msg00479.html) would be possible to add later. Making it easier for people to add and read back out data in the chain would also mean that people "can store" things in the chain, forever, and nobody can censor anything out. Legally that might be problemtic, with GDPR (the EU privacy law) etc.
