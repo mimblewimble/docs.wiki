@@ -4,7 +4,7 @@ _(pls check them out and help keeping this updated)_
  * grin go implementation https://github.com/dblokhin/gringo
  * [grinMW](https://twitter.com/grinMW) News tracking: Twitter bot that scrapes headlines, mailing list, github commits, forum and reddit posts related to MW by @0xb100d
  * [Installation Script](https://github.com/BloddyBaron/Vault712) by BloddyBaron
- * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co and grinpool.us
+ * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co (@grinpool) and grinpool.us (@bladedoyle)
 
 
 # Explorers and Status Pages
