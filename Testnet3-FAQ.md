@@ -77,4 +77,5 @@ gps = 42 * (diff/scale) / 60
 As an example, let's assume:
 * Everyone is mining cuckoo30;
 * Current network difficulty is 241;
+
 Then, the network GPS is 42 * 241/29 / 60 ~5.82.
