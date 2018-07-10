@@ -38,22 +38,19 @@ Not yet, but you can always run multiple instances. :)
 GPU will beat CPU in general.
 
 ### What's a valid Cuckoo Cycle PoW solution?
-A single 42-cycle in a graph, i.e. a cycle of length 42. This is called a share.
+A single 42-cycle in a graph of at least 2^30 nodes, i.e. a cycle of length 42. This is called a share.
 
 ### What’s the difference between a finding a share and finding a block?
-If you have found a share it just means that you're contributing to finding a block. To find an actual block your share also has to be of a certain minimum graph size.
+If you have found a share it just means that you're contributing to finding a block. To find an actual block your share difficulty has to match at least the network difficulty. The difficulty of your share is scaled with the size of the graph.
 
-### A certain graph size?
-Yes, measured as the number of nodes of the graph you find that single 42-cycle in. Think of it as a way to assess how much work was put into finding your solution.
+### The size of the graph?
+Yes, measured as the number of nodes of the graph you find that single 42-cycle in. The lowest number of nodes that is allowed is 2^30, which we call cuckoo30. Graphs with higher amount of nodes in them require more memory to solve, which is why we scale the difficulty with the the size. For cuckooN the scaling factor is given by 2^(N-30)*(N-1). This means cuckoo30 solutions are scaled by 29, cuckoo31 by 60, cuckoo32 by 124 etc.
 
-### What’s the minimum size threshold in order for my share to be accepted as a valid block?
-The size threshold is dynamic, and depends on the size of the shares submitted by other miners. When Testnet3 launched, the minimum size level was set to Cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted.
-
-### "Cuckoo30"?
-Defined as a 42-cycle graph solution in a graph the size of 2^30-nodes. 
+### What’s the minimum graph size in order for my share to be accepted as a valid block?
+The minimum size is currently 2^30, or cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted. In the future this threshold might be increased via soft forks.
 
 ### grin-miner tells me “Solution Accepted”, it’s listed as accepted in the grin node, but why have I still not received any block rewards?
-The miner sends any valid cuckoo solution to the grin node. A share will be accepted even if it is of lower size than the current network minimum. A share is not a block.
+The miner sends any valid cuckoo solution to the grin node. A share will be accepted even if it is of lower difficulty than the network difficulty. A share is not a block.
 
 ### I don’t get it, why does grin-miner submit shares to the grin node that are below what's accepted?
 Mining pools will use the amount of shares to estimate your graph rate and thus your payout. 
@@ -63,9 +60,8 @@ Mining pools will use the amount of shares to estimate your graph rate and thus 
 
 ### How is total network GPS derived from network difficulty?
 Let's assume:
-* Current network minimum accepted graph size is Cuckoo30;
+* Everyone is mining cuckoo30;
 * Current network difficulty is 241;
-* Every miner on the network is searching for solutions on graphs of the minimum size;
 
 On average you need to search 42 graphs to find a 42-cycle.
 
@@ -79,6 +75,6 @@ scale = (N-1) * 2^(N-30) for cuckooN cycles.
 
 scale=29 for Cuckoo30, N=30.
 scale=60 for Cuckoo31, N=31.
-scale=256 for Cuckoo32, N=32.
+scale=124 for Cuckoo32, N=32.
 ```
 In our example then, with Cuckoo30 at network difficulty 241, the total GPS of the network is ~5.82.
