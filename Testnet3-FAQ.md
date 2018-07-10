@@ -44,7 +44,7 @@ A single 42-cycle in a graph of at least 2^30 nodes, i.e. a cycle of length 42. 
 If you have found a share it just means that you're contributing to finding a block. To find an actual block your share difficulty has to match at least the network difficulty. The difficulty of your share is scaled with the size of the graph.
 
 ### The size of the graph?
-Yes, measured as the number of nodes of the graph you find that single 42-cycle in. The lowest number of nodes that is allowed is 2^30, which we call cuckoo30. Graphs with higher amount of nodes in them require more memory to solve, which is why we scale the difficulty with the the size. For cuckooN the scaling factor is given by 2^(N-30)*(N-1). This means cuckoo30 solutions are scaled by 29, cuckoo31 by 60, cuckoo32 by 124 etc.
+Yes, measured as the number of nodes of the graph you find that single 42-cycle in. The lowest number of nodes that is allowed is 2^30, which we call cuckoo30. Graphs with more nodes in them require more memory and effort to solve, which is why we scale the difficulty with the size. For cuckooN the scaling factor is given by (N-1)*2^(N-30). This means cuckoo30 solutions are scaled by 29, cuckoo31 by 60, cuckoo32 by 124 etc.
 
 ### What’s the minimum graph size in order for my share to be accepted as a valid block?
 The minimum size is currently 2^30, or cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted. In the future this threshold might be increased via soft forks.
@@ -59,22 +59,22 @@ Mining pools will use the amount of shares to estimate your graph rate and thus 
  That’s 1 Graph Per Second, i.e. trying one random graph in one second to see if it’s a valid solution.
 
 ### How is total network GPS derived from network difficulty?
-Let's assume:
-* Everyone is mining cuckoo30;
-* Current network difficulty is 241;
 
 On average you need to search 42 graphs to find a 42-cycle.
+
+Also on average you need to find diff/scale 42-cycles to solve a block, where
+```
+diff = current network difficulty, and
+scale = (N-1) * 2^(N-30) for cuckooN cycles.
+(e.g. 29 for cuckoo30, 60 for Cuckoo31,  and 124 for Cuckoo32)
+```
+Finally, graphs per second is graphs per block divided by the blocktime in seconds.
 
 Total Network GPS is then
 ```
 gps = 42 * (diff/scale) / 60
-
-where
-diff = current network difficulty;
-scale = (N-1) * 2^(N-30) for cuckooN cycles.
-
-scale=29 for Cuckoo30, N=30.
-scale=60 for Cuckoo31, N=31.
-scale=124 for Cuckoo32, N=32.
 ```
-In our example then, with Cuckoo30 at network difficulty 241, the total GPS of the network is ~5.82.
+As an example, let's assume:
+* Everyone is mining cuckoo30;
+* Current network difficulty is 241;
+Then, the network GPS is 42 * 241/29 / 60 ~5.82.
