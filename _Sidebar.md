@@ -6,7 +6,7 @@
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[Release history|Release-history]]
 - [[How to use grin|How-to-use-grin]]
-- [Test Network](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
+- [Local test network](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
 - [[Testnet3 FAQ|Testnet3-FAQ]]
 - [[Other FAQs|FAQ]]
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
