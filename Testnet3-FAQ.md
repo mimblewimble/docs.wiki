@@ -32,16 +32,16 @@ You need to run both the grin node and grin-miner. Alternatively you can point 
 At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is your best bet.
 
 ### Can I mine with multiple GPUs?
-Not yet, but you can always run multiple instances. :)
+Yes, configure your `grin-miner.toml` with multiple devices.
 
 ### What's best to mine Cuckoo Cycle with, CPU or GPU?
 GPU will beat CPU in general.
 
 ### What's a valid Cuckoo Cycle PoW solution?
-A single 42-cycle in a graph of at least 2^30 nodes, i.e. a cycle of length 42. This is called a share.
+A single 42-cycle in a graph of at least 2^30 nodes, i.e. a cycle of length 42.
 
 ### What’s the difference between a finding a share and finding a block?
-If you have found a share it just means that you're contributing to finding a block. To find an actual block your share difficulty has to match at least the network difficulty. The difficulty of your share is scaled with the size of the graph.
+The network can operate at a fairly high difficulty in order for blocks to be found on average every minute. To allow miners to contribute intermediate work, mining pools accept solutions that hashes at much lower difficulty. This is called a share. On average, a certain number of shares will result in finding a block. So if the network difficulty is `D` and the mining pool difficulty is `d` with `D > d`, on average `D/d` shares will be required for the pool to find a block.
 
 ### The size of the graph?
 Yes, measured as the number of nodes of the graph you find that single 42-cycle in. The lowest number of nodes that is allowed is 2^30, which we call cuckoo30. Graphs with more nodes in them require more memory and effort to solve, which is why we scale the difficulty with the size. For cuckooN the scaling factor is given by (N-1)*2^(N-30). This means cuckoo30 solutions are scaled by 29, cuckoo31 by 60, cuckoo32 by 124 etc.
@@ -50,7 +50,7 @@ Yes, measured as the number of nodes of the graph you find that single 42-cycle 
 The minimum size is currently 2^30, or cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted. In the future this threshold might be increased via soft forks.
 
 ### grin-miner tells me “Solution Accepted”, it’s listed as accepted in the grin node, but why have I still not received any block rewards?
-The miner sends any valid cuckoo solution to the grin node. A share will be accepted even if it is of lower difficulty than the network difficulty. A share is not a block.
+The miner sends any valid cuckoo solution to the grin node. A share will be accepted even if it is of higher difficulty than the network difficulty. A share is not a block.
 
 ### I don’t get it, why does grin-miner submit shares to the grin node that are below what's accepted?
 Mining pools will use the amount of shares to estimate your graph rate and thus your payout. 
