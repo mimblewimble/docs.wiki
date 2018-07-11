@@ -5,6 +5,8 @@ _(pls check them out and help keeping this updated)_
  * [grinMW](https://twitter.com/grinMW) News tracking: Twitter bot that scrapes headlines, mailing list, github commits, forum and reddit posts related to MW by @0xb100d
  * [Installation Script](https://github.com/BloddyBaron/Vault712) by BloddyBaron
  * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co (@grinpool) and grinpool.us (@bladedoyle)
+ * [Regular newsletter](https://grinnews.substack.com/) with in-depth updates from the grin/mimblewimble community. by @lehnberg
+
 
 
 # Explorers and Status Pages
