@@ -14,6 +14,9 @@ When it’s ready.
 
 ## Set up
 
+### Are there binaries?
+Not yet. Eventually, the aim is to provide these for Testnet3.
+
 ### I'm having these compile errors...
 Ensure you meet the requirements and have installed all the dependencies in the [build documentation](https://github.com/mimblewimble/grin/blob/master/doc/build.md). If you still experience issues, ask in the gitter and we can troubleshoot.
 
