@@ -7,15 +7,40 @@ No coins are pre-mined.
 The T3 grins are for testing purposes only, and have no value.
 
 ### Is there a block explorer?  
-All three block explorers are updated to work with Testnet3, see them at https://grinscan.net/, https://grinexplorer.net and http://explorer.lesceller.com.
+All three block explorers are updated to work with Testnet3: https://grinscan.net/, https://grinexplorer.net and http://explorer.lesceller.com.
 
 ### When will Mainnet be launched?
 When it’s ready.
 
+## Set up
+
+### I'm having these compile errors...
+Ensure you meet the requirements and have installed all the dependencies in the [build documentation](https://github.com/mimblewimble/grin/blob/master/doc/build.md). If you still experience issues, ask in the gitter and we can troubleshoot.
+
+### I'm getting these weird node sync errors...
+Ensure you made a clean install for Testnet3 and did not move over config or chain history from your Testnet2 node. If you still experience issues, visit gitter and we might be able to diagnose the issue.
+
+### How can I do some debugging?
+A good place to start is to check the `grin.log` for error messages. Running your node and grin-miner with RUST_BACKTRACE enabled might also help with error messages, i.e.:
+```
+grin$ RUST_BACKTRACE=1 ./target/release/grin
+grin-miner$ RUST_BACKTRACE=1 ./target/release/grin-miner
+```
+
 ## Wallet
 
-### How can I get some grins? Is there a faucet?
-There is no faucet for T3 yet, but there likely will be some provided by the community. Your best bet is to either mine some grins yourself or join the gitter chat and ask someone to send you some grins.
+### What do I need to do in order to be able to receive grins?
+1. Set `api_listen_interface = "0.0.0.0"` in your `grin.toml` configuration file.  
+1. Ensure port 13415 is open on the device that is to receive grins.
+
+### How can I check if the port is open?
+Visit http://canyouseeme.org from your device and follow instructions. 
+
+###  My port is closed, what do I do? 
+Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions.
+
+### My port is open, I've edited my grin.toml file. How can I get some grins? Is there a faucet?
+If you `curl gringod.info`, it will send some grins to the originating IP:13415. Alternatively you can either mine some grins yourself or join the gitter chat and ask someone to send you some to your IP:13415.
 
 ### What is “Immature Coinbase”?  
 After you’ve successfully mined your block, another 1000 blocks need to be found in order for your coinbase to mature. Prior to this occurring, the outputs cannot be spent.
@@ -28,11 +53,17 @@ You need to clone, build, and run [grin-miner](https://github.com/mimblewimble/g
 ### Can I just run grin-miner?
 You need to run both the grin node and grin-miner. Alternatively you can point your miner to someone else’s node (if they’ve made the stratum server publicly available), but this also means that they will receive the block rewards.
 
+### My miner is stuck. I'm getting "missing field job_id" or "Starting miner awaiting first graph time…" message.
+This is a known issue that has been fixed. Please rebuild both grin node and grin-miner from master and try again.
+
 ### Is there a miner that works for Windows?
 At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is your best bet.
 
 ### Can I mine with multiple GPUs?
 Yes, configure your `grin-miner.toml` with multiple devices.
+
+### What's the minimum memory requirement to mine with a GPU?
+6GB at the moment.
 
 ### What's best to mine Cuckoo Cycle with, CPU or GPU?
 GPU will beat CPU in general.
