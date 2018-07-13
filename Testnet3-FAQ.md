@@ -63,7 +63,7 @@ At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is you
 Yes, configure your `grin-miner.toml` with multiple devices.
 
 ### What's the minimum memory requirement to mine with a GPU?
-6GB at the moment.
+GrinGoldMiner has been confirmed to work with 8GB currently. The aim is to bring the minimum requirement down to 4GB prior to Mainnet launch.
 
 ### What's best to mine Cuckoo Cycle with, CPU or GPU?
 GPU will beat CPU in general.
