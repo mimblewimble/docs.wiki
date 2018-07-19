@@ -9,7 +9,6 @@ no deflation
 no trusted setup
 no ring sigs
 no hashcash
-no single-chip asics
 no asic aversion
 no ico
 no premine
