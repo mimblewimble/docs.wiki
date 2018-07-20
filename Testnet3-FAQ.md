@@ -30,6 +30,20 @@ grin$ RUST_BACKTRACE=1 ./target/release/grin
 grin-miner$ RUST_BACKTRACE=1 ./target/release/grin-miner
 ```
 
+## Contributing
+
+### I want to contribute. Where do I begin?
+That's great!
+* The [wiki documentation](https://github.com/mimblewimble/docs/wiki) can always use improvement. Anyone is free to just jump in and edit that directly.
+* We also have more [technical documentation](https://github.com/mimblewimble/grin/tree/master/doc) that is not on the wiki. Here you can’t edit directly, but submit a pull request that is then peer reviewed before merged. A good place to start is to review the technical documentation [table of contents](https://github.com/mimblewimble/grin/blob/master/doc/toc.md) and improve where you can.
+* If you want to get your hands dirty, you’re also free to just submit a PR to any area of the project, the list of [open issues](https://github.com/mimblewimble/grin/issues) is probably a good place to start. Also check that there are not any [open pull requests](https://github.com/mimblewimble/grin/pulls) that conflict to avoid duplication of effort. 
+
+### How can I understand what's currently being worked on?
+* Look at the [open pull requests](https://github.com/mimblewimble/grin/pulls).
+* There is a bi-weekly dev meeting every other Tuesday at 21:00 UTC (on odd-numbered weeks) on the `/dev` channel on Gitter. Feel free to listen in.
+* @yeastplume is publishing a [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
+
+
 ## Wallet
 
 ### What do I need to do in order to be able to receive grins?
@@ -40,13 +54,19 @@ grin-miner$ RUST_BACKTRACE=1 ./target/release/grin-miner
 Visit http://canyouseeme.org from your device and follow instructions. 
 
 ###  My port is closed, what do I do? 
-Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions.
+Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions. Some have also had success setting up mapping using the [portmapper](https://github.com/kaklakariada/portmapper) tool behind a router they don't know the admin password to.
 
 ### My port is open, I've edited my grin.toml file. How can I get some grins? Is there a faucet?
 If you `curl gringod.info`, it will send some grins to the originating IP:13415. Alternatively you can either mine some grins yourself or join the gitter chat and ask someone to send you some to your IP:13415.
 
 ### What is “Immature Coinbase”?  
 After you’ve successfully mined your block, another 1000 blocks need to be found in order for your coinbase to mature. Prior to this occurring, the outputs cannot be spent.
+
+### I have only mined, but my wallet balance is 2880.016. Where did the 0.016 grins come from?
+These are transaction fees. You get paid for including a transaction into a block that you have successfully mined. If you if you run `grin wallet outputs` you will see for which block that was, and can also check it on one of the block explorers.
+
+### Is there a wallet with a GUI?
+There's a WIP [web wallet interface](https://github.com/mimblewimble/grin-web-wallet). A running node is required.
 
 ## Mining / Cuckoo Cycle Proof of Work
 
@@ -64,6 +84,9 @@ At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is you
 
 ### Can I mine with multiple GPUs?
 Yes, configure your `grin-miner.toml` with multiple devices.
+
+### Can Grin be mined with a pool?
+Yes. [Grin-pool](https://github.com/grin-pool/grin-pool) is currently in alpha, grin-pool.us:3333.
 
 ### What's the minimum memory requirement to mine with a GPU?
 GrinGoldMiner has been confirmed to work with 8GB currently. The aim is to bring the minimum requirement down to 4GB prior to Mainnet launch.
