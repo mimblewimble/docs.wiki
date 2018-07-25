@@ -86,7 +86,7 @@ At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is you
 Yes, configure your `grin-miner.toml` with multiple devices.
 
 ### Can Grin be mined with a pool?
-Yes. [Grin-pool](https://github.com/grin-pool/grin-pool) is currently in alpha, grin-pool.us:3333.
+Yes. [Grin-pool](https://github.com/grin-pool/grin-pool) is currently in alpha, instructions for trying it [here](https://github.com/grin-pool/grin-pool#how-to-try-it).
 
 ### What's the minimum memory requirement to mine with a GPU?
 GrinGoldMiner has been confirmed to work with 8GB currently. The aim is to bring the minimum requirement down to 4GB prior to Mainnet launch.
@@ -136,3 +136,7 @@ As an example, let's assume:
 * Current network difficulty is 241;
 
 Then, the network GPS is 42 * 241/29 / 60 ~5.82.
+
+### If total network GPS is 5.82 in the above example, and I am currently mining at 0.582 GPS on my own, does that mean I can expect to win 10% of all blocks roughly?
+
+Yes. You're then essentially contributing 10% of all the network mining power.
