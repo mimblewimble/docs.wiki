@@ -1,6 +1,6 @@
 Running grin can be as simple as
 ```
-target/debug/grin
+target/release/grin
 ```
 
 or
@@ -9,7 +9,7 @@ or
 cargo run
 ```
 
-but to easily run grin with any of its commands and switches, we recommend you set up your PATH to include the target/debug folder where your grin binary is placed when you [build grin](https://github.com/mimblewimble/docs/wiki/Building) with `cargo build`.
+But to easily run grin with any of its commands and switches, we recommend you set up your PATH to include the target/release folder where your grin binary is placed when you [build grin](https://github.com/mimblewimble/docs/wiki/Building) with `cargo build`.
 
 
 ## Configuration
@@ -28,21 +28,13 @@ If no configuration file is found, command line switches must be given to grin i
 
 At present, the relevant modes of operation are 'server' and 'wallet'. When running in server mode, any command line switches provided will override the values found in the configuration file. Running in wallet mode does not currently use any values from the configuration file other than logging output parameters.
 
-## Participate on Testnet2
+## Participate on Testnet3
 
 Start by exploring the command line with:
 
 ```
 grin help
 grin wallet help
-```
-
-By default, the Grin wallet will only listen locally, to receive grins from another user, you will need the edit `grin.toml` and change the wallet listening address as below:
-
-```
-[wallet]
-# Host IP for wallet listener, change to "0.0.0.0" to receive grins
-api_listen_interface = "0.0.0.0"
 ```
 
 As a user, you can try to:
@@ -62,9 +54,39 @@ That brings attention to them, so we can make them more understandable for
 users, and improve the page about
 [troubleshooting](https://github.com/mimblewimble/docs/wiki/Troubleshooting).
 
-### Sending/receiving grins
-1. Verify that port 13415 is open. You may need to set up port forwarding on your network router. 
-2. When transacting, both the sender and recipient should be running the latest version of the wallet code to ensure compatibility.
+### Sending and Receiving Grins Online
+
+By default, the Grin wallet will only listen locally, to receive grins from another user, you will need the edit `grin.toml` and change the wallet listening address as below:
+
+```
+[wallet]
+# Host IP for wallet listener, change to "0.0.0.0" to receive grins
+api_listen_interface = "0.0.0.0"
+```
+
+Also verify that port 13415 is open. You may need to set up port forwarding on your network router. Finally, when transacting, both the sender and recipient should be running the latest version of the wallet code to ensure compatibility.
+
+### Sending and Receiving Grins Offline
+
+This requires 3 operations and 2 message exchanges:
+
+1. The sender initiates the transfer, generating 2 files. One is public and needs to be sent to the receiver, one is private and will be needed later to finalize the transaction. The public file can be sent in any suitable way: email, dropbox share, a chat app, etc.
+2. The receiver gets the sender's message, and adds their information to it to help complete the transaction. This generates a single file that the receiver sends back to the sender.
+3. The sender finalizes the transaction using the file sent back by the receiver and their private file generated at step 1. This also sends the transaction to a Grin node automatically to broadcast it.
+
+For each of those steps, we have a simple command:
+
+```
+# 1. Generates <file> and <file>.private to send 10 grins
+grin wallet send -d <file> 10
+# Send <file> to the receiver and keep the private securely
+
+# 2. Receiver adds their information, generates <file>.response to provide to the sender
+grin wallet receive -i <file>
+
+# 3. Sender finalizes the transaction, which gets broadcasted
+grin wallet finalize -i <file>.reponse -p <file>.private
+```
 
 ## Mining
 1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
