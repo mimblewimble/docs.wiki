@@ -1,0 +1,64 @@
+_This document outlines some of the current thinking in parts of the community. This is not the final word on the topic. There has been no overall agreement. This is an editable wiki, anyone is free to contribute to this document. For meta-discussion about the contents, see [this forum post](INSERT URL)._
+
+# Introduction
+This document is part of a series on Governance of the Grin project. It identifies potential risk scenarios and what the proposed course of action would be to mitigate against them, and what the response would be in the event of any of them actually occurring. This document is non-binding. Every situation is unique and will require its own consideration. This is an exercise to gather the community around certain principles and approaches that may indicate core values and what a future mission statement could look like.
+
+The next section describes the scenarios. This is followed by a set of general principles that are desired for any actions. After, mitigations to take before a risk has occured and response actions to take after risks have occurred are outlined. The final section provides a summary with general conclusions.
+
+# Risk events
+
+In no particular order.
+
+* **Igno disappears.** Without prior notice Igno disappears from the project without leaving a trace, any instructions, or information. Relevant real world example is when the [author of Python decided to unilaterally resign](https://mail.python.org/pipermail/python-committers/2018-July/005664.html).
+* **Members on technocratic council infiltrated/coerced.** A hostile actor or authority steals the identity or coerces one or several members of the technocratic council to act on their behalf in order to control the project. Or operate undercover to gain trust and authority and then work to subvert it. Because some members are pseudonymous, it can be particularly hard to determine whether this event has occured.
+* **Technocratic council breaks down.** A severe disagreement causes a rift in the council and half abandon the project in anger. Say there's also vacant seats and it ends up not being enough members left to build a quorum and elect new members. Relevant real world example is when the [Swedish Academy had to cancel awarding  this year's Nobel Prize in literature](https://www.bbc.com/news/world-europe-43974363) due to internal infighting.    
+* **Discrete logarithm problem is no longer hard**, a.k.a. "Quantumaggedon". Quantum computing advances or some other breakthrough lead to a state actor or large technological conglomerate being able to compute general discrete logarithms in polynomial time. Undermining the cryptographic foundation on which Grin is based on.
+* **Critical bug/attack that leaks privacy.** It is uncovered that there is an exploit that leads to user privacy being leaked. Things like transaction amounts, IP/locations, timestamps, and other sender/recipient data. It is assumed that the exploit has been used. 
+* **Critical bug/attack that leaks inflation.** It is uncovered that there is an exploit that makes it possible to create grins out of thin air. The existing supply does not match what is expected by the emission rate, meaning some actor(s) have taken advantage of this.  
+* **Critical bug/attack that compromises wallet funds.** An attacker is able to freeze or spend funds in wallets that are not theirs and starts reaping havoc on the blockchain. Real world example is the [Parity bug](https://blog.comae.io/the-280m-ethereums-bug-f28e5de43513).
+* **Exchange is hacked.** The Grin Exchange, one of the few crypto exchanges that accept Grins is hacked, leading to a large double digit percentage of all issued grins to fall in an attacker's hands. Real world example is the [NEM hack on Coincheck](https://www.theverge.com/2018/1/27/16940598/coincheck-hack-500-million-nem-tokens-cryptocurrency).
+* **Criminal users lead to PR disaster.** A high profile event / attack occurs that is linked to Grin usage and the spotlight is turned on the project and its stance on privacy. Relevant world example is the [Apple-FBI encryption dispute](https://en.wikipedia.org/wiki/FBI–Apple_encryption_dispute). 
+* **Developers are raided / harassed / prosecuted.** Due to PR disaster above, political pressure builds to motivate government authorities to doxx anonymous developers and "make an example" by arresting them and issue criminal arrest warrants on other developers associated with the project. It's important to note here that it is irrelevant whether there is an actual valid legal case against the developers.    
+* **Civil suit against developers.** Due to wallet bug above, or the exchange hack, where the exchange had been a donor to the Grin project and the exchange had been promoted as a sponsor and recommended exchange on the project home page, a class action suit is filed against the developers holding them accountable for being part in the loss of funds. Real world example would be the [controversies around the Bitgrail / Nano hack](https://cointelegraph.com/news/strange-twists-and-turns-of-nano-and-bitgrail-since-the-150-mln-hack).   
+* **MPAA-style prosecution / take down notices.** Due to PR disaster above, web hosting providers are asked to take down anything that hosts Grin-related material, domain names are seized, Github repo is closed, and so on. Real world example would be the [attempts to shut down the Pirate Bay](https://medium.com/@jbackus/resistant-protocols-how-decentralization-evolves-2f9538832ada). 
+* **Grin is declared illegal.** It becomes illegal to develop or use Grin in certain countries. Real world example is the [ongoing efforts to stop 3D-printed guns](https://www.vox.com/2018/7/31/17634558/3d-printed-guns-trump-cody-wilson-defcad).  
+* **Losing control of Github repo.** An attacker gains access to the Github repo and either takes it over completely and/or inserts malicious code stealthily. Real world examples would be the [recent homebrew attack](https://medium.com/@vesirin/how-i-gained-commit-access-to-homebrew-in-30-minutes-2ae314df03ab) and [Gentoo hack](https://thehackernews.com/2018/06/gentoo-linux-github.html).  
+* **ASIC announcements.** An ASIC manufacturer announces a specialised ASIC for Grin PoW mining with 50-500x efficiencies. It's also assumed that there's stealth ASIC mining happening already on the network. Real world example would be [Monero ASIC announcements](https://twitter.com/BITMAINtech/status/974180147166261248).  
+* **Threats of 51% attack.** Mining entity announces they have enough hash power to pull off 51% style attack, or it is calculated that they now have this power but are yet to use it.
+* **Actual 51% attack.** One or several 51%-style attacks occur against Grin. Real world example would be the [Verge hacks](https://blog.theabacus.io/the-verge-hack-explained-7942f63a3017).
+* **Rapid fund appreciation.** Due to a sudden rapid movement in Grin price the central development fund is now worth seven figures. There's heated debate in the community on how to spend it. Disagreements on the technocratic council.
+
+**TO DO:**
+Add [risk evaluation map](http://www.chem.lu.se/education/shed/SHED/Risk_Evaluation_files/Riskeval_2.png). 
+
+
+# General principles
+
+TBD
+
+# Mitigation & Response plans
+
+|| Mitigation plan:<br>Reducing risk _before_ the event occurs| Response plan:<br>Actions to take _after_ the event has occurred|
+|---|---|---|
+|**Igno disappears**|
+|**Members on technocratic council infiltrated/coerced**|
+|**Technocratic council breaks down**|
+|**Discrete logarithm problem is no longer hard**|
+|**Critical bug/attack that leaks privacy**|
+|**Critical bug/attack that leaks inflation**|
+|**Critical bug/attack that compromises wallet funds**|
+|**Exchange is hacked**|
+|**Criminal users lead to PR disaster**|
+|**Developers are raided / harassed / prosecuted**|
+|**Civil suit against developers**|
+|**MPAA-style prosecution / take down notices**|
+|**Grin is declared illegal**|
+|**Losing control of Github repo**|
+|**ASIC announcements**|
+|**Threats of 51% attack**|
+|**Actual 51% attack**|
+|**Rapid fund appreciation**|
+
+# Concluding remarks
+
+TBD
