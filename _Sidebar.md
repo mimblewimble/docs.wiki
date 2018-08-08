@@ -38,6 +38,10 @@
 - [MimbleWimble/Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Debated possible attacks|Debated-possible-attacks]]
 
+**Grin Governance**
+- [[Regarding Foundations|Regarding-Foundations]]
+- [[Regarding Risk Management|Regarding-Risk-Management]]
+
 **Proof Of Work**
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
