@@ -43,7 +43,7 @@ TBD
 |**Igno disappears**|
 |**Members on technocratic council infiltrated/coerced**|
 |**Technocratic council breaks down**|
-|**Discrete logarithm problem is no longer hard**|
+|**Discrete logarithm problem is no longer hard**| if due to slowly advancing quantum computers, then grin needs to migrate to a post-quantum commitment/signature scheme, yet to be picked and implemented. hashing (such as in our MMRs) and proof-of-work are immune | if DL is found to be easy classically, then nearly all crypto will fail instantly and we're all screwed...
 |**Critical bug/attack that leaks privacy**|
 |**Critical bug/attack that leaks inflation**|
 |**Critical bug/attack that compromises wallet funds**|
@@ -54,7 +54,7 @@ TBD
 |**MPAA-style prosecution / take down notices**|
 |**Grin is declared illegal**|
 |**Losing control of Github repo**|
-|**ASIC announcements**|
+|**ASIC announcements**| ASICs are to be expected, and welcomed if publicly available. | Stealth ASICs justify either a graph size upgrade, or if that doesn't work, a Monero style tweak.
 |**Threats of 51% attack**|
 |**Actual 51% attack**|
 |**Rapid fund appreciation**|
