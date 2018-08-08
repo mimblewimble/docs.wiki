@@ -45,8 +45,8 @@ As a user, you can try to:
   - fast sync
   - archive sync
 - mine, using any of these PoW implementations:
-  - cpu_mean_compat mining plugin (typical performance: 1000 graphs/s)
-  - cpu_mean mining plugin (typical performance: 2000 graphs/s)
+  - cpu_mean_compat mining plugin (typical performance: 1000 graphs/s) - requires "lots of" RAM
+  - cpu_mean mining plugin (typical performance: 2000 graphs/s) - requires AVX2 instruction set (Intel Haswell or newer, AMD Excavator or newer) and "lots of" RAM
   - GPU miner
 
 Ask about errors you see, and try re-telling the answers in your own words.
@@ -91,7 +91,7 @@ grin wallet finalize -i <file>.reponse -p <file>.private
 ## Mining
 1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
 2. [Build grin-miner](https://github.com/mimblewimble/grin-miner/blob/master/doc/build.md). If you do this on the same machine that the grin node runs on, they are configured to communicate with each other by default.
-3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
+3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 7GB free. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
 
 Be warned - you'll be mining test coins (no value) and there are bugs all over the place. Help us squish them!
 
