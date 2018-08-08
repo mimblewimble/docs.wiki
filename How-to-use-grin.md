@@ -90,9 +90,10 @@ grin wallet finalize -i <file>.reponse -p <file>.private
 
 ## Mining
 1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
-2. Look in the `target/debug/plugins` you find any mining plugings that have been built. Current fastest plugin is called lean or mean or so, and runs best on modern (2015+) Intel CPUs. Update grin.toml to use your preferred mining plugin, maybe by commenting _compat plugin and uncommenting the other faster plugin.
+2. [Build grin-miner](https://github.com/mimblewimble/grin-miner/blob/master/doc/build.md). If you do this on the same machine that the grin node runs on, they are configured to communicate with each other by default.
+3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
 
-Be warned - you'll be mining test coins (no value) and there are bugs all over the place. Help us squish them! First see  [troubleshooting Testnet1](https://github.com/mimblewimble/docs/wiki/Testnet1-troubleshooting) for the easy ones, and then come over to the [Grin Lobby](https://gitter.im/grin_community/Lobby) and talk about your bug collection!
+Be warned - you'll be mining test coins (no value) and there are bugs all over the place. Help us squish them!
 
 ## Known problems
 When you run into problems, please see [troubleshooting](https://github.com/mimblewimble/docs/wiki/Troubleshooting)
