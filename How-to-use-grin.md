@@ -91,7 +91,9 @@ grin wallet finalize -i <file>.reponse -p <file>.private
 ## Mining
 1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
 2. [Build grin-miner](https://github.com/mimblewimble/grin-miner/blob/master/doc/build.md). If you do this on the same machine that the grin node runs on, they are configured to communicate with each other by default.
-3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 7GB free. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
+3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 5GB free. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
+
+There are detailed instructions on how to build the GPU plugin and how to configure various plugins [in this forum post](https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152)
 
 Be warned - you'll be mining test coins (no value) and there are bugs all over the place. Help us squish them!
 
