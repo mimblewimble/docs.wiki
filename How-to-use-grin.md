@@ -3,13 +3,13 @@ Running grin can be as simple as
 target/release/grin
 ```
 
-or
+or to run the debug-enabled version
 
 ```
 cargo run
 ```
 
-But to easily run grin with any of its commands and switches, we recommend you set up your PATH to include the target/release folder where your grin binary is placed when you [build grin](https://github.com/mimblewimble/docs/wiki/Building) with `cargo build`.
+But to easily run grin with any of its commands and switches, we recommend you set up your PATH to include the target/release folder where your grin binary is placed when you [build grin](https://github.com/mimblewimble/docs/wiki/Building) with `cargo build --release`.
 
 
 ## Configuration
