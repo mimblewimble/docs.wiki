@@ -30,7 +30,7 @@ In no particular order.
 
 **TO DO:**
 Add [risk evaluation map](http://www.chem.lu.se/education/shed/SHED/Risk_Evaluation_files/Riskeval_2.png). 
-
+Integrate [Reducing the risk of catastrophic cryptocurrency bugs](https://medium.com/mit-media-lab-digital-currency-initiative/reducing-the-risk-of-catastrophic-cryptocurrency-bugs-dcdd493c7569)
 
 # General principles
 
@@ -62,3 +62,26 @@ TBD
 # Concluding remarks
 
 TBD
+
+# Igno's version of the above
+
+|| Mitigation plan:<br>Reducing risk _before_ the event occurs| Response plan:<br>Actions to take _after_ the event has occurred|
+|---|---|---|
+|**Igno disappears**|Make sure Igno has no sole control over any project-critical resource|Be nice to each other, keep things going without drama, potentially vote for another last-resort-decision person|
+|**Members on technocratic council infiltrated/coerced**|Monitor the council for symptoms of cartelization, question positions that seem out of character or inconsistent|Ask people to resign or kick them out, being in the council should have very little benefits anyway|
+|**Technocratic council breaks down**|Address conflicts early, try to get the individuals involved to talk (if possible), keep everyone civil, find a middle ground or a way to later reverse a bad decision, recognize that a bad decision is often better than no decision at all|Kick the ones that can't move on out|
+|**Discrete logarithm problem is no longer hard**| Implement zero-cost switch commitments (#998), keep an eye on QC R&D and possible exploits | Enact switch commitments |
+|**Critical bug/attack that leaks privacy**| 
+|**Critical bug/attack that leaks inflation**|
+|**Critical bug/attack that compromises wallet funds**| Covenants would be nice | 
+|**Exchange is hacked**| Advise exchanges of proper security procedure when possible | Reach out to help them with possible mitigations. No forks or rollbacks.|
+|**Criminal users lead to PR disaster**|Anticipate those scenarios, document them, and explain the importance of privacy, even in the presence of criminality|Point out to those documents|
+|**Developers are raided / harassed / prosecuted**| Reserve some emergency funds to help developers out | Help developer "go dark", deploy funds if applicable|
+|**Civil suit against developers**|Reserve some emergency funds to defend developers|Reach out and fund qualified lawyers for the defense|
+|**MPAA-style prosecution / take down notices**|Avoid having critical resources that can be seized|Ignore|
+|**Grin is declared illegal**|Monitor local laws in applicable countries|Possibly deploy some funds to help people out if applicable|
+|**Losing control of Github repo**|Don't be stupid|Create another repo, move all other resources to it|
+|**ASIC announcements**| ASICs are to be expected, and welcomed if publicly available. | Stealth ASICs justify either a graph size upgrade, or if that doesn't work, a Monero style tweak.|
+|**Threats of 51% attack**|Ensure a healthy mining ecosystem|Hard fork PoW if necessary, otherwise do nothing|
+|**Actual 51% attack**|Ensure a healthy mining ecosystem|Hard fork PoW if helpful, otherwise do nothing|
+|**Rapid fund appreciation**|Keep in mind that in our space 10x can get reverted in a day, be pragmatic, don't hoard|Distribute|
