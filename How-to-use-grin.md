@@ -85,7 +85,7 @@ grin wallet send -d <file> 10
 grin wallet receive -i <file>
 
 # 3. Sender finalizes the transaction, which gets broadcasted
-grin wallet finalize -i <file>.reponse -p <file>.private
+grin wallet finalize -i <file>.response -p <file>.private
 ```
 
 ## Mining
