@@ -27,6 +27,8 @@ In no particular order.
 * **Threats of 51% attack.** Mining entity announces they have enough hash power to pull off 51% style attack, or it is calculated that they now have this power but are yet to use it.
 * **Actual 51% attack.** One or several 51%-style attacks occur against Grin. Real world example would be the [Verge hacks](https://blog.theabacus.io/the-verge-hack-explained-7942f63a3017).
 * **Rapid fund appreciation.** Due to a sudden rapid movement in Grin price the central development fund is now worth seven figures. There's heated debate in the community on how to spend it. Disagreements on the technocratic council.
+* **Accidental fork.** Due to a perfect storm of an undiscovered critical flaw and an extraordinary combination of events, the Grin blockchain accidentally forks into multiple chains where miners unknowingly mine on different chains for a long enough period of time for this to become an issue. Multiple transactions and coinbase branches risk becoming invalidated and motivated parties end up arguing about which chain is the one true right chain.     
+* **Intentional fork.** An insurgency in the community or external parties decide to fork away, creating a "Grin Classic" / "Grin Fixed Supply" / "Grin Diamond" etc variant. Parts of mining and dev community might join them in the promise of increased riches and more glorious glory.   
 
 **TO DO:**
 Add [risk evaluation map](http://www.chem.lu.se/education/shed/SHED/Risk_Evaluation_files/Riskeval_2.png). 
