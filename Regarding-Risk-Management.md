@@ -74,6 +74,8 @@ TBD
 |**Threats of 51% attack**|
 |**Actual 51% attack**|
 |**Rapid fund appreciation**|
+|**Accidental fork**|
+|**Intentional fork**|
 
 # Concluding remarks
 
