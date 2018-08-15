@@ -36,6 +36,20 @@ Integrate [Reducing the risk of catastrophic cryptocurrency bugs](https://medium
 
 TBD
 
+## _@lehnberg's interpretation based on approaches below_
+
+* **Design for division of power.** Avoid centralising authority and decision making when this is possible. Decisions are made at the "lowest" level they can practically be made (but never lower), and not at the "highest" level for the sake of a group or individual exercising some authority. The lesser importance a single entity has, the lower the impact a possible failure will have. This is preferred even when it comes at a cost of efficiency, co-ordination, and velocity. Only lead on matters that truly require it.
+
+* **Ensure redundancy.** Avoid creating single points of failure. Always have multiple backup solutions. Regardless of whether it being logins, domains, data, people, or processes. Same principle applies. 
+
+* **Stay focused.** Keep things simple. Do as little as possible (but never less), and let the community organically handle the rest. Do not get involved in matters and areas that are beyond the scope of nurturing sustainable development of the Grin protocol.
+
+* **Be neutral.** Protect the interests of the protocol, and the protocol stays neutral. No side-taking, no grandstanding. Stay out of conflicts by not participating in matters that are out of scope. When there is involvement in conflicts that have a risk at impacting the sustainable development of the Grin protocol, broker and facilitate agreement between parties in the community.
+
+* **Adhere to scientific principles.** Use reason. Avoid emotional or dogmatic decision making. Know what is not known. Experiment. Validate assumptions where possible. Peer review approaches and rationale. 
+
+* **Achieve resiliency through transparency.** Document processes and decisions. Keep the conversation public. Ensure the community can audit. Embrace openness. Avoid secrecy.     
+
 # Mitigation & Response plans
 
 || Mitigation plan:<br>Reducing risk _before_ the event occurs| Response plan:<br>Actions to take _after_ the event has occurred|
