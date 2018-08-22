@@ -15,6 +15,7 @@ This document covers use cases and functionality that are intended to be support
 ## General
 * [ ] Downloadable Linux binary
 * [ ] Downloadable macOS binary
+* [ ] Improvement to current ip:port user id paradigm (DHT?)
 * ~Downloadable Windows binary~
 * ~Android client~
 * ~iOS client~
