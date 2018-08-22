@@ -1,9 +1,9 @@
 # Work-in-progresses
 _(pls check them out and help keeping this updated)_
- * C# grin https://github.com/dandcg/grin-dotnet
- * grin go implementation https://github.com/dblokhin/gringo
+ * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
+ * [Grin implementation in Go](https://github.com/dblokhin/gringo)
  * [Installation Script](https://github.com/BloddyBaron/Vault712) by BloddyBaron
- * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co (@grinpool) and grinpool.us (@bladedoyle)
+ * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co (@grinpool) and [grinpool.us](https://github.com/grin-pool/grin-pool) (@bladedoyle)
  * [Grinbox](grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
 
 
