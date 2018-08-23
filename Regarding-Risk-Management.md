@@ -33,6 +33,8 @@ In no particular order.
 **TO DO:**
 Add [risk evaluation map](http://www.chem.lu.se/education/shed/SHED/Risk_Evaluation_files/Riskeval_2.png). 
 Integrate [Reducing the risk of catastrophic cryptocurrency bugs](https://medium.com/mit-media-lab-digital-currency-initiative/reducing-the-risk-of-catastrophic-cryptocurrency-bugs-dcdd493c7569)
+Add
+* **No exponential growth in first 2 years (or even 1 year)** Grin community seems to have Blitzkrieg expectations like hockey stick growth in number of users and coin price. It may not happen and as a result community will be demotivated, including developers which may lead to the project stagnation.
 
 # General principles
 
