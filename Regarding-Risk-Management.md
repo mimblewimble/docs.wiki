@@ -105,3 +105,16 @@ TBD
 |**Threats of 51% attack**|Ensure a healthy mining ecosystem|Hard fork PoW if necessary, otherwise do nothing|
 |**Actual 51% attack**|Ensure a healthy mining ecosystem|Hard fork PoW if helpful, otherwise do nothing|
 |**Rapid fund appreciation**|Keep in mind that in our space 10x can get reverted in a day, be pragmatic, don't hoard|Distribute|
+
+# hashmap's 2 cents
+
+|| Mitigation plan:<br>Reducing risk _before_ the event occurs| Response plan:<br>Actions to take _after_ the event has occurred|
+|---|---|---|
+|**Igno disappears**|Make sure that we have at least 2 admins in each service project uses. Build a shared within the team Igno True Vision | We can learn a lot from Bitcoin project history, they do well without  Satoshi who `was a master programmer whose knowledge of C++ was surpassed only by his knowledge of Japanese culture`
+|**Critical bug/attack that leaks privacy**|Run multiple nodes with different version of Grin and some popular third-party services (wallets, exchanges if possible) and monitor it closely. Perhaps even build a small ops team for that. Have a clear bug disclosure policy, which is easy to find, with contact data/pgp etc. Run bounty program. Do rigorous code review|Quickly build a response team|
+|**Critical bug/attack that leaks inflation**|same||
+|**Critical bug/attack that compromises wallet funds**|same||
+|**Exchange is hacked**|Try to collaborate with major players|Consult|
+|**Criminal users lead to PR disaster**||Mention that USD, EUR etc are widely used for criminal activities for ages|
+|**Developers are raided / harassed / prosecuted**|Figure out how to find out this fact for anonymous devs||
+|**Accidental fork**|Same as with bugs, we could monitor for forks||
