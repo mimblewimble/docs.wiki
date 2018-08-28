@@ -44,11 +44,12 @@ This document covers use cases and functionality that are intended to be support
 
 ## Grin-miner
 * [X] TUI
-* [X] CUDA miner
-* [X] CPU miner
+* [X] Cuckoo CUDA miner
+* [X] Cuckoo CPU miner
 * [X] Cuckoo30 support
+* [ ] [Dual PoW](https://www.grin-forum.org/t/proof-of-work-update/713) support
+* [ ] Equigrin miner
 * ~GUI~
 * ~OpenCL miner~
 * ~Downloadable binaries~
-
 
