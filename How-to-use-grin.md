@@ -70,23 +70,25 @@ Also verify that port 13415 is open. You may need to set up port forwarding on y
 
 This requires 3 operations and 2 message exchanges:
 
-1. The sender initiates the transfer, generating 2 files. One is public and needs to be sent to the receiver, one is private and will be needed later to finalize the transaction. The public file can be sent in any suitable way: email, dropbox share, a chat app, etc.
-2. The receiver gets the sender's message, and adds their information to it to help complete the transaction. This generates a single file that the receiver sends back to the sender.
-3. The sender finalizes the transaction using the file sent back by the receiver and their private file generated at step 1. This also sends the transaction to a Grin node automatically to broadcast it.
+1. The sender initiates the transfer, generating a partial transaction file that can be sent in any suitable way: email, dropbox share, a chat app, etc.
+2. The receiver gets the sender's message, and adds their information to it to help complete the transaction. This generates another file that the receiver sends back to the sender.
+3. The sender finalizes the transaction using the file sent back by the receiver. This also sends the transaction to a Grin node automatically to broadcast it.
 
 For each of those steps, we have a simple command:
 
 ```
-# 1. Generates <file> and <file>.private to send 10 grins
+# 1. Generates <file> to send 10 grins
 grin wallet send -d <file> 10
-# Send <file> to the receiver and keep the private securely
+# Send <file> to the receiver
 
 # 2. Receiver adds their information, generates <file>.response to provide to the sender
 grin wallet receive -i <file>
 
 # 3. Sender finalizes the transaction, which gets broadcasted
-grin wallet finalize -i <file>.response -p <file>.private
+grin wallet finalize -i <file>.response
 ```
+
+Note that all generated files only contain public keys. A leak can result in loss of the funds involved in the transaction, but will not expose any private keys.
 
 ## Mining
 1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
