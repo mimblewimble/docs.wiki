@@ -7,6 +7,10 @@ If it weren't explicitly useful (in my opinion) to name things unconventionally,
 
 _We obviously don't want to cross the line into copyright infringement. There are plenty of historical and wizardly themes to choos from that are not strictly inspired by modern novels._
 
+Some discussion:
+https://www.grin-forum.org/t/meeting-notes-governance-aug-15-2018/644/2?u=0-x
+https://www.grin-forum.org/t/technomity-new-members/635/2?u=0-x
+
 GRIN (GOBLINS' Righteous Intergalactic Network)
 
 # Council Name
