@@ -15,7 +15,7 @@ GRIN (GOBLINS' Righteous Intergalactic Network)
 
 # Council Name
 What do we call the "technomity" aka the Council of Grin, given it certainly doesn't matter, and there are so many fun witchy things to choose from? This group will be cited by name when future upgrades, discussions, and decisions arise. Some ideas:
-* The GAMUT (Grin's Ancient Masters of Updrades and Transitioning)
+* The GAMUT (Grin's Ancient Masters of Upgrades and Transitioning)
 * Spontaneous Order of GOBLINS
 * GOBLINS (GRIN's Own Beaurocracy of Laborers, Improvers, Nurturers and Scientists or GRIN's Own Beurocracy of Learned Integrators Negotiators and Scientists)
 * Ministry of Mages
@@ -23,6 +23,7 @@ What do we call the "technomity" aka the Council of Grin, given it certainly doe
 * The Spontaneous Order of Unknown Leaders (SOUL, [https://en.wikipedia.org/wiki/Spontaneous_order#Markets ](https://en.wikipedia.org/wiki/Spontaneous_order#Markets))
 * The Stygmergic Syzygy
 * Institute of Broom and Wand Design
+* Magical Undertakings of Money (MUMs the word!)
 * P.O.W.O.W. (which could stand for The POWOW Order of Wizards Ongoing Work… which has that nice nested GNU thing… and actually we’ve already been calling it the powow… plus the connotations for proof of work, POW, and pain, OW… but is probably incensitive to native americans)
 * Sobornost (“the combination of freedom and unity of many persons on the basis of their common love for the same absolute values.”, https://en.wikipedia.org/wiki/Sobornost)
 * Synod (church council)
