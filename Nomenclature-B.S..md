@@ -37,3 +37,6 @@ What do we call the "technomity" aka the Council of Grin, given it certainly doe
 * Assembly of Seers? Seer Association? Seers, Robust &amp; Company?
 
 # Currency name [Solved]
+In what units do we measure the grin currency?
+* grins (milli, micro, etc).
+* Winks and Nods?
