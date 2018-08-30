@@ -10,7 +10,7 @@ _We obviously don't want to cross the line into copyright infringement. There ar
 GRIN (GOBLINS' Righteous Intergalactic Network)
 
 # Council Name
-What do we call the "technomity" aka the Council of Grin, given it certainly doesn't matter, and there are so many fun witchy things to choose from? Some ideas:
+What do we call the "technomity" aka the Council of Grin, given it certainly doesn't matter, and there are so many fun witchy things to choose from? This group will be cited by name when future upgrades, discussions, and decisions arise. Some ideas:
 * The GAMUT (Grin's Ancient Masters of Updrades and Transitioning)
 * Spontaneous Order of GOBLINS
 * GOBLINS (GRIN's Own Beaurocracy of Laborers, Improvers, Nurturers and Scientists or GRIN's Own Beurocracy of Learned Integrators Negotiators and Scientists)
