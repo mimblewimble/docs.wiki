@@ -6,7 +6,7 @@ In **Oct. 2016**, **[Ignotus Peverell](https://github.com/ignopeverell)** (name 
 
 In **Jan. 2017**, **[Andrew Poelstra](https://www.linkedin.com/in/andrew-poelstra-958a75106)**, a mathematician at Blockstream, presented on this work at Stanford University's Blockchain Protocol Analysis and Security Engineering 2017 conference. And he wrote the 2nd [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf) paper, made precise Tom's original idea, and added further scaling improvements on it.
 
-And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [[introduction|Introduction]] to MimbleWimble and Grin on Github. 
+And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
 That's the interesting story of MimbleWimble/Grin white paper. So, totally three papers integrate the whole one.
 
