@@ -32,7 +32,7 @@
 - [Licensing](https://github.com/mimblewimble/docs/blob/master/LICENSE)
 
 **Grin Technologies**
-- [[Table Of Contents|Table-Of-Contents]]
+- [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents.md)
 
 **Grin Researches**
 - [MimbleWimble/Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
