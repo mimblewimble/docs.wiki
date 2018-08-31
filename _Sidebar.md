@@ -1,6 +1,6 @@
 **Basics**
 - [[Home]]
-- [[White Paper|A-Brief-History-of-MinbleWimble-White-Paper]]
+- [[White Paper - History Recap|A-Brief-History-of-MinbleWimble-White-Paper]]
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
