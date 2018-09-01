@@ -36,7 +36,15 @@ What do we call the "technomity" aka the Council of Grin, given it certainly doe
 * Chamber of Intermagical Affairs, aka the CIA?
 * Assembly of Seers? Seer Association? Seers, Robust &amp; Company?
 
+# Wallet/Miner Names
+These are all totally free to use for any efforts.
+* Wink
+* Nod
+* Smirk
+
 # Currency name [Solved]
 In what units do we measure the grin currency?
 * grins (milli, micro, etc).
 * Winks and Nods?
+
+
