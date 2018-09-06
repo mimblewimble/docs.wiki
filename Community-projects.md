@@ -3,7 +3,7 @@ _(pls check them out and help keeping this updated)_
  * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
  * [Grin implementation in Go](https://github.com/dblokhin/gringo)
  * [Installation Script](https://github.com/BloddyBaron/Vault712) by BloddyBaron
- * Pool software: Clvtor, guzzijones, not420guilty_twitter; see also grinpool.co (@grinpool) and [grinpool.us](https://github.com/grin-pool/grin-pool) (@bladedoyle)
+ * Pool software: Clvtor, guzzijones, not420guilty_twitter; 1. see also **grinpool.co** (@grinpool) [**grinpool.us**](https://github.com/grin-pool/grin-pool) (@bladedoyle), [**grinmint**](https://grinmint.com) in collaboration with BlockCypher.
  * [Grinbox](grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
 
 
@@ -19,4 +19,4 @@ _(pls check them out and help keeping this updated)_
 # News/Updates
 * [grin.mw](https://grin.mw) Catch-all site that consolidates the grin-tech site, the mailing list, the gitter chat, a number of other resources, and includes an extensive RSS feed of scraped news from many sources (not limited to github, reddit and of course the forum and mailing list).  by @0xb100d
   * See also the accompanying twitter bot [@grinMW](https://twitter.com/grinMW).
- * [Regular newsletter](https://grinnews.substack.com/) with in-depth updates from the grin/mimblewimble community. by @lehnberg
+ * Grin updates are now included in the (Proof of Work)[http://proofofwork.news/] newsletter, submissions are community generated and and should be (added to this page)[https://github.com/mimblewimble/docs/wiki/Proof-of-Work-updates] by Fridays to be included in the next letter. Previously we had a [regular newsletter](https://grinnews.substack.com/) with in-depth updates from the grin/mimblewimble community by @lehnberg.
