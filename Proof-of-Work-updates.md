@@ -9,5 +9,5 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * Yeastplume [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/18).
 * X [Pull Requests merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-08-30..2018-09-06) in the past seven days, by Y unique contributors. 
 * Ramping efforts to raise donations for [Yeastplume funding campaign](https://www.grin-forum.org/t/funding-campaign-yeastplume-oct-2018-to-feb-2019/677). Seen as vital for continued speedy progress of the project ahead of mainnet launch.
-* [Grinmint](http://grinmint.com/) grin mining pool by @quentinlesceller and Matthieu at BlockCypher announces their early alpha. Currently payouts are done directly to IP, but in the future will be by file over email.
+* [Grinmint](http://grinmint.com/) grin mining pool by @quentinlesceller and Matthieu at BlockCypher announces their early alpha. Currently payouts are done directly to IP, but in the future will be by file over email. BlockCypher CEO, Catheryne Nicholson [announces in the forum](https://www.grin-forum.org/t/grinmint-mining-pool/765) that proceeds from pool fees will go toward core grin development, setting an example for how community-built infrastructure should be supported.
  
