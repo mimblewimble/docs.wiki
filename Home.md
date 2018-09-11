@@ -27,6 +27,7 @@ To get involved, read our [contributing docs](https://github.com/mimblewimble/do
 Find us:
 
 * Chat: [Gitter](https://gitter.im/grin_community/Lobby).
+* [Forum](https://www.grin-forum.org/)
 * Mailing list: join the [~MimbleWimble team](https://launchpad.net/~mimblewimble) and subscribe on Launchpad.
 * News: [Twitter](https://twitter.com/grinmw). Twitter bot that scrapes headlines, mailing list, and reddit posts related to MimbleWinble/Grin.
 
