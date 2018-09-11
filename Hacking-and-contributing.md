@@ -5,7 +5,7 @@
  * `cargo test --all`
  * All good? make +rustfmt happy, then submit a Pull Request on github (google for good guides on how github PR's work)
 
-And why not try running your own little grin network? See the [local net documentation](https://github.com/mimblewimble/grin/blob/master/doc/local_net.md)
+And why not try running your own little grin network? See the [local net documentation](https://github.com/mimblewimble/grin/blob/436e68d6e07ba422dcae8a58c216c4f8bf17e0b6/doc/local_net.md#grin-local-testing-network)
 
 # Testing
 
