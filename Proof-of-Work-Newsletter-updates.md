@@ -4,7 +4,10 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 # Sep 14 2018: PoW#37
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
-* Bullet placeholder
+* Hard fork executed? (TBC)
+* Yeastplume [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/20).
+* X [Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-07..2018-09-13) in the past week, by Y unique contributors. 
+* Newsletter recommendation
 
 # Sep 7 2018: PoW#36
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
