@@ -1,6 +1,6 @@
 **Basics**
 - [[Home]]
-- [[White Paper - History Recap|A-Brief-History-of-MinbleWimble-White-Paper]]
+- [[White Paper|A-Brief-History-of-MinbleWimble-White-Paper]]
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
@@ -23,7 +23,9 @@
 - [[Troubleshooting|Troubleshooting]]
 - [Roadmap](https://github.com/mimblewimble/grin/milestones)
 
-**[[Community projects|Community-projects]]**
+**Community projects**
+
+- [[Projects List|Community-projects]]
 
 **Infrastructure**
 - [[Monetary Policy|Monetary-Policy]]
