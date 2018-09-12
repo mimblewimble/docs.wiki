@@ -37,7 +37,7 @@
 - [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents.md)
 
 **Grin Researches**
-- [MimbleWimble/Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
+- [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Debated possible attacks|Debated-possible-attacks]]
 
 **Grin Governance**
