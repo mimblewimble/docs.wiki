@@ -1,9 +1,13 @@
-_This document outlines some of the current thinking in parts of the community. This is not the final word on the topic. There has been no overall agreement. This is an editable wiki, anyone is free to contribute to this document. For meta-discussion about the contents, see [this forum post](https://www.grin-forum.org/t/wiki-regarding-foundations/570)._
+_This document outlines some of the current thinking in parts of the community. This is not the final word on the topic. This is an editable wiki, anyone is free to contribute to this document. For meta-discussion about the contents, see [this forum post](https://www.grin-forum.org/t/wiki-regarding-foundations/570)._
 
 # Introduction
 Official Foundations are sometimes seen as an obvious 'must-have' requirement for any serious cryptocurrency project. The purpose of this document is to evaluate whether there's just cause for such a foundation in the context of the Grin project. Experiences from other crypto projects are considered, followed by identifying the potential use cases a foundation is supposed to solve for. Each of these are then discussed in the context of a foundation, and what the alternative to that could be.
 
 It should be pointed out that it's not possible or intended to prevent foundations from being set up. Any individual, group, or other entity may freely decide to set up a foundation, as is it within their right. What's being evaluated is rather whether a foundation in "official" capacity can be mandated or not. 
+
+# Current status
+
+September 13, 2018: There are no current or future plans to create an official Grin Foundation. Other entities wishing to set up foundations or other organisations with intentions to support the project are welcomed.  
 
 # Selected experiences of other projects
 
