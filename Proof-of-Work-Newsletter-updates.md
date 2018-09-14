@@ -9,8 +9,12 @@ DESIRED FORMAT
 
 ***
 
-# Sep 14 2018: PoW#37
+# Sep 21 2018: PoW#38
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* Placeholder
+
+# Sep 14 2018: PoW#37
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Yeastplume's funding campaign closed successfully! A big thanks to all the donors. https://lists.launchpad.net/mimblewimble/msg00532.html
 * The simple hard fork test completed successfully at block 95,000. https://www.grin-forum.org/t/testnet-3-hard-fork-grin-upgrade-required/787
 * First draft of Grin's Security Process published. Feedback from security researchers on the policy and how to  improve it would be extremely valuable. https://github.com/mimblewimble/grin/blob/master/SECURITY.md
