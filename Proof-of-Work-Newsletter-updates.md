@@ -1,5 +1,12 @@
 _Weekly updates we send to be included in the [Proof of Work](http://proofofwork.substack.com) email newsletter._
 
+```
+DESIRED FORMAT
+
+* Plain text update. http://optional.URL.to.be.included
+
+```
+
 ***
 
 # Sep 14 2018: PoW#37
@@ -7,9 +14,10 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * Hard fork executed? (TBC)
 * Security policy
 * Dev meeting notes
-* Yeastplume [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/20).
-* X [Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-07..2018-09-13) in the past week, by Y unique contributors. 
-* For in-depth updates around Grin and Mimblewimble, see the [Grin News weekly newsletter](https://grinnews.substack.com). (Maintained by yours truly)
+* Yeastplume weekly progress update. https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/20
+* X Pull Requests were merged in the past week, by Y unique contributors. https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-07..2018-09-13
+* Working simple miner code for Cuckatoo Cycle, the new Cuckoo variant, is now available. https://github.com/tromp/cuckoo/tree/cuckatoo 
+* For in-depth updates around Grin and Mimblewimble, see the Grin News weekly newsletter. (Maintained by yours truly) https://grinnews.substack.com
 
 # Sep 7 2018: PoW#36
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
