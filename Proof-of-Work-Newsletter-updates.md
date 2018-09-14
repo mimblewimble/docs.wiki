@@ -11,13 +11,14 @@ DESIRED FORMAT
 
 # Sep 14 2018: PoW#37
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
-* Hard fork executed? (TBC)
-* Security policy
-* Dev meeting notes
+* Yeastplume's funding campaign closed successfully! A big thanks to all the donors. https://lists.launchpad.net/mimblewimble/msg00532.html
+* The simple hard fork test completed successfully at block 95,000. https://www.grin-forum.org/t/testnet-3-hard-fork-grin-upgrade-required/787
+* First draft of Grin's Security Process published. Feedback from security researchers on the policy and how to  improve it would be extremely valuable. https://github.com/mimblewimble/grin/blob/master/SECURITY.md
+* Notes from Sep 11 Governance meeting. https://www.grin-forum.org/t/meeting-notes-governance-sep-11-2018/797
 * Yeastplume weekly progress update. https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/20
-* X Pull Requests were merged in the past week, by Y unique contributors. https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-07..2018-09-13
+* 21 Pull Requests were merged in the past week, by 6 unique contributors. https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-07..2018-09-13
 * Working simple miner code for Cuckatoo Cycle, the new Cuckoo variant, is now available. https://github.com/tromp/cuckoo/tree/cuckatoo 
-* For in-depth updates around Grin and Mimblewimble, see the Grin News weekly newsletter. (Maintained by yours truly) https://grinnews.substack.com
+* For more in-depth updates on Grin and Mimblewimble, see the Grin News weekly newsletter. (Maintained by yours truly) https://grinnews.substack.com
 
 # Sep 7 2018: PoW#36
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
