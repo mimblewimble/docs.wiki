@@ -8,5 +8,10 @@ In **Jan. 2017**, **[Andrew Poelstra](https://www.linkedin.com/in/andrew-poelstr
 
 And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
-That's the interesting story of MimbleWimble/Grin white paper. So, totally three papers integrate the whole one.
+That's the interesting story of MimbleWimble/Grin white paper. Here are the three parts of them:
+
+- [[MimbleWimble Origin|MimbleWimble-Origin]]
+- [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+- [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
+
 
