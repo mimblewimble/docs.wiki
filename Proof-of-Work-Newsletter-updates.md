@@ -11,7 +11,7 @@ DESIRED FORMAT
 
 # Sep 21 2018: PoW#38
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
-* Placeholder
+* The dev team is expanding: @garyyu was added as committer to the repo https://gitter.im/grin_community/dev?at=5b9e02b08909f71f75defaed
 
 # Sep 14 2018: PoW#37
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
