@@ -16,7 +16,7 @@ But to easily run grin with any of its commands and switches, we recommend you s
 
 Configure grin using `grin-server.toml` and/or `grin-wallet.toml` on the command line.
 
-At startup, grin looks for a configuration file called 'grin-server.toml' and/or `grin-wallet.toml` in the following places in the following order, using the first one it finds:
+At startup, grin looks for a configuration file called `grin-server.toml` and/or `grin-wallet.toml` in the following places in the following order, using the first one it finds:
 
 1. The current working directory
 2. {USER_HOME}/.grin
