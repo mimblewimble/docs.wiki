@@ -1,5 +1,5 @@
 ### Block Header
-General format of an **Block Header** in a MilbleWimble/Grin block:
+General format of a **Block Header** in a MilbleWimble/Grin block:
 
 | Field        | Description           | Size  |
 |:-------------|:-------------|:-----|
@@ -24,7 +24,7 @@ General format of an **Block Header** in a MilbleWimble/Grin block:
 |   |   | Total: 405 bytes  |
 
 ## Example
-Here is a **Principle example** of a MimbleWimle/Grin block. This block is included in Testnet3: [101888](https://grinscan.net/block/101888).
+Here is a **principle example** of a MimbleWimle/Grin block header. The related block is included in Testnet3: [101888](https://grinscan.net/block/101888).
 
 <pre><p>
 {
