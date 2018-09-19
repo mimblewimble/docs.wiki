@@ -48,6 +48,9 @@
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 
+**Grin Data Structure**
+- [[Block Header|Block-Header]]
+
 **Misc**
 - [[Glossary|Jargon-file-and-glossary]]
 - [[Resources|Resources]]
