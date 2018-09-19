@@ -14,19 +14,18 @@ But to easily run grin with any of its commands and switches, we recommend you s
 
 ## Configuration
 
-Configure grin using `grin.toml` and on the command line.
+Configure grin using `grin-server.toml` and/or `grin-wallet.toml` on the command line.
 
-At startup, grin looks for a configuration file called 'grin.toml' in the following places in the following order, using the first one it finds:
+At startup, grin looks for a configuration file called 'grin-server.toml' and/or `grin-wallet.toml` in the following places in the following order, using the first one it finds:
 
 1. The current working directory
-2. The directory in which the grin executable is located
-3. {USER_HOME}/.grin
+2. {USER_HOME}/.grin
 
-Command line switches can be used to override grin.toml settings.
+Command line switches can be used to override settings in these configuration files.
 
-If no configuration file is found, command line switches must be given to grin in order to start it. If a configuration file is found but no command line switches are provided, grin starts in server mode using the values found in the configuration file.
+If no configuration file is found, a default configuration file will be auto-generated when running `grin` at the first time.
 
-At present, the relevant modes of operation are 'server' and 'wallet'. When running in server mode, any command line switches provided will override the values found in the configuration file. Running in wallet mode does not currently use any values from the configuration file other than logging output parameters.
+At present, the relevant modes of operation are 'server' and 'wallet'. When running in server or wallet mode, any command line switches provided will override the values found in the configuration file.
 
 ## Participate on Testnet3
 
@@ -56,7 +55,7 @@ users, and improve the page about
 
 ### Sending and Receiving Grins Online
 
-By default, the Grin wallet will only listen locally, to receive grins from another user, you will need the edit `grin.toml` and change the wallet listening address as below:
+By default, the Grin wallet will only listen locally, to receive grins from another user, you will need the edit `grin-wallet.toml` and change the wallet listening address as below:
 
 ```
 [wallet]
@@ -91,9 +90,9 @@ grin wallet finalize -i <file>.response
 Note that all generated files only contain public keys. A leak can result in loss of the funds involved in the transaction, but will not expose any private keys.
 
 ## Mining
-1. Make sure you're synched up to the tip of the chain (Testnet1 - later on this will be more automatic...) by running `grin server run` and wait 1-2 hours or so until you reach the tip of chain and see the debug message "Disabling sync"
+1. Make sure you're synched up to the tip of the chain by running `grin server run` or just `grin` and wait a few minutes (for current height on 100k in Testnet3 and with default fast sync mode) or so until you reach the tip of chain and see the debug message "Disabling sync"
 2. [Build grin-miner](https://github.com/mimblewimble/grin-miner/blob/master/doc/build.md). If you do this on the same machine that the grin node runs on, they are configured to communicate with each other by default.
-3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 5GB free. Update grin.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
+3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 5GB free. Update grin-miner.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
 
 There are detailed instructions on how to build the GPU plugin and how to configure various plugins [in this forum post](https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152)
 
@@ -104,8 +103,7 @@ When you run into problems, please see [troubleshooting](https://github.com/mimb
 and ask on [gitter chat](https://gitter.im/grin_community/Lobby).
 
 Especially if you're not sure you've found a new bug,
-[please ask on the chat](https://gitter.im/grin_community/Lobby)
-or on the [maillist](https://launchpad.net/~mimblewimble)
+[please ask on the chat](https://gitter.im/grin_community/Lobby).
 
 And before you file a new bug, please take a quick look through
 [known bugs](https://github.com/mimblewimble/grin/issues?utf8=%E2%9C%93&q=label%3Abug+)
@@ -161,4 +159,4 @@ use node 2's API listener to validate our transaction inputs before sending:
 
     node1$ grin wallet -p "password" -a "http://127.0.0.1:20001" send -d "http://127.0.0.1:35000" 20000
 
-The grin.toml configuration file has further information about the various options available.
+The `grin-server.toml` and `grin-wallet.toml` configuration files have further information about the various options available.
