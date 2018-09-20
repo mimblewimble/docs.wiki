@@ -1,4 +1,5 @@
-Notes:  
+**Notes:**
+
 _Consider the source_ - My background in Risk Management comes from working in the finance industry, where I was the senior manager of the RM department, for a small/medium non-US based firm. My experience is all in high level Financial RM and I have no experience dealing with IT Risk Management. The objective of my department was always to maximize shareholder value. Following I will try to focus on laying out the process behind Risk Management and tailoring these, as best I can, to Grin's particular situation.   
 
 _ISO31000_ - From time to time I may refer to this document out of convenience and not because it is definitive. While the ISO31000 has some good definitions, it is designed for corporations, and is poor on specifics and riddled with omissions, thus I will deviate significantly from its guidelines here.   
@@ -97,7 +98,8 @@ Each risk needs to be defined by their:
     - What is the impact they will have if not addressed?
 
 # My proposal for how Grin should do this
-Put a link to another page here
+
+[See Risk Identification Page](https://github.com/mimblewimble/docs/wiki/Risk-Identification)
 
 ## Analysis 
 Then for each Threat we need to do the following:
