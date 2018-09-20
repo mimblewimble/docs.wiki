@@ -1,5 +1,5 @@
 Notes:  
-_Consider the source _ - My background in Risk Management comes from working in the finance industry, where I was the senior manager of the RM department, for a small/medium non-US based firm. My experience is all in high level Financial RM and I have no experience dealing with IT Risk Management. The objective of my department was always to maximize shareholder value. Following I will try to focus on laying out the process behind Risk Management and tailoring these, as best I can, to Grin's particular situation.   
+_Consider the source_ - My background in Risk Management comes from working in the finance industry, where I was the senior manager of the RM department, for a small/medium non-US based firm. My experience is all in high level Financial RM and I have no experience dealing with IT Risk Management. The objective of my department was always to maximize shareholder value. Following I will try to focus on laying out the process behind Risk Management and tailoring these, as best I can, to Grin's particular situation.   
 
 _ISO31000_ - From time to time I may refer to this document out of convenience and not because it is definitive. While the ISO31000 has some good definitions, it is designed for corporations, and is poor on specifics and riddled with omissions, thus I will deviate significantly from its guidelines here.   
 
@@ -69,7 +69,7 @@ This is what I am doing now, we need to clearly define each phase and each step 
 The yardstick is what you use to determine if the RM system is adding value/working. Typically we do this by comparing the asset or portfolio to other similar assets or portfolios without the same RM system, I suppose we could compare Grin to other cryptocurrencies, but I don't think that price would make a good yardstick here. I think that this should be discussed further. 
 
 ## Identification
-_Note: There is a lot of variation in methodology here, but I will pull upon best practices in enterprise and financial RM to make my recommendations here. _
+_Note: There is a lot of variation in methodology here, but I will pull upon best practices in enterprise and financial RM to make my recommendations here._
 
 There are two Steps to this Phase which must be done for each risk:
 1. Identify
@@ -90,16 +90,11 @@ There are many ways to identify both types of risks, however they can all be bro
 ### Defining Risks
 Each risk needs to be defined by their:
 1. Sources
-
-a. Where do they come from (internal, external, positional, etc)
-
-b. How likely are they to occur   
-
+    - Where do they come from (internal, external, positional, etc)
+    - How likely are they to occur   
 2. Outputs
-
-a. Are they positive or negative
-
-b. What is the impact they will have if not addressed?
+    - Are they positive or negative
+    - What is the impact they will have if not addressed?
 
 # My proposal for how Grin should do this
 Put a link to another page here
