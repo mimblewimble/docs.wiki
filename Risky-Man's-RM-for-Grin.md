@@ -115,7 +115,7 @@ And likewise for each Opportunity
 3. Control - Decide whether and how to address the Opportunity
 
  
-###Control
+### Control
 If you must control the risk, then a cost benefit analysis should be done, for each of the following:
 
 Threats:
