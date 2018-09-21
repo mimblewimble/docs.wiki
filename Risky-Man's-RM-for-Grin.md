@@ -6,6 +6,19 @@ _ISO31000_ - From time to time I may refer to this document out of convenience a
 
 ----
 
+### Contents
+
+- [Intro to Risk Management (RM)](#intro-to-risk-management--rm-)
+  * [What is Risk?](#what-is-risk-)
+  * [What is Risk Management?](#what-is-risk-management-)
+- [RM Phases](#rm-phases)
+  * [1. Planning](#1-planning)
+  * [2. Identification](#2-identification)
+  * [3. Analysis](#3-analysis)
+  * [4. Review](#4-review)
+
+----
+
 # Intro to Risk Management (RM)
 
 ## What is Risk?
