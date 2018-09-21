@@ -9,9 +9,20 @@ DESIRED FORMAT
 
 ***
 
-# Sep 21 2018: PoW#38
+# Sep 21 2018: PoW#39
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
-* The dev team is expanding: @garyyu was added as committer to the repo https://gitter.im/grin_community/dev?at=5b9e02b08909f71f75defaed
+
+# Sep 21 2018: PoW#38
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* 25 Pull Requests were merged in the past week, by 8 unique contributors. https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-14..2018-09-20
+* Mega-PR ready to go ahead of Testnet4 launch. Includes BIP32 support, AggSig, and BulletProof updates. https://github.com/mimblewimble/grin/pull/1501
+* First effort for dual Proof of Work support merged. https://github.com/mimblewimble/grin/pull/1534
+* Start of a Cuckatoo verifier and test-miner in Rust. https://github.com/mimblewimble/grin/pull/1558
+* TLS support for Grin APIs. https://github.com/mimblewimble/grin/pull/1565
+* Automatic binaries for macOS & Linux to be supported for T4, PR ready for review. https://github.com/mimblewimble/grin/pull/1540
+* The full UTXO set can now be verified against the full kernel set for every block without it being prohibitively expensive. https://github.com/mimblewimble/grin/pull/1559 
+* The dev team is expanding: @garyyu was added as committer to the repo. https://gitter.im/grin_community/dev?at=5b9e02b08909f71f75defaed
+* More info here. https://grinnews.substack.com
 
 # Sep 14 2018: PoW#37
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
