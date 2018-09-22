@@ -1,4 +1,4 @@
-Currently, *[a new grin is emitted every second](https://docs.google.com/spreadsheets/d/1b6jNKa_0ft4eMDwGk2kM2Zo2K0MEKZK3ROp3ow_jw_g/edit#gid=0)*, and it's likely to stay that way forever, meaning that the supply rate stays constant. Why? Consider the following points.
+Currently, *a new grin is emitted every second)*, and it's likely to stay that way forever, meaning that the supply rate stays constant. Why? Consider the following points.
 
 ## It's very close to Bitcoin in the first decade
 
