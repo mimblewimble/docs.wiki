@@ -18,7 +18,7 @@ Multiple studies have shown that a considerable amount of coins get lost, burnt 
 
 ## Inflation makes price more stable
 
-Hypothetically, grin's inflation rate will discourage hoarding, improving its distribution. This disincentives "whales," who otherwise have an inordinate amount of control over the price of an asset. The effect whales can have on the future economy is constantly diminished due to constantly diluting their holdings. This should provide much more supply/demand certainty for all types of users, and allowing transparent and natural pricing. Note: this makes it *much* more valuable as a medium of exchange than deflationary currencies.
+Hypothetically, grin's inflation rate will discourage hoarding, improving its distribution. This disincentives "whales," who otherwise have an inordinate amount of control over the price of an asset. The effect whales can have on the future economy is constantly diminished due to constantly diluting their holdings. This should provide much more supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: this makes it *much* more valuable as a medium of exchange than deflationary currencies.
 
 ## Tail emission is required for long term stability
 
