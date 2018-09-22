@@ -16,9 +16,13 @@ Every year that passes makes the overall dilution smaller. After 10 years, this 
 
 Multiple studies have shown that a considerable amount of coins get lost, burnt and generally disappear from circulation with no chance to get them back. The rate at which coins get lost has been conservatively estimated at 2%, but is likely slightly higher. 
 
+## Inflation makes price more stable
+
+Hypothetically, grin's inflation rate will discourage hoarding, improving its distribution. This disincentives "whales," who otherwise have an inordinate amount of control over the price of an asset. The effect whales can have on the future economy is also diminished due to constantly diluting their holdings. This should provide much more certainty for all types of users, and makes supply/deman much more transparent and natural. Note: this makes it *much* more valuable as a medium of exchange than deflationary currencies.
+
 ## Tail emission is required for long term stability
 
-Miners need incentives to secure the chain beyond only fees.
+Cryptocurrencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
 ## There are already better store of values or "get rich quick" coins
 
