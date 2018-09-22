@@ -2,7 +2,7 @@ Currently, *[a new grin is emitted every second](https://docs.google.com/spreads
 
 ## It's very close to Bitcoin in the first decade
 
-Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 25% less. Compare that to daily price fluctuations.
+Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 25% less. Compare that to daily price fluctuations. 
 
 ## It's even more similar to Ethereum
 
@@ -10,7 +10,7 @@ Ethereum's reward stayed at 5 ether per block until late 2017. It then changed t
 
 ## New supply falls below 10% after 10 years
 
-Every year that passes makes the overall dilution smaller. After 10 years, this falls below 10%. After 20, below 5%.
+Every year that passes makes the overall dilution smaller. After 10 years, this falls below 10%. After 20, below 5%. After 25 years grin will have 4% supply inflation, the same as bitcoin 10 years after its genesis.
 
 ## It's highly likely that at least 2% of coins get lost per year
 
@@ -18,16 +18,16 @@ Multiple studies have shown that a considerable amount of coins get lost, burnt 
 
 ## Inflation makes price more stable
 
-Hypothetically, grin's inflation rate will discourage hoarding, improving its distribution. This disincentives "whales," who otherwise have an inordinate amount of control over the price of an asset. The effect whales can have on the future economy is also diminished due to constantly diluting their holdings. This should provide much more certainty for all types of users, and makes supply/deman much more transparent and natural. Note: this makes it *much* more valuable as a medium of exchange than deflationary currencies.
+Hypothetically, grin's inflation rate will discourage hoarding, improving its distribution. This disincentives "whales," who otherwise have an inordinate amount of control over the price of an asset. The effect whales can have on the future economy is constantly diminished due to constantly diluting their holdings. This should provide much more supply/demand certainty for all types of users, and allowing transparent and natural pricing. Note: this makes it *much* more valuable as a medium of exchange than deflationary currencies.
 
 ## Tail emission is required for long term stability
 
-Cryptocurrencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
+Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
 ## There are already better store of values or "get rich quick" coins
 
-Grin is privacy and scalability focused. Its qualities are better utilized as a medium of exchange, than as a store of value.
+Grin is privacy and scalability focused. Its qualities are better utilized as a medium of exchange than as a store of value.
 
 ## It will get forked into a "get rich quick" coin
 
-Fine. But the keyword in "get rich quick" is _quick_. Moderate yearly variations in supply are fairly slow in comparison.
+Fine. But the keyword in "get rich quick" is _quick_. Moderate yearly variations in supply are fairly slow in comparison. Grin isn't for getting rich quick.
