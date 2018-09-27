@@ -63,7 +63,9 @@ By default, the Grin wallet will only listen locally, to receive grins from anot
 api_listen_interface = "0.0.0.0"
 ```
 
-Also verify that port 13415 is open. You may need to set up port forwarding on your network router. Finally, when transacting, both the sender and recipient should be running the latest version of the wallet code to ensure compatibility.
+Also verify that port 13415 is open. You may need to set up port forwarding on your network router. 
+
+Finally, initialize the wallet listener with `grin wallet listen`. When transacting, both the sender and recipient should be running the latest version of the wallet code to ensure compatibility.
 
 ### Sending and Receiving Grins Offline
 
