@@ -8,9 +8,18 @@ DESIRED FORMAT
 ```
 
 ***
-
-# Sep 21 2018: PoW#39
+# Oct 5 2018Ö PoW#40
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Sep 28 2018: PoW#39
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* 22 Pull Requests were merged in the past week, by 6 unique contributors. https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-21..2018-09-28
+* Implement Basic Auth for API and Owner API merged. https://github.com/mimblewimble/grin/pull/1566
+* Rust Cuckatoo for verifier and test-miner merged. https://github.com/mimblewimble/grin/pull/1558
+* Scheduled size upgrades adopted for the ASIC-friendly PoW. https://www.grin-forum.org/t/scheduled-pow-upgrades-proposal/820
+* More governance meeting notes. https://www.grin-forum.org/t/meeting-notes-governance-sep-25-2018/874
+* TMGOX.com: Grin swag shop by @0xb100d with 100% of profits donated to Grin dev fund. https://tmgox.com
+* More Grin info here. https://grinnews.substack.com
 
 # Sep 21 2018: PoW#38
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
