@@ -8,7 +8,7 @@ DESIRED FORMAT
 ```
 
 ***
-# Oct 5 2018Ö PoW#40
+# Oct 5 2018: PoW#40
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Sep 28 2018: PoW#39
