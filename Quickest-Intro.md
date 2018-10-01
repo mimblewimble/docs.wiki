@@ -1,14 +1,15 @@
 # tl;dr - What is Grin?
 
-## It is very
+## Grin is
 - private
 - efficient
 - interactive (*)
 
 (*) so you mostly can't send coins to incorrect/unused addresses
 
-## It is NOT
-- a HODL coin
-- yet released
+## Grin is NOT
+- a HODL coin ($)
+- released
 - unfairly rewarding anyone (devs, ASIC makers)
-- strictly limited supply (the inflation is absolute, so seen in % it drop very quickly)
+
+($) supply is 1 Grin/second forever, which means the inflation seen in % drops very quickly down to approximately 0.
