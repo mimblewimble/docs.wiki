@@ -147,7 +147,7 @@ https://www.unicode.org/charts/PDF/U2600.pdf
 * ⌛  hourglas... time is still money... 9,000⌛   please!
 * 🌞 _****wow!** sun with face... that one is pretty good.**_
 
-feeling more and more like picking something simple like the letter G is the wrong choice. what fun to have so much creative freedom...and people may  be writing it on checks and the tip line of checks!!
+feeling more and more like picking something simple like the letter G is the wrong choice. what fun to have so much creative freedom...and people may  be writing it on checks and the tip line of receipts!
 
 * ☠ skull and cross bones... theres a grin in there somewhere
 * 🕱  another render, supposed to be b lack
