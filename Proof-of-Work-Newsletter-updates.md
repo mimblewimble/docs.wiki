@@ -8,8 +8,14 @@ DESIRED FORMAT
 ```
 
 ***
+# Oct 12 2018: PoW#41
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
 # Oct 5 2018: PoW#40
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* Grin General Fund set up and is now accepting donations. Any help to get Grin ready for Mainnet is appreciated. https://grin-tech.org/general_funding.html 
+* Grincon0 announced - Join us on November 9 in Berlin for the 1st ever conference on Grin and Mimblewimble. More details to follow. https://www.meetup.com/MimbleWimble-Grin-Berlin/events/255304837/ 
+* More Grin info here. https://grinnews.substack.com
 
 # Sep 28 2018: PoW#39
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
