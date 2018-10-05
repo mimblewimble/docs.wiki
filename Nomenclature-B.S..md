@@ -62,6 +62,7 @@ From this document: http://bora.uib.no/bitstream/handle/1956/10699/MUFI-Alphabet
 doesnt show
 
 These are very good old English... very in the style of.
+http://www.wikiwand.com/en/Insular_G
 * ᵹ &gins; 1D79 PhonExt LATIN SMALL LETTER INSULAR G
 * Ᵹ &Gins; A77D LatExtD LATIN CAPITAL LETTER INSULAR G
 * ꝿ &ginsturn; A77F LatExtD LATIN SMALL LETTER TURNED INSULAR G
