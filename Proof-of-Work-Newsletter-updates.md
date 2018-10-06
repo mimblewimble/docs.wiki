@@ -13,6 +13,13 @@ DESIRED FORMAT
 
 # Oct 5 2018: PoW#40
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* 34 Pull Requests were merged in the past week, by 7 unique contributors.
+https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-09-28..2018-10-05
+* We're getting ready for Testnet 4, target is to release within the next two weeks. https://github.com/mimblewimble/grin/issues?q=is%3Aopen+is%3Aissue+milestone%3ATestnet4
+* There's been misc efforts to wrestle down sync issues on T3 this week, as soon as these look resolved a separate T4 branch will be introduced for testing purposes.
+* Cuckoo-miner repo, the library that builds miner plugins for inclusion in other projects, has been updated with two new cuckatoo miners.  https://github.com/mimblewimble/cuckoo-miner
+* Grin-miner also updated to use these new cuckatoo miners. https://github.com/mimblewimble/grin-miner
+* Effort to organize security and code audits. https://github.com/mimblewimble/grin/issues/1609
 * Grin General Fund set up and is now accepting donations. Any help to get Grin ready for Mainnet is appreciated. https://grin-tech.org/general_funding.html 
 * Grincon0 announced - Join us on November 9 in Berlin for the 1st ever conference on Grin and Mimblewimble. More details to follow. https://www.meetup.com/MimbleWimble-Grin-Berlin/events/255304837/ 
 * More Grin info here. https://grinnews.substack.com
