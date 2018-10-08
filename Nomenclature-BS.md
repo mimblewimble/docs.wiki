@@ -46,7 +46,7 @@ These are all totally free to use for any efforts.
 * Cuthru
 * Langlock
 * Alice (https://tmgox.com/product/alice-embroidered-womens-polo-shirt/)
-* Chesire Cat (in public domain: https://commons.wikimedia.org/wiki/Category:John_Tenniel%27s_illustrations_of_Alice%27s_Adventures_in_Wonderland#/media/File:De_Alice%27s_Abenteuer_im_Wunderland_Carroll_pic_24.jpg)
+* Chesire Cat (immensely cool and in public domain: https://upload.wikimedia.org/wikipedia/commons/8/8a/Arthur_Rackham_Cheshire_Cat.jpeg)
 
 # Currency name [Solved]
 In what units do we measure the grin currency?
