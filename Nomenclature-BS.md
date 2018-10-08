@@ -42,6 +42,12 @@ These are all totally free to use for any efforts.
 * Nod
 * Smirk
 
+# Mascot Names
+* Cuthru
+* Langlock
+* Alice (https://tmgox.com/product/alice-embroidered-womens-polo-shirt/)
+* Chesire
+
 # Currency name [Solved]
 In what units do we measure the grin currency?
 * grins (milli, micro, etc).
