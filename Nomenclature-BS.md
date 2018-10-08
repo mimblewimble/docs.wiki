@@ -48,6 +48,8 @@ In what units do we measure the grin currency?
 * Winks and Nods?
 
 # Currency Symbol
+Discussion: https://www.grin-forum.org/t/currency-symbol-other-bs/484
+
 * we could do something absolutely evil and comandeer the symbol for generic currency... ¤ ... ¤333 .... https://en.wikipedia.org/wiki/Currency_sign_(typography) it is the universal ISO symbol for money............................... i feel like i've peekend inside pandora's box. **GOODNESS I like this one.** It's like a glitch in the matrix.... and very philosophicala symbolic.
 
 
