@@ -15,7 +15,7 @@ GRIN (GOBLINS' Righteous Intergalactic Network)
 
 # Council Name
 What do we call the "technomity" aka the Council of Grin, given it certainly doesn't matter, and there are so many fun witchy things to choose from? This group will be cited by name when future upgrades, discussions, and decisions arise. Some ideas:
-* The GAMUT (GOBLINs Adhocratic Magical Undertakings Thing) (Who runs the GAMUT? https://en.wiktionary.org/wiki/run_the_gamut) https://en.wikipedia.org/wiki/Thing_(assembly) also referencet to supreme wizard court in harry potter, the Wizengamot.
+* The GAMUT (GOBLINs Adhocratic Magical Undertakings Thing) (Who runs the GAMUT? https://en.wiktionary.org/wiki/run_the_gamut) https://en.wikipedia.org/wiki/Thing_(assembly) also referencet to supreme wizard court in harry potter, the Wizengamot. https://en.wikipedia.org/wiki/Adhocracy
 * Prefects or præfectus/praefectus/praefectii- leadership, appear in harry potter books as upperclassmen.
 * Spontaneous Order of GOBLINS
 * GOBLINS (GRIN's Own Beaurocracy of Laborers, Improvers, Nurturers and Scientists or GRIN's Own Beurocracy of Learned Integrators Negotiators and Scientists)
