@@ -12,5 +12,9 @@ The following table is meant to explain the standard 1-9 scale for risk manageme
 | 6 | 12.38% | Margins destroying/doubling think 10-20% impact on goal. | Median time to occur =  4 years. Likely to occur every few years. | Studied it and work with it. |
 | 7 | 24.75% | Can set you back/ahead multiple year, think 25%. | Median time to occur =  2 years. Decent chance to occur on any year, but sometimes going multiple years without. | Career focus, I am the organizational expert. | 
 | 8 | 49.50% | Business destroying/making will likely have to sell off or restructure in some way, will no longer be within the original scope. | Happens almost every year with rare breaks | Career focus + relevant master's degree/PHD etc. |
-| 9 | 99.00% | Total transformation, either a complete loss on the down side or a once a lifetime lotto win take the money and run situation on the upside. | Likely to occur more than once a year and almost guaranteed to happen at least once every year. | One of the global authorities. |
+| 9 | 99.00% | Total transformation, either a complete loss on the downside or a once a lifetime lotto win take the money and run situation on the upside. | Likely to occur more than once a year and almost guaranteed to happen at least once every year. | One of the global authorities. |
       
+
+# Brainstorm
+
+The best way to do this would be some sort of spreadsheet that can be edited or written to by many people, such as Google doc or something. The key is that anyone can add risks and then each person can weigh in on each risk. 
