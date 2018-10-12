@@ -10,10 +10,10 @@ DESIRED FORMAT
 ***
 # Oct 12 2018: PoW#41
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* Request For Funding of a Security audit. Please help if you can! https://grin-tech.org/sec_audit.html
 * 36 Pull Requests were merged in the past week, by 7 unique contributors.
 https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-06..2018-10-12
-* Testnet 4 branch has been created, any new PRs before T4 is live will now need to be cherry-picked to the T4 branch. https://github.com/mimblewimble/grin/tree/milestone/testnet4
-* Request For Funding for the Security audit. https://grin-tech.org/sec_audit.html
+* Testnet 4, the last testnet before mainnet, now has its own branch getting ready for release. https://github.com/mimblewimble/grin/tree/milestone/testnet4
 * Project management tracking has moved to its own dedicated repo. https://github.com/mimblewimble/grin-pm
 * Governance meeting notes. https://github.com/mimblewimble/grin-pm/blob/master/notes/20181009-meeting-governance.md
 * More Grin info here. https://grinnews.substack.com
