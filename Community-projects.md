@@ -17,7 +17,7 @@
 
 # Mining Pools
 
-* [Grinpool.us](http://grinpool.us) by @bladedoyle
+* [Grinpool.us](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [GrinMint](http://www.grinmint.com) by BlockCypher
 
 # Work-in-progresses
