@@ -31,7 +31,7 @@
   A is a preimage of B if B = hash(A)
 
 `sumtree`
-   used before - replaced with something similar but witout including any sums
+   used before - replaced with something similar but without including any sums
 
 ### Elliptic algebra
 
