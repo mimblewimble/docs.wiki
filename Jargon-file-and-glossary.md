@@ -38,7 +38,7 @@
 `C`
   is a Pedersen commitment (homomorphic commitment) [(defined here)](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt). `C = rG+vH`
 
-`G` and `H` are fixed nothing-up-my-sleeve elliptic curve group generators.
+`G` and `H` are fixed nothing-up-my-sleeve elliptic curve group generators / generator points, from which we can create an elliptic curve. Often referred to as "curves" to keep explanations easier to follow. (TODO: explain how G and H are related)
 
 `v` is the amount. 
 
