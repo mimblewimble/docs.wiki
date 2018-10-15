@@ -13,7 +13,7 @@
 
 # Marketplaces/Exchanges
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by @0xb100d
-* [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development]((https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
+* [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
 
 # Mining Pools
 
