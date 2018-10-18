@@ -82,7 +82,17 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### Ping
 
+| Size | Name            | Data Type | Description/Comments                                                                                |
+|------|-----------------|-----------|-----------------------------------------------------------------------------------------------------|
+| 8    | TotalDifficulty | uint64    | Total difficulty accumulated by the sender. Used to check whether sync may be needed.               |
+| 8    | Height          | uint64    | Total block height accumulated by the sender. See: https://github.com/mimblewimble/grin/issues/1779 |
+
 ##### Pong
+
+| Size | Name            | Data Type | Description/Comments                                                                                |
+|------|-----------------|-----------|-----------------------------------------------------------------------------------------------------|
+| 8    | TotalDifficulty | uint64    | Total difficulty accumulated by the sender. Used to check whether sync may be needed.               |
+| 8    | Height          | uint64    | Total block height accumulated by the sender. See: https://github.com/mimblewimble/grin/issues/1779 |
 
 ##### GetPeerAddrs
 
