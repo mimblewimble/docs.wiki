@@ -55,6 +55,22 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 | 4/16 | IPAddress       | uint8[4]/uint16[8] | The IP address. 4 octets for IPv4 or 8 hexadecets for IPv6. |
 | 2    | Port            | uint16             | The TCP/IP port number.                                     |
 
+##### BlindingFactor
+
+##### CapabilitiesMask
+
+##### TransactionBody
+
+| Size | Name    | Data Type  | Description/Comments                                                     |
+|------|---------|------------|--------------------------------------------------------------------------|
+| ?    | Inputs  | TxInput[]  | List of inputs spent by the transaction.                                 |
+| ?    | Outputs | TxOutput[] | List of outputs the transaction produces.                                |
+| ?    | Kernels | TxKernel[] | List of kernels that make up this transaction (usually a single kernel). |
+
+##### CompactBlockBody
+
+##### ProofOfWork
+
 #### Messages
 
 ##### Error
@@ -145,19 +161,65 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### GetBlock
 
+| Size | Name      | Data Type | Description/Comments                           |
+|------|-----------|-----------|------------------------------------------------|
+| 32   | BlockHash | Hash      | The Blake2b hash of the block being requested. |
+
 ##### Block
+
+| Size | Name   | Data Type       | Description/Comments                                                 |
+|------|--------|-----------------|----------------------------------------------------------------------|
+| 405  | Header | BlockHeader     | The block header.                                                    |
+| ?    | Body   | TransactionBody | The block transaction containing the inputs, outputs, and kernel(s). |
 
 ##### GetCompactBlock
 
+| Size | Name      | Data Type | Description/Comments                                   |
+|------|-----------|-----------|--------------------------------------------------------|
+| 32   | BlockHash | Hash      | The Blake2b hash of the compact block being requested. |
+
 ##### CompactBlock
+
+| Size | Name   | Data Type        | Description/Comments                                                 |
+|------|--------|------------------|----------------------------------------------------------------------|
+| 405  | Header | BlockHeader      | The header with metadata and commitments to the rest of the data.    |
+| 8    | Nonce  | uint64           | Nonce for connection specific short_ids.                             |
+| ?    | Body   | CompactBlockBody | Container for out_full, kern_full and kern_ids in the compact block. |
 
 ##### StemTransaction
 
+| Size | Name   | Data Type       | Description/Comments                                                |
+|------|--------|-----------------|---------------------------------------------------------------------|
+| 32   | Offset | BlindingFactor  | The kernel "offset" k2.                                             |
+| ?    | Body   | TransactionBody | The transaction body containing the inputs, outputs, and kernel(s). |
+
 ##### Transaction
+
+| Size | Name   | Data Type       | Description/Comments                                                |
+|------|--------|-----------------|---------------------------------------------------------------------|
+| 32   | Offset | BlindingFactor  | The kernel "offset" k2.                                             |
+| ?    | Body   | TransactionBody | The transaction body containing the inputs, outputs, and kernel(s). |
 
 ##### TxHashSetRequest
 
+| Size | Name      | Data Type | Description/Comments                                                  |
+|------|-----------|-----------|-----------------------------------------------------------------------|
+| 32   | BlockHash | Hash      | Blake2b hash of the block for which the TxHashSet should be provided. |
+| 8    | Height    | uint64    | Height of the corresponding block.                                    |
+
 ##### TxHashSetArchive
+
+The response to a TxHashSetRequest. Includes a zip stream of the archive after the message body.
+
+| Size | Name      | Data Type | Description/Comments                                            |
+|------|-----------|-----------|-----------------------------------------------------------------|
+| 32   | BlockHash | Hash      | Blake2b hash of the block for which the txhashset are provided. |
+| 8    | Height    | uint64    | Height of the corresponding block.                              |
+| 8    | Bytes     | uint64    | Size in bytes of the archive.                                   |
+
 
 ##### BanReason
 
+| Size | Name      | Data Type        | Description/Comments    |
+|------|-----------|------------------|-------------------------|
+| 4    | BanReason | ReasonForBanEnum | The reason for the ban. |
