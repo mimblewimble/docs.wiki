@@ -1,8 +1,8 @@
-### P2P Messages
+## P2P Messages
 
 #### WARNING: This document is still in progress and has not yet been reviewed by any of the core Grin developers.
 
-#### Message Types
+### Message Types
 
 There are currently 19 different types of P2P Messages:
 
@@ -28,7 +28,7 @@ There are currently 19 different types of P2P Messages:
 | 17 | TxHashSetArchive | The transaction hashset in response to the TxHashSetRequest message.                                                                     |
 | 18 | BanReason        | Contains the reason your node was banned by a peer.                                                                                      |
 
-#### Message structure
+### Message structure
 
 All P2P messages follow a generic message structure as follows.
 
@@ -41,9 +41,7 @@ All P2P messages follow a generic message structure as follows.
 
 TODO: Provide example
 
-#### Common structures
-
-TODO: Populate common structures
+### Common structures
 
 Variable-length strings are encoded in UTF8, and are preceded with a uint64 indicating their lengths.
 
@@ -55,9 +53,16 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 | 4/16 | IPAddress       | uint8[4]/uint16[8] | The IP address. 4 octets for IPv4 or 8 hexadecets for IPv6. |
 | 2    | Port            | uint16             | The TCP/IP port number.                                     |
 
-##### BlindingFactor
-
 ##### CapabilitiesMask
+
+| Value | Name              | Description                                                                |
+|-------|-------------------|----------------------------------------------------------------------------|
+| 0x00  | Unknown           | We don't know (yet) what the peer can do.                                  |
+| 0x01  | Full History      | Full archival node, has the whole history without any pruning.             |
+| 0x02  | TxHashSet History | Can provide block headers and the TxHashSet for some recent-enough height. |
+| 0x04  | Peer List         | Can provide a list of healthy peers.                                       |
+| 0x06  | Fast Sync Node    | Both "TxHashSet History" and "Peer List"                                   |
+| 0x07  | Full Node         | "Full History", "TxHashSet History", and "Peer List"                       |
 
 ##### TransactionBody
 
@@ -69,9 +74,21 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### CompactBlockBody
 
+| Size | Name        | Data Type  | Description/Comments                                                                    |
+|------|-------------|------------|-----------------------------------------------------------------------------------------|
+| ?    | FullOutputs | TxOutput[] | List of full outputs - specifically the coinbase output(s).                             |
+| ?    | FullKernels | TxKernel[] | List of full kernels - specifically the coinbase kernel(s).                             |
+| ?    | KernelIds   | ShortId[]  | List of transaction kernels, excluding those in the full list. Each ShortId is 6 bytes. |
+
+##### TxInput
+
+##### TxOutput
+
+##### TxKernel
+
 ##### ProofOfWork
 
-#### Messages
+### Messages
 
 ##### Error
 
