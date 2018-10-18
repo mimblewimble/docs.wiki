@@ -47,6 +47,14 @@ TODO: Populate common structures
 
 Variable-length strings are encoded in UTF8, and are preceded with a uint64 indicating their lengths.
 
+##### SocketAddress
+
+| Size | Name            | Data Type          | Description/Comments                                        |
+|------|-----------------|--------------------|-------------------------------------------------------------|
+| 1    | IPAddressFamily | uint8              | Identifies the IP address family. 0 = IPv4, 1 = IPv6.       |
+| 4/16 | IPAddress       | uint8[4]/uint16[8] | The IP address. 4 octets for IPv4 or 8 hexadecets for IPv6. |
+| 2    | Port            | uint16             | The TCP/IP port number.                                     |
+
 #### Messages
 
 ##### Error
