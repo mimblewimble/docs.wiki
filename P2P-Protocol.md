@@ -104,6 +104,10 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### GetPeerAddrs
 
+| Size | Name         | Data Type        | Description/Comments                   |
+|------|--------------|------------------|----------------------------------------|
+| 1    | Capabilities | CapabilitiesMask | The capabilities the peer should have. |
+
 ##### PeerAddrs
 
 ##### GetHeaders
