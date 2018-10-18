@@ -110,6 +110,10 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### PeerAddrs
 
+| Size | Name  | Data Type       | Description/Comments                                                      |
+|------|-------|-----------------|---------------------------------------------------------------------------|
+| ?    | Peers | SocketAddress[] | Peer addresses that match the criteria from the GetPeerAddresses request. |
+
 ##### GetHeaders
 
 ##### Header
