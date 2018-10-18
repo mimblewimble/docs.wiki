@@ -71,6 +71,15 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### Shake
 
+| Size | Name            | Data Type        | Description/Comments                                                                       |
+|------|-----------------|------------------|--------------------------------------------------------------------------------------------|
+| 4    | Version         | uint32           | Protocol version of the sender.                                                            |
+| 1    | Capabilities    | CapabilitiesMask | Bitmask representing the capabilities of the sender.                                       |
+| 8    | Nonce           | uint64           | Randomly generated for each handshake to help detect connections to yourself.              |
+| 32   | Hash            | uint8[32]        | Genesis block of the current chain. Testnet1/2/3 and mainnet all have a different genesis. |
+| 8    | TotalDifficulty | uint64           | Total difficulty accumulated by the sender. Used to check whether sync may be needed.      |
+| ?    | UserAgent       | String           | Name and version of the software. Example: "MW/Grin 0.1.2"                                 |
+
 ##### Ping
 
 ##### Pong
