@@ -116,9 +116,32 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 
 ##### GetHeaders
 
+| Size | Name   | Data Type | Description/Comments                                             |
+|------|--------|-----------|------------------------------------------------------------------|
+| ?    | Hashes | Hash[]    | The 32-byte Blake2b hashes of the block headers being requested. |
+
 ##### Header
 
+| Size | Name              | Data Type      | Description/Comments                                                           |
+|------|-------------------|----------------|--------------------------------------------------------------------------------|
+| 2    | Version           | uint16         | The version of the block.                                                      |
+| 8    | Height            | uint64         | Height of this block since the genesis block (height 0).                       |
+| 32   | Previous          | Hash           | Blake2b hash of the block previous to this in the chain.                       |
+| 8    | Timestamp         | uint64         | Timestamp at which the block was built.                                        |
+| 32   | OutputRoot        | Hash           | Merklish root of all the commitments in the TxHashSet.                         |
+| 32   | RangeProofRoot    | Hash           | Merklish root of all range proofs in the TxHashSet.                            |
+| 32   | KernelRoot        | Hash           | Merklish root of all transaction kernels in the TxHashSet.                     |
+| 32   | TotalKernelOffset | BlindingFactor | Total accumulated sum of kernel offsets since genesis block.                   |
+| 33   | TotalKernelSum    | Commitment     | Total accumulated sum of kernel commitments since genesis block.               |
+| 8    | OutputMMRSize     | uint64         | Total size of the output Merkle Mountain Range(MMR) after applying this block. |
+| 8    | KernelMMRSize     | uint64         | Total size of the kernel MMR after applying this block.                        |
+| 178  | POW               | ProofOfWork    | Proof of work and related.                                                     |
+
 ##### Headers
+
+| Size | Name    | Data Type     | Description/Comments                                                     |
+|------|---------|---------------|--------------------------------------------------------------------------|
+| ?    | Headers | BlockHeader[] | The headers matching the hashes provided in the GetBlockHeaders request. |
 
 ##### GetBlock
 
