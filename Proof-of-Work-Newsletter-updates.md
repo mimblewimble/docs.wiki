@@ -12,11 +12,10 @@ DESIRED FORMAT
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Oct 19 2018: PoW#42
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Testnet 4 went live! Last net before mainnet, hopefully. Lots of work on PoW, mining, aggsig, bulletproofs, BIP-32, and more. https://www.grin-forum.org/t/grin-testnet-4-launch-announcement/993
 * Security & Code audit prep work is progressing. https://github.com/mimblewimble/grin/issues/1609
-* Dev meeting notes (TBC)
-* Yeast update (TBC)
+* Notes from Tuesday's dev meeting, planning T4, and discussing BetterHash protocol and DHT-style setups. https://github.com/mimblewimble/grin-pm/blob/master/notes/20181016-meeting-development.md
 * 45 Pull Requests were merged in the past week, by 10 unique contributors.
 https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-13..2018-10-19
 * More Grin info here. https://grinnews.substack.com
