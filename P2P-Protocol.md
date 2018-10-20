@@ -2,6 +2,9 @@
 
 #### WARNING: This document is still in progress and has not yet been reviewed by any of the core Grin developers.
 
+* All fields are serialized in Big-Endian byte order unless otherwise specified.
+* Variable-length strings (VAR_STR) are encoded in UTF8, and are preceded with a uint64 indicating their lengths.
+
 ### Message Types
 
 There are currently 19 different types of P2P Messages:
@@ -32,18 +35,16 @@ There are currently 19 different types of P2P Messages:
 
 All P2P messages follow a generic message structure as follows.
 
-| Size | Name    | Data Type       | Description/Comments                                                           |
-|------|---------|-----------------|--------------------------------------------------------------------------------|
-| 2    | Magic   | uint8[2]        | Magic number used to identify Grin packets. Always hard-coded as {0x1E, 0xC5}. |
-| 1    | Type    | MessageTypeEnum | Identifier of the packet content.                                              |
-| 8    | Length  | uint64          | The total length of the message. This will be 11 + the payload size.           |
-| ?    | Payload | uint8[]         | The actual data.                                                               |
+| Size | Name    | Data Type       | Description/Comments                                                              |
+|------|---------|-----------------|-----------------------------------------------------------------------------------|
+| 2    | Magic   | uint8[2]        | Magic number used to identify Grin packets. Always hard-coded as {0x1E, 0xC5}.    |
+| 1    | Type    | MessageTypeEnum | Identifier of the packet content.                                                 |
+| 8    | Length  | uint64          | The total length of the message. This will not include the header size (11 bytes).|
+| ?    | Payload | uint8[]         | The actual data.                                                                  |
 
 TODO: Provide example
 
 ### Common structures
-
-Variable-length strings are encoded in UTF8, and are preceded with a uint64 indicating their lengths.
 
 ##### SocketAddress
 
@@ -95,7 +96,7 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 | Size | Name    | Data Type | Description/Comments                         |
 |------|---------|-----------|----------------------------------------------|
 | 4    | Code    | uint32    | Error Code. TODO: Determine possible values. |
-| ?    | Message | String    | Slightly more user-friendly message          |
+| ?    | Message | VAR_STR   | Slightly more user-friendly message          |
 
 ##### Hand
 
@@ -104,11 +105,11 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 | 4    | Version         | uint32           | Protocol version of the sender.                                                            |
 | 1    | Capabilities    | CapabilitiesMask | Bitmask representing the capabilities of the sender.                                       |
 | 8    | Nonce           | uint64           | Randomly generated for each handshake to help detect connections to yourself.              |
-| 32   | Hash            | uint8[32]        | Genesis block of the current chain. Testnet1/2/3 and mainnet all have a different genesis. |
 | 8    | TotalDifficulty | uint64           | Total difficulty accumulated by the sender. Used to check whether sync may be needed.      |
 | 7/19 | SenderAddress   | SocketAddress    | Network address of the sender. 7 bytes for IPv4 or 19 bytes for IPv6.                      |
 | 7/19 | ReceiverAddress | SocketAddress    | Network address of the receiver. 7 bytes for IPv4 or 19 bytes for IPv6.                    |
-| ?    | UserAgent       | String           | Name and version of the software. Example: "MW/Grin 0.1.2"                                 |
+| ?    | UserAgent       | VAR_STR          | Name and version of the software. Example: "MW/Grin 0.1.2"                                 |
+| 32   | Hash            | uint8[32]        | Genesis block of the current chain. Testnet1/2/3 and mainnet all have a different genesis. |
 
 ##### Shake
 
@@ -117,9 +118,9 @@ Variable-length strings are encoded in UTF8, and are preceded with a uint64 indi
 | 4    | Version         | uint32           | Protocol version of the sender.                                                            |
 | 1    | Capabilities    | CapabilitiesMask | Bitmask representing the capabilities of the sender.                                       |
 | 8    | Nonce           | uint64           | Randomly generated for each handshake to help detect connections to yourself.              |
-| 32   | Hash            | uint8[32]        | Genesis block of the current chain. Testnet1/2/3 and mainnet all have a different genesis. |
 | 8    | TotalDifficulty | uint64           | Total difficulty accumulated by the sender. Used to check whether sync may be needed.      |
-| ?    | UserAgent       | String           | Name and version of the software. Example: "MW/Grin 0.1.2"                                 |
+| ?    | UserAgent       | VAR_STR          | Name and version of the software. Example: "MW/Grin 0.1.2"                                 |
+| 32   | Hash            | uint8[32]        | Genesis block of the current chain. Testnet1/2/3 and mainnet all have a different genesis. |
 
 ##### Ping
 
