@@ -146,12 +146,14 @@ TODO: Provide example
 
 | Size | Name  | Data Type       | Description/Comments                                                      |
 |------|-------|-----------------|---------------------------------------------------------------------------|
+| 4    | Size  | uint32_t        | The number of peer addresses received.                                    |
 | ?    | Peers | SocketAddress[] | Peer addresses that match the criteria from the GetPeerAddresses request. |
 
 ##### GetHeaders
 
 | Size | Name   | Data Type | Description/Comments                                             |
 |------|--------|-----------|------------------------------------------------------------------|
+| 2    | Size   | uint16_t  | The number of headers being requested.                           |
 | ?    | Hashes | Hash[]    | The 32-byte Blake2b hashes of the block headers being requested. |
 
 ##### Header
@@ -175,6 +177,7 @@ TODO: Provide example
 
 | Size | Name    | Data Type     | Description/Comments                                                     |
 |------|---------|---------------|--------------------------------------------------------------------------|
+| 2    | Size    | uint16_t      | The number of headers received.                                          |
 | ?    | Headers | BlockHeader[] | The headers matching the hashes provided in the GetBlockHeaders request. |
 
 ##### GetBlock
