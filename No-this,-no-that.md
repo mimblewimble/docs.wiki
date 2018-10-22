@@ -1,5 +1,4 @@
 ````
-no scripts
 no addresses
 no visible amounts
 no transaction history
@@ -15,6 +14,5 @@ no premine
 no instamine
 no mining tax
 no masternodes
-no governance
 no room for spam
 `````
