@@ -89,6 +89,14 @@ TODO: Provide example
 
 ##### ProofOfWork
 
+| Size | Name              | Data Type  | Description/Comments                                            |
+|------|-------------------|------------|-----------------------------------------------------------------|
+| 8    | TotalDifficulty   | uint64     | Total accumulated difficulty since genesis block.               |
+| 4    | ScalingDifficulty | uint32     | Difficulty scaling factor between the different proofs of work. |
+| 8    | Nonce             | uint64     | Nonce increment used to mine the block.                         |
+| 1    | EdgeBits          | uint8      | Power of 2 used for the size of the cuckoo graph.               |
+| 336  | ProofNonces       | uint64[42] | The cuckoo proof nonces.                                        |
+
 ### Messages
 
 ##### Error
@@ -162,16 +170,16 @@ TODO: Provide example
 |------|-------------------|----------------|--------------------------------------------------------------------------------|
 | 2    | Version           | uint16         | The version of the block.                                                      |
 | 8    | Height            | uint64         | Height of this block since the genesis block (height 0).                       |
+| 8    | Timestamp         | int64          | Timestamp at which the block was built.                                        |
 | 32   | Previous          | Hash           | Blake2b hash of the block previous to this in the chain.                       |
-| 8    | Timestamp         | uint64         | Timestamp at which the block was built.                                        |
+| 32   | PreviousRoot      | Hash           | Merklish root of all the commitments in the previous block's TxHashSet.        |
 | 32   | OutputRoot        | Hash           | Merklish root of all the commitments in the TxHashSet.                         |
 | 32   | RangeProofRoot    | Hash           | Merklish root of all range proofs in the TxHashSet.                            |
 | 32   | KernelRoot        | Hash           | Merklish root of all transaction kernels in the TxHashSet.                     |
 | 32   | TotalKernelOffset | BlindingFactor | Total accumulated sum of kernel offsets since genesis block.                   |
-| 33   | TotalKernelSum    | Commitment     | Total accumulated sum of kernel commitments since genesis block.               |
 | 8    | OutputMMRSize     | uint64         | Total size of the output Merkle Mountain Range(MMR) after applying this block. |
 | 8    | KernelMMRSize     | uint64         | Total size of the kernel MMR after applying this block.                        |
-| 178  | POW               | ProofOfWork    | Proof of work and related.                                                     |
+| 178  | ProofOfWork       | ProofOfWork    | Proof of work and related.                                                     |
 
 ##### Headers
 
