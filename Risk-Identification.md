@@ -1,4 +1,4 @@
-_Author's note: This is a follow up to [the separate document on Risk Management](https://github.com/mimblewimble/docs/wiki/Risky-Man's-RM-for-Grin)._
+_Author's note: This is a follow up to [[the general intro on Risk Management|Introduction-to-Risk-Management-for-Grin]]._
 
 ----
 
