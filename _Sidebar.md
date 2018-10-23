@@ -42,7 +42,12 @@
 
 **Grin Governance**
 - [[Regarding Foundations|Regarding-Foundations]]
-- [[Regarding Risk Management|Regarding-Risk-Management]]
+
+**Risk Management**
+- [[Intro/overview|Introduction-to-Risk-Management-for-Grin]]
+- [[Risk Identification|risk-identification]]
+- [[Risk Brainstorming|risk-brainstorming]]
+- [[Regarding Risk Management (old)|Regarding-Risk-Management]]
 
 **Proof Of Work**
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
