@@ -22,7 +22,7 @@ Every year that passes makes the overall dilution smaller. After 10 years, this 
 Multiple studies have shown that a considerable amount of coins get lost, burnt and generally disappear from circulation with no chance to get them back. The rate at which coins get lost has been conservatively estimated at 2%, but is likely slightly higher. 
 
 
-## Tail emission is required for long term stability
+## Tail emission may be required for long term stability
 
 Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
