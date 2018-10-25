@@ -2,7 +2,7 @@ Currently, *[a new grin is emitted every second](https://docs.google.com/spreads
 
 ## It's very close to Bitcoin in the first decade
 
-[The first four years of bitcoin emission rate are identical to the first four of grin.](https://plot.ly/~Bobby_Digital/1/#/)Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 33% less. Compare that to daily price fluctuations. 
+[The first four years of bitcoin emission rate are identical to the first four of grin.](https://plot.ly/~Bobby_Digital/1/#/) Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 33% less. Compare that to daily price fluctuations. 
 
 ## It's more similar to Ethereum
 
@@ -21,6 +21,11 @@ Every year that passes makes the overall dilution smaller. After 10 years, this 
 
 Multiple studies have shown that a considerable amount of coins get lost, burnt and generally disappear from circulation with no chance to get them back. The rate at which coins get lost has been conservatively estimated at 2%, but is likely slightly higher. 
 
+
+## Tail emission is required for long term stability
+
+Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
+
 ## Sound money has more to do with transparent emission than a capped supply
 
 One of the pitfalls of monetary inflation in fiat currencies is governments can inflate the monetary supply on a whim. This has been used to disastrous effect throughout history. A sovereign, open source, consensus based currency solves this issue by making the emission policy well known ahead of time, and makes it difficult if not impossible to change. Based on this definition of soundness, grin is just as much "sound money" as bitcoin. Removing central authorities with arbitrary control is much more what makes bitcoin important than the arbitrary amount of its capped supply. There are plenty of cryptocurrencies identical to bitcoin but with smaller capped supplies, can you name any of them?
@@ -28,10 +33,6 @@ One of the pitfalls of monetary inflation in fiat currencies is governments can 
 ## Inflation may make price more stable
 
 As an experimental hypothesis, grin's inflation rate may discourage hoarding, improving its distribution. This disincentivizes "whales," who otherwise have an inordinate amount of control over the price of an asset, and downplays speculative bubbles and price swings. This could provide enhanced supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: bitcoin becoming widely usable as a method of exchange versus a strict store of value depends on the concept of "[Keynesian beauty contests.](https://jpkoning.blogspot.com/2018/10/bitcoin-and-bubble-theory-of-money.html)" The experiment is ongoing.
-
-## Tail emission is required for long term stability
-
-Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
 ## There are already better store of values or "get rich quick" coins
 
