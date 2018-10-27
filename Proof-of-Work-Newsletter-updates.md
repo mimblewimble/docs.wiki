@@ -8,8 +8,23 @@ DESIRED FORMAT
 ```
 
 ***
+# Nov 2 2018: PoW#44
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+
 # Oct 26 2018: PoW#43
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* ASIC Resistant version of the PoW for Mainnet (targeted for GPU miners) proposed, with request for community feedback. https://www.grin-forum.org/t/choice-of-asic-resistant-pow-for-gpu-miners/1017
+* 26 Pull Requests were merged in the past week, by 9 unique contributors.
+https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-20..2018-10-26
+* Grin-miner has been rewritten and rustified, there's never been a better time to get up and running with mining. https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/4 
+* Notes from last week's Governance meeting. Security audits, Fundraising, PoW, Mainnet release timelines in focus. https://github.com/mimblewimble/grin-pm/blob/master/notes/20181023-meeting-governance.md
+* Risk Management Brainstorming is kicking off. https://github.com/mimblewimble/docs/wiki/Risk-Brainstorming
+* Community driven effort to improve the project's main website. https://www.grin-forum.org/t/help-me-design-and-add-content-to-our-site/1035/
+* More preparations for Grincon0, our first conference taking place in Berlin on November 9, attendance is free but likely to cap out. https://grincon.org
+* Grin Hub: A community resource hub for all things Grin and Mimblewimble. http://grin-hub.org
+* More Grin info here. https://grinnews.substack.com
 
 # Oct 19 2018: PoW#42
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
