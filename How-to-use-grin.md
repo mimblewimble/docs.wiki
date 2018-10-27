@@ -78,15 +78,15 @@ This requires 3 operations and 2 message exchanges:
 For each of those steps, we have a simple command:
 
 ```
-# 1. Generates <file> to send 10 grins
-grin wallet send -d <file> 10
-# Send <file> to the receiver
+# 1. Generates <filename> to send 10 grins
+grin wallet send -m file -d <filename> 10
+# Send <filename> to the receiver
 
-# 2. Receiver adds their information, generates <file>.response to provide to the sender
-grin wallet receive -i <file>
+# 2. Receiver adds their information, generates <filename>.response to provide to the sender
+grin wallet receive -i <filename>
 
 # 3. Sender finalizes the transaction, which gets broadcasted
-grin wallet finalize -i <file>.response
+grin wallet finalize -i <filename>.response
 ```
 
 Note that all generated files only contain public keys. A leak can result in loss of the funds involved in the transaction, but will not expose any private keys.
