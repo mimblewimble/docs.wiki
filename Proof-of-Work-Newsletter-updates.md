@@ -14,7 +14,7 @@ DESIRED FORMAT
 
 
 # Oct 26 2018: PoW#43
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * ASIC Resistant version of the PoW for Mainnet (targeted for GPU miners) proposed, with request for community feedback. https://www.grin-forum.org/t/choice-of-asic-resistant-pow-for-gpu-miners/1017
 * 26 Pull Requests were merged in the past week, by 9 unique contributors.
 https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-20..2018-10-26
