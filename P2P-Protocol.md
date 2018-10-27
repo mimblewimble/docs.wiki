@@ -161,7 +161,7 @@ TODO: Provide example
 
 | Size | Name   | Data Type | Description/Comments                                             |
 |------|--------|-----------|------------------------------------------------------------------|
-| 2    | Size   | uint16_t  | The number of headers being requested.                           |
+| 1    | Size   | uint8_t   | The number of headers being requested.                           |
 | ?    | Hashes | Hash[]    | The 32-byte Blake2b hashes of the block headers being requested. |
 
 ##### Header
