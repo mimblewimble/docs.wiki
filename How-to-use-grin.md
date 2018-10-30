@@ -27,7 +27,7 @@ If no configuration file is found, a default configuration file will be auto-gen
 
 At present, the relevant modes of operation are 'server' and 'wallet'. When running in server or wallet mode, any command line switches provided will override the values found in the configuration file.
 
-## Participate on Testnet3
+## Participate on Testnet4
 
 Start by exploring the command line with:
 
@@ -71,8 +71,8 @@ Finally, initialize the wallet listener with `grin wallet listen`. When transact
 
 This requires 3 operations and 2 message exchanges:
 
-1. The sender initiates the transfer, generating a partial transaction file that can be sent in any suitable way: email, dropbox share, a chat app, etc.
-2. The receiver gets the sender's message, and adds their information to it to help complete the transaction. This generates another file that the receiver sends back to the sender.
+1. The sender initiates the transfer, generating a partial transaction file that can be sent in any suitable way: email, dropbox share, pastebin, a chat app, etc.
+2. The receiver gets the sender's message, and adds their information to it to help complete the transaction. This generates a response file that the receiver sends back to the sender.
 3. The sender finalizes the transaction using the file sent back by the receiver. This also sends the transaction to a Grin node automatically to broadcast it.
 
 For each of those steps, we have a simple command:
@@ -92,7 +92,7 @@ grin wallet finalize -i <filename>.response
 Note that all generated files only contain public keys. A leak can result in loss of the funds involved in the transaction, but will not expose any private keys.
 
 ## Mining
-1. Make sure you're synched up to the tip of the chain by running `grin server run` or just `grin` and wait a few minutes (for current height on 100k in Testnet3 and with default fast sync mode) or so until you reach the tip of chain and see the debug message "Disabling sync"
+1. Make sure you're synched up to the tip of the chain by running `grin server run` or just `grin` and wait a few minutes (for current height on 17k in Testnet4 and with default fast sync mode) or so until you reach the tip of chain and see the debug message "Disabling sync"
 2. [Build grin-miner](https://github.com/mimblewimble/grin-miner/blob/master/doc/build.md). If you do this on the same machine that the grin node runs on, they are configured to communicate with each other by default.
 3. Look in the `target/debug/plugins` (or `target/release/plugins`), you will find the mining plugins that have been built. The current fastest CPU plugin is called mean_cpu, and runs best on modern (2015+) Intel CPUs. It requires the AVX2 instruction set and "lots of" RAM - try with 5GB free. Update grin-miner.toml to use your preferred mining plugin, by commenting out the mean_compat_cpu plugin and un-commenting the other faster plugin.
 
