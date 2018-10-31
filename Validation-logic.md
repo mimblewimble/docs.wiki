@@ -45,5 +45,4 @@ In all header difficulty calculations, the difficulty proven by the proof-of-wor
 * Check we have the previous full block (orphan otherwise)
 * Run standalone block validation
 * Validate the MMRs roots and sizes against our header
-
 * Block header goes through full header validation
