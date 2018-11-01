@@ -27,7 +27,7 @@ Confidential Transactions allow the Grin chain to exist without any transferred 
 3 points from the previous section may be a little more subtle but have very important privacy benefits:
 
 1. All transactions are confidential.
-2. Transactions hold very little information.
+2. Transactions hold very little information. In particular, they do not hold any script.
 3. All transactions look like some random bits put together.
 
 As all transactions are confidential, there are no non-confidential transactions that can reveal information about the confidential ones. As transactions hold very little information, there is also very little opportunity for wallets or people to degrade privacy guarantees. And as everything looks like random bits, statistical analysis without additional information is impossible.
