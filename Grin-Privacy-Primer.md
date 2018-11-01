@@ -15,8 +15,8 @@ Grin, as a MimbleWimble implementation, natively uses a transaction format calle
 A Grin transaction has very few pieces of information:
 
 * Inputs, which can be mostly seen as references to past outputs.
-* Outputs that are just a 33 bytes blurb called a commitment, encoding the amount and ownership, and an associated proof that the amount is positive.
-* A proof that the transaction transfers as much from the source as it sends to the destination (no new money creation).
+* Outputs that are just a 33 bytes blurb called a commitment, encoding the amount and ownership, and an associated proof that the amount isn't negative.
+* A proof that the sum of inputs matches the sum outputs plus the fee (no new money creation).
 
 The commitments used in Grin are called "perfectly hiding", meaning that barring any bug, it can be shown that the amounts embedded in them can never be deduced. There are also no addresses, ownership is ensured through a single-use key.
 
