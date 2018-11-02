@@ -1,4 +1,4 @@
-_This document should be accurate up to Grin's mainnet and first hard fork. More privacy-enhancing techniques are likely to be introduced as Grin matures_
+_This document explores Grin's protocol privacy as it is now and up to mainnet. It does not cover privacy implications of building transactions with another party_
 
 When thinking about the level of privacy a system grants, it's most useful to start with what information it leaks. The evaluation of that leakage should not be restricted to information about yourself or a hypothetical user, but also systemically what can be learned about how the system is used. For example, if one can find that half of the purchases done with a cryptocurrency are directed toward Amazon, it's easy to see that asking Amazon for its internal records would likely be very useful to find out more.
 
