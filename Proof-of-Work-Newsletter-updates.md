@@ -1,16 +1,25 @@
 _Weekly updates we send to be included in the [Proof of Work](http://proofofwork.substack.com) email newsletter._
 
-```
-DESIRED FORMAT
-
-* Plain text update. http://optional.URL.to.be.included
-
-```
+> DESIRED FORMAT
+>
+> Plain text update with [URL](http://optional.URL.to.be.included) added.
+>
 
 ***
-# Nov 2 2018: PoW#44
+# Nov 9 2018: PoW#45
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+
+# Nov 2 2018: PoW#44
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* [26 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-27..2018-11-02
+) in the past week, by 10 unique contributors.
+* A [Grin Privacy Primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer), clarifying the degree of privacy the system currently offers.
+* Community effort to [draft our mission statement](https://www.grin-forum.org/t/help-us-write-grins-mission-statement/1114/7).
+* Started looking at [user stories](https://github.com/mimblewimble/grin-web-wallet/issues/9) for our MVP web wallet.
+* [Notes from the latest dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181030-meeting-development.md). Mainly focused on mainnet planning, hard fork on testnet4 targeted for end of November. 
+* Grincon0 is coming up this Friday in Berlin. [Sponsorship packages are now available](https://grin-tech.org/grincon_sponsorship.html), funds will go to our security audit.
+* More Grin info [here](https://grinnews.substack.com).
 
 
 # Oct 26 2018: PoW#43
