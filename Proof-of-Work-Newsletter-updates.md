@@ -19,6 +19,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * Started looking at [user stories](https://github.com/mimblewimble/grin-web-wallet/issues/9) for our MVP web wallet.
 * [Notes from the latest dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181030-meeting-development.md). Mainly focused on mainnet planning, hard fork on testnet4 targeted for end of November. 
 * Grincon0 is coming up this Friday in Berlin. [Sponsorship packages are now available](https://grin-tech.org/grincon_sponsorship.html), funds will go to our security audit.
+* Community designed [special Grin Halloween swag](https://www.grin-forum.org/t/grin-logos-for-community-consideration/155/184) for all trick or treaters.
 * More Grin info [here](https://grinnews.substack.com).
 
 
