@@ -11,7 +11,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 
 # Nov 2 2018: PoW#44
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [26 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-10-27..2018-11-02
 ) in the past week, by 10 unique contributors.
 * A [Grin Privacy Primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer), clarifying the degree of privacy the system currently offers.
