@@ -1,16 +1,16 @@
-_This document explores Grin's protocol privacy as it is now and up to mainnet. It does not cover privacy implications of building transactions with another party_
+_This document explores Grin's protocol privacy as it is now and up to mainnet. It does not cover privacy implications of building transactions with another party._
 
-When thinking about the level of privacy a system grants, it's most useful to start with what information it leaks. The evaluation of that leakage should not be restricted to information about yourself or a hypothetical user, but also systemically what can be learned about how the system is used. For example, if one can find that half of the purchases done with a cryptocurrency are directed toward Amazon, it's easy to see that asking Amazon for its internal records would likely be very useful to find out more.
+When evaluating the level of privacy a system grants, one of the first points to consider is what information is being leaked through its use. The evaluation of that leakage should not only be restricted to information about yourself or a hypothetical user, but also what can be learned systemically about how the system is being used. For example, if one can find that half of the transactions in a particular cryptocurrency involve Amazon as a transacting party, it is easy to see why asking Amazon for its internal payment records would be useful in order to find out more.
 
-On one end of this spectrum, no current blockchain system can hide that a transaction occurred. So information like relative activity can be derived fairly accurately for all blockchains. On another end of information leakage, the current top 2 cryptocurrencies reveal almost all there is to know: amounts, source, destination, origin IP, etc. Their pseudonymous nature helps, but most resourceful actors can see beyond pseudonyms (think of how much your IP address protects you from privacy invasion when you're online: very little).
+On one end of this spectrum, no current blockchain system can hide that a transaction has occurred. So information such as _relative activity_ can be derived fairly accurately for all blockchains. On another end of information leakage, the current top two cryptocurrencies reveal almost all there is to know about a transaction: amounts, source, destination, origin IP, etc. Their pseudonymous nature helps, but resourceful actors can see beyond pseudonyms (think of how much your IP address protects you from privacy invasion when you're online: very little).
 
-In this document, we will separate what information Grin does _not_ reveal from what it does. And in doing so, progress from strongest to weakest privacy properties.
+In this document, we will separate what information Grin does not reveal from what it does. And in doing so, progress from strongest to weakest privacy properties of the system.
 
 # Privacy Enhancing Techniques
 
 ## Confidential Transactions
 
-Grin, as a MimbleWimble implementation, natively uses a transaction format called Confidential Transactions (CT). By "natively" we mean that in Grin, CTs aren't just an extension of another transaction format that helps hide amounts. CTs are all what Grin does. As we will see, this has beneficial privacy implications.
+Grin, as a MimbleWimble implementation, natively uses a transaction format called Confidential Transactions (CT). By "natively" we mean that in Grin, CTs are not just an extension of another transaction format that helps hide amounts: Grin uses CTs for **all** transactions. As we will see, this has beneficial privacy implications.
 
 A Grin transaction has very few pieces of information:
 
