@@ -6,9 +6,13 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Nov 16 2018: PoW#46
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
 # Nov 9 2018: PoW#45
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+* We arranged **grincon0** – the first conference on Grin & Mimblewimble – to a full house at c-base in Berlin. Our mysterious project founder joined via ssh to deliver the opening of the conference through text-to-speech. [YouTube video playlist of all the talks](https://www.youtube.com/watch?v=k6tCnw6shgQ&list=PLvgCPbagiHgqYdVUj-ylqhsXOifWrExiq).
 
 # Nov 2 2018: PoW#44
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
