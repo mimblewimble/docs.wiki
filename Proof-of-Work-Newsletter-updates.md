@@ -10,9 +10,11 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Nov 9 2018: PoW#45
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
-
-* We arranged **grincon0** – the first conference on Grin & Mimblewimble – to a full house at c-base in Berlin. Our mysterious project founder joined via ssh to deliver the opening of the conference through text-to-speech. [YouTube video playlist of all the talks](https://www.youtube.com/watch?v=k6tCnw6shgQ&list=PLvgCPbagiHgqYdVUj-ylqhsXOifWrExiq).
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* The big update this week is that we arranged **grincon0** – the first conference on Grin & Mimblewimble – to a full house at c-base in Berlin. Our anonymous project founder joined via ssh to deliver the opening of the conference through text-to-speech. [YouTube video playlist of all the talks](https://www.youtube.com/playlist?list=PLvgCPbagiHgqYdVUj-ylqhsXOifWrExiq).
+* [24 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-11-03..2018-11-09+) in the past week, by 9 unique contributors.
+* While we've since dropped down in the ranks, Grin was briefly the [#1 trending Rust repo on GitHub](https://github.com/trending/rust?since=monthly) over a monthly basis.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Nov 2 2018: PoW#44
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
