@@ -3,12 +3,13 @@
 * Grin Explorer [github](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) maintained by @hendi
   * [Explorer.LeSceller.com](http://explorer.lesceller.com/) maintained by @quentinlesceller
+  * [GrinMint.com/explorer](http://grinmint.com/explorer/) maintained by BlockCypher
 * [Grin Scan](http://grinscan.net) maintained by @jaspervdm
 * [GrinTest.net](http://grintest.net) maintained by @antonio-fr and [GrinTest github](https://github.com/antonio-fr/GrinTest).
 
 # News/Updates
 * [grin.mw](https://grin.mw) and [@grinMW](https://twitter.com/grinMW) Aggregators from many sources (github, reddit, forum, etc), maintained by @0xb100d
-* [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-updates). 
+* [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-Newsletter-updates). 
 * [Dedicated newsletter](https://grinnews.substack.com/) with in-depth updates by @lehnberg.
 
 # Marketplaces/Exchanges
@@ -24,5 +25,5 @@
 _(pls check them out and help keeping this updated)_
  * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
  * [Grin implementation in Go](https://github.com/dblokhin/gringo)
- * [Installation Script](https://github.com/BloddyBaron/Vault712) by BloddyBaron
- * [Grinbox](https://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
+ * [Installation Script](https://github.com/jackrack/vault712) by JackRack
+ * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
