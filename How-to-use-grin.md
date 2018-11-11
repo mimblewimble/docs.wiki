@@ -108,7 +108,7 @@ Especially if you're not sure you've found a new bug,
 [please ask on the chat](https://gitter.im/grin_community/Lobby).
 
 And before you file a new bug, please take a quick look through
-[known bugs](https://github.com/mimblewimble/grin/issues?utf8=%E2%9C%93&q=label%3Abug+)
+[known bugs](https://github.com/mimblewimble/grin/issues?q=is%3Aopen+is%3Aissue+label%3Abug)
 and other existing issues.
 
 ## Example with 3 local nodes
