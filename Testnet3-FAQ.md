@@ -7,7 +7,12 @@ No coins are pre-mined.
 The T3 grins are for testing purposes only, and have no value.
 
 ### Is there a block explorer?  
-All three block explorers are updated to work with Testnet3: https://grinscan.net/, https://grinexplorer.net and http://explorer.lesceller.com.
+All block explorers are updated to work with Testnet3: 
+
+- https://grinscan.net/
+- https://grinexplorer.net/
+- http://explorer.lesceller.com/
+- http://grinmint.com/explorer/
 
 ### When will Mainnet be launched?
 When it’s ready.
