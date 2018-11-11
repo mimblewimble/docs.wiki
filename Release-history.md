@@ -11,9 +11,9 @@ The Mimblewimble protocol or idea was dropped in an IRC chat as a text document 
 [Completed](https://github.com/mimblewimble/grin/milestone/2?closed=1)
 
 ## Testnet2 (2018)
-[Development completed](https://github.com/mimblewimble/grin/milestone/3?closed=1)
-Testnet2 is the [current release](https://github.com/mimblewimble/grin/releases).
-Big and/or user-visible changes in Testnet3 are:
+[Completed](https://github.com/mimblewimble/grin/milestone/3?closed=1)
+
+Big and/or user-visible changes in Testnet2 were:
  - Bulletproofs
  - Block explorers
  - Compact blocks
@@ -28,10 +28,8 @@ Big and/or user-visible changes in Testnet3 are:
  - Schnorr aggregated signatures
  - Text-based user interface
 
-Testnet2 testing will soon be closed.
-
 ## Testnet3 (2018)
-Big and/or user-visible changes in Testnet3 are:
+Testnet3 is the [current release](https://github.com/mimblewimble/grin/releases). Big and/or user-visible changes in Testnet3 are:
  - mining pools
  - Use PoW hash as block ID
  - UTXO bitmaps, an optimization that saves both space and time
