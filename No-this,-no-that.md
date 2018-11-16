@@ -7,6 +7,7 @@ no fixed supply
 no deflation
 no trusted setup
 no ring sigs
+no moon math
 no hashcash
 no asic aversion
 no ico
