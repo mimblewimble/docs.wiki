@@ -6,8 +6,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Nov 16 2018: PoW#46
+# Nov 23 2018: PoW#47
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Nov 16 2018: PoW#46
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-11-10..2018-11-16+) in the past week, by 9 unique contributors.
+* @tromp has been exploring the [feasibility of the ASIC-friendly POW variant](https://www.grin-forum.org/t/cuckatoo32-feasibility/1199).
+* @mcdallas released [Gringotts](https://github.com/mcdallas/gringotts-rust), which enables transaction building via Keybase.
+* This led to a ['plugin' architecture exploration](https://github.com/mimblewimble/grin/pull/1983) to enable different communication services to integrate with the Grin wallet as part of transaction building.
+* [Dev meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181113-meeting-development.md), the HF is delayed a week or so, until the ASIC-resistant POW is ready to be introduced. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # Nov 9 2018: PoW#45
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
