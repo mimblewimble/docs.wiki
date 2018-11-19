@@ -39,10 +39,11 @@ sudo apt-get update
 ```
 Install some tools:
 * git
+* pkg-config
 * nano, a simple text editor
 * tmux, which will allow you to run multiple terminal sessions and keep your node running on your instance once you disconnect remotely. See [gentle intro](https://medium.com/actualize-network/a-minimalist-guide-to-tmux-13675fb160fa)  and [cheatsheet](https://gist.github.com/MohamedAlaa/2961058).
 ```
- sudo apt-get install git nano tmux
+ sudo apt-get install git nano tmux pkg-config
 ```
 
 You can now enter a tmux session by `tmux` and at any time you can close down your connection by `CTRL+b` and then `d` as in detach, and then return to it later by `tmux a` as in attach.
@@ -52,9 +53,10 @@ Next install all dependencies:
 * cmake
 * ncurse
 * zlibs
+* openssl 
 
 ```
-sudo apt-get install clang cmake libncurses5-dev libncursesw5-dev zlib1g-dev
+sudo apt-get install clang cmake libncurses5-dev libncursesw5-dev zlib1g-dev libssl-dev
 ```
 
 Install rust:
