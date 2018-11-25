@@ -6,8 +6,22 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Nov 23 2018: PoW#47
+# Nov 30 2018: PoW#48
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Nov 23 2018: PoW#47
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [12 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-11-17..2018-11-23+) in the past week, by 8 unique contributors.
+* The [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181120-meeting-governance.md) from the last Governance meeting. Some highlights:
+   * Mainnet launch target set to Jan 15, 2019;
+   * Security Audit fund raising is closing Nov 30 (please donate), we'll do incremental audits;
+   * ASIC Friendly POW for launch relaxed to Cuckatoo31;
+   * Genesis block release planning.
+* [#2004](https://github.com/mimblewimble/grin/pull/2004): Wallet seed encryption and BIP39 support merged. 
+* [#1983](https://github.com/mimblewimble/grin/pull/1983): Wallet plugin architecture merged.
+* The [US version of grincon0](http://grincon.us) will take place on Jan 28, 2019 in San Mateo, CA. See you there!
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Nov 16 2018: PoW#46
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
