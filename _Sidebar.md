@@ -31,7 +31,7 @@
 **Infrastructure**
 - [[Monetary Policy|Monetary-Policy]]
 - [[No this, no that|No-this,-no-that]]
-- [Mining](https://www.grin-forum.org/t/how-to-mine-cuckoo-30-in-grin-help-us-test-and-collect-stats/152)
+- [[Mining stats|GPU-Mining-Stats]]
 - [Licensing](https://github.com/mimblewimble/docs/blob/master/LICENSE)
 
 **Grin Technologies**
