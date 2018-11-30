@@ -4,6 +4,6 @@ Table for all to contribute their mining stats as they become available.
 |---|---:|---|---|---|---:|---:|
 | GTX 1070ti | 4 | Cuckatoo29 | T4 | | 11.5 | |
 | GTX 1080 | 1 | Cuckatoo29 | T4 | | 3.0 | 129 |
-| GTX 1080ti | 6 | Cuckatoo29 | T4 | | 25.30 | |  
+| GTX 1080ti | 6 | Cuckatoo29 | T4 | | 25.29 | 1295.4 |  
 | RTX 2080ti | 1 | Cuckatoo29 | T4 | | 7.83 | 283 |
 | RTX 2080 | 1 | Cuckatoo29 | T4 | | 5.50 | 225 |
