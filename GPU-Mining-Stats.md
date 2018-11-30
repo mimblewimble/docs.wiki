@@ -2,6 +2,6 @@ Table for all to contribute their mining stats as they become available.
 
 | GPU Model | # of GPUs | Proof of work | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) |
 |---|---:|---|---|---|---:|---:|
-| GTX 1080ti | 6 |  | T4 | | 25.30 | |  
+| GTX 1080ti | 6 | Cuckatoo29 | T4 | | 25.30 | |  
 | RTX 2080ti | 1 | Cuckatoo29 | T4 | | 7.83 | 283 |
 | RTX 2080 | 1 | Cuckatoo29 | T4 | | 5.50 | 225 |
