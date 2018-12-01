@@ -6,8 +6,21 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Nov 30 2018: PoW#48
+# Dec 7 2018: PoW#49
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Nov 30 2018: PoW#48
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [32 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-11-24..2018-11-30+) in the past week, by 9 unique contributors.
+* The [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181127-meeting-development.md) from the last developer meeting. Mainnet planning, Windows support, and a formalised Pull Request review process on the agenda.
+* A C++ implementation of the Grin node was [announced](https://gitter.im/grin_community/dev?at=5bfc3dbda115c91ef798595a), being built by @DavidBurkett, targeting to be ready for mainnet.
+* By the time you are reading this, a T4 hardfork should have taken place at block height 64,000 to introduce Cuckaroo proof of work.
+* [PR#2036](https://github.com/mimblewimble/grin/pull/2036): Cleanup of wallet owner API.
+* [PR#2047](https://github.com/mimblewimble/grin/pull/2047): Optional slate message.
+* Research on [Wallet API v2](https://github.com/mimblewimble/grin/issues/2048).
+* We're collecting [GPU mining stats](https://github.com/mimblewimble/docs/wiki/GPU-Mining-Stats).
+* [Grincon0 US](http://grincon.us) is now accepting registrations. Get tickets early so you don't miss out.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Nov 23 2018: PoW#47
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
