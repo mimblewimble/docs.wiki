@@ -1,10 +1,10 @@
 Table for all to contribute their mining stats as they become available.
 
-| GPU Model | # of GPUs | Proof of work | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) |
-|---|---:|---|---|---|---:|---:|
-| GTX 1070ti | 4 | Cuckatoo29 | T4 | | 11.5 | |
-| GTX 1080 | 1 | Cuckatoo29 | T4 | | 3.0 | 129 |
-| GTX 1080ti | 6 | Cuckatoo29 | T4 | | 25.29 | 1295.4 |  
-| RTX 2080ti | 1 | Cuckatoo29 | T4 | | 7.83 | 283 |
-| RTX 2080 | 1 | Cuckatoo29 | T4 | | 5.50 | 225 |
-| GTX 1070ti | 1 | Cuckaroo29 | T4 | grin-miner-4.0| 2.7 |180 |
+| GPU Model | # of GPUs | Proof of work | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
+|---|---:|---|---|---|---:|---:|---|
+| GTX 1070ti | 4 | Cuckatoo29 | T4 | | 11.5 | | |
+| GTX 1080 | 1 | Cuckatoo29 | T4 | | 3.0 | 129 | |
+| GTX 1080ti | 6 | Cuckatoo29 | T4 | | 25.29 | 1295.4 | |
+| RTX 2080ti | 1 | Cuckatoo29 | T4 | | 7.83 | 283 | |
+| RTX 2080 | 1 | Cuckatoo29 | T4 | | 5.50 | 225 | |
+| GTX 1070ti | 1 | Cuckaroo29 | T4 | grin-miner-4.0| 2.7 |180 | |
