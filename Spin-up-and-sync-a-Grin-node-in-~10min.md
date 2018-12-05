@@ -1,5 +1,7 @@
 # Spin up and sync a Grin node in ~10min
 
+This is a simplified version of the tutorial from the [How to: Run a Grin node on Google Cloud for free](https://github.com/mimblewimble/docs/wiki/How-to%3A-Run-a-Grin-node-on-Google-Cloud-for-free) page.
+
 ### Create a Google Account
 - Visit http://cloud.google.com and set up an account as an individual. 
 - This will require a debit or credit card, they do a $1 reserve charge on your card to ensure it's valid. 
