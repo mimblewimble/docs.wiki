@@ -9,6 +9,7 @@
 - [[How to use grin|How-to-use-grin]]
 - [Local test network](https://github.com/mimblewimble/grin/blob/436e68d6e07ba422dcae8a58c216c4f8bf17e0b6/doc/local_net.md)
 - [[Run a node on Google Cloud for free|How-to:-Run-a-Grin-node-on-Google-Cloud-for-free]]
+    - [[Simple setup for Google Cloud nodes | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
 - [[Testnet3 FAQ|Testnet3-FAQ]]
 - [[Other FAQs|FAQ]]
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
