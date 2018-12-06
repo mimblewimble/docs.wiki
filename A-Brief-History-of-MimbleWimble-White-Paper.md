@@ -8,7 +8,7 @@ A few days later, **[Ignotus Peverell](https://github.com/ignopeverell)** (name 
 
 And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
-Since then, Grin has grown into a working blockchain developed by various members of the community, and after several stages of development, will launch on **Jan. 2019**.  
+Since then, Grin has grown into a working blockchain developed by various members of the community, and after several stages of development, will launch **Jan. 2019**.  
 
 That's the interesting story of MimbleWimble/Grin white paper. Here are the three parts of them:
 
