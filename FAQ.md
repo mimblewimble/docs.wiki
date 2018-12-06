@@ -39,9 +39,6 @@
 ### Is there a pre-mine?
 - No.
 
-### Roadmap
-- Preparing for main net launch: Check out the [issues and milestones](https://github.com/mimblewimble/grin/milestones)
-
 ### Will there be a way to verify proof of payments?
 - You can attach recipts or order IDs through the slate that comes with every tx
 - Every tx is only known to the sender and the recipient and the network merely verifies that tx are valid. If you're part of a tx you can log that info and use it to prove that a tx is valid and thus definitely happened. 
@@ -63,9 +60,13 @@
 ### HW requirements for mining?
 - A GPU with >3.7 GB of very fast DRAM is the best bet, like the 1080TI. But don't invest Grin-specific equipment yet! There's not even a final beta released, and much can still change.
 
-### Quantum safe? 
+## Privacy and Security
+
+### Is Grin quantum safe? 
 - See [this](https://www.grin-forum.org/t/tx-graph-confidentiality/1260/6) conversation.
 
+### Where can I learn more about the privacy preserving properties of Grin?
+- See the [privacy primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer)
 
 ## Contributing
 
@@ -80,5 +81,7 @@ That's great!
 * There is a bi-weekly dev meeting every other Tuesday at 21:00 UTC (on odd-numbered weeks) on the `/dev` channel on Gitter. Feel free to listen in.
 * @yeastplume is publishing a [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
 
-## Short Term Plans
-- Main net release! 
+## Roadmap
+
+### What is the next big thing happening with Grin?
+- Preparing for main net launch! Check out the [issues and milestones](https://github.com/mimblewimble/grin/milestones)
