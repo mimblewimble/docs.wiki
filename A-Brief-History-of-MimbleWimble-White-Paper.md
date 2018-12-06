@@ -8,6 +8,8 @@ A few days later, **[Ignotus Peverell](https://github.com/ignopeverell)** (name 
 
 And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** posted a technical [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) to MimbleWimble and Grin on Github. 
 
+Grin has continued to be build out, and on **Jan. 2019** the main net will be launched.  
+
 That's the interesting story of MimbleWimble/Grin white paper. Here are the three parts of them:
 
 - [[The MimbleWimble Whitepaper|MimbleWimble-Origin]]
