@@ -5,6 +5,9 @@
 ### How is Grin similar to Bitcoin?
 - Both are outputs-based, PoW. See also [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md)
 
+### How does Grin compare to other privacy preserving zero-knowledge blockchains like Zcash?
+- https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash
+
 ### How does mining work?
 - https://github.com/mimblewimble/grin-miner
 - https://www.grin-forum.org/t/grin-mining-faq-all-of-the-answers-to-your-mining-questions/71/2
