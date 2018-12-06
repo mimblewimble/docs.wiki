@@ -21,9 +21,14 @@
 * [Grinpool.us](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [GrinMint](http://www.grinmint.com) by BlockCypher
 
+# Wallets
+
+* [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
+* [Wallet 713](https://github.com/vault713/wallet713) Integrates deeply with the Grinbox transaction relay to pave the way for an experience that aims to make it as seamless as possible to send, store, and swap grins.
+
 # Work-in-progresses
 _(pls check them out and help keeping this updated)_
  * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
  * [Grin implementation in Go](https://github.com/dblokhin/gringo)
  * [Installation Script](https://github.com/jackrack/vault712) by JackRack
- * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
+ 
