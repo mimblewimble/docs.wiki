@@ -10,7 +10,7 @@ And in **Mar. 2017**, **[Ignotus Peverell](https://github.com/ignopeverell)** po
 
 That's the interesting story of MimbleWimble/Grin white paper. Here are the three parts of them:
 
-- [[MimbleWimble Origin|MimbleWimble-Origin]]
-- [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-- [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
+- [[The MimbleWimble Whitepaper|MimbleWimble-Origin]]
+- [Andrew Poelstra's Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+- [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 
