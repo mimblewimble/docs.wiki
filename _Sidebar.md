@@ -5,7 +5,6 @@
     - [Precise Version](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [[Testnet3 FAQ|Testnet3-FAQ]]
 - [[Principle FAQ|Principle-FAQ]]
 - [[Release history|Release-history]]
 - [[How to use grin|How-to-use-grin]]
