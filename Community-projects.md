@@ -25,6 +25,7 @@
 
 * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
 * [Wallet 713](https://github.com/vault713/wallet713) Integrates deeply with the Grinbox transaction relay to pave the way for an experience that aims to make it as seamless as possible to send, store, and swap grins.
+* [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
 
 # Work-in-progresses
 _(pls check them out and help keeping this updated)_
