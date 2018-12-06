@@ -36,7 +36,6 @@
 - See this rolling list of [community created wallets](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets)
 - You can also [build](https://github.com/mimblewimble/grin/blob/master/doc/build.md) your own node and [run your wallet](https://github.com/mimblewimble/docs/wiki/How-to-use-grin) through the CLI.
 
-
 ## Money and Monetary Supply
 
 #### Is Grin a stable store of value?
@@ -66,6 +65,101 @@
 #### How does mining work?
 - https://github.com/mimblewimble/grin-miner
 - https://www.grin-forum.org/t/grin-mining-faq-all-of-the-answers-to-your-mining-questions/71/2
+
+### I’m running a grin node, it seems like I’m synced, but I’m not mining anything, why is that?
+You need to clone, build, and run [grin-miner](https://github.com/mimblewimble/grin-miner) separately from your [grin](https://github.com/mimblewimble/grin) node in order to mine.
+
+### Can I just run grin-miner?
+You need to run both the grin node and grin-miner. Alternatively you can point your miner to someone else’s node (if they’ve made the stratum server publicly available), but this also means that they will receive the block rewards.
+
+### My miner is stuck. I'm getting "missing field job_id" or "Starting miner awaiting first graph time…" message.
+This is a known issue that has been fixed. Please rebuild both grin node and grin-miner from master and try again.
+
+### Is there a miner that works for Windows?
+At the moment, [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) is your best bet.
+
+### Can I mine with multiple GPUs?
+Yes, configure your `grin-miner.toml` with multiple devices.
+
+### Can Grin be mined with a pool?
+Yes. [Grin-pool](https://github.com/grin-pool/grin-pool) is currently in alpha, instructions for trying it [here](https://github.com/grin-pool/grin-pool#how-to-try-it).
+
+### What's the minimum memory requirement to mine with a GPU?
+GrinGoldMiner has been confirmed to work with 8GB currently. The aim is to bring the minimum requirement down to 4GB prior to Mainnet launch.
+
+### What's best to mine Cuckoo Cycle with, CPU or GPU?
+GPU will beat CPU in general.
+
+### What's a valid Cuckoo Cycle PoW solution?
+A single 42-cycle in a graph of at least 2^30 nodes, i.e. a cycle of length 42.
+
+### What’s the difference between a finding a share and finding a block?
+The network can operate at a fairly high difficulty in order for blocks to be found on average every minute. To allow miners to contribute intermediate work, mining pools accept solutions that hashes at much lower difficulty. This is called a share. On average, a certain number of shares will result in finding a block. So if the network difficulty is `D` and the mining pool difficulty is `d` with `D > d`, on average `D/d` shares will be required for the pool to find a block.
+
+### The size of the graph?
+Yes, measured as the number of nodes of the graph you find that single 42-cycle in. The lowest number of nodes that is allowed is 2^30, which we call cuckoo30. Graphs with more nodes in them require more memory and effort to solve, which is why we scale the difficulty with the size. For cuckooN the scaling factor is given by (N-1)*2^(N-30). This means cuckoo30 solutions are scaled by 29, cuckoo31 by 60, cuckoo32 by 124 etc.
+
+### What’s the minimum graph size in order for my share to be accepted as a valid block?
+The minimum size is currently 2^30, or cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted. In the future this threshold might be increased via soft forks.
+
+### grin-miner tells me “Solution Accepted”, it’s listed as accepted in the grin node, but why have I still not received any block rewards?
+The miner sends any valid cuckoo solution to the grin node. A share will be accepted even if it is of higher difficulty than the network difficulty. A share is not a block.
+
+### I don’t get it, why does grin-miner submit shares to the grin node that are below what's accepted?
+Mining pools will use the amount of shares to estimate your graph rate and thus your payout. 
+
+### What does GPS in mining mean, i.e. 1 GPS? 
+ That’s 1 Graph Per Second, i.e. trying one random graph in one second to see if it’s a valid solution.
+
+### How is total network GPS derived from network difficulty?
+
+On average you need to search 42 graphs to find a 42-cycle.
+
+Also on average you need to find diff/scale 42-cycles to solve a block, where
+```
+diff = current network difficulty, and
+scale = (N-1) * 2^(N-30) for cuckooN cycles.
+(e.g. 29 for cuckoo30, 60 for Cuckoo31,  and 124 for Cuckoo32)
+```
+Finally, graphs per second is graphs per block divided by the blocktime in seconds.
+
+Total Network GPS is then
+```
+gps = 42 * (diff/scale) / 60
+```
+As an example, let's assume:
+* Everyone is mining cuckoo30;
+* Current network difficulty is 241;
+
+Then, the network GPS is 42 * 241/29 / 60 ~5.82.
+
+### If total network GPS is 5.82 in the above example, and I am currently mining at 0.582 GPS on my own, does that mean I can expect to win 10% of all blocks roughly?
+
+Yes. You're then essentially contributing 10% of all the network mining power.
+
+## Running a Wallet
+
+### What do I need to do in order to be able to receive grins?
+1. Set `api_listen_interface = "0.0.0.0"` in your `grin.toml` configuration file.  
+1. Ensure port 13415 is open on the device that is to receive grins.
+
+### How can I check if the port is open?
+Visit http://canyouseeme.org from your device and follow instructions. 
+
+###  My port is closed, what do I do? 
+Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions. Some have also had success setting up mapping using the [portmapper](https://github.com/kaklakariada/portmapper) tool behind a router they don't know the admin password to.
+
+### My port is open, I've edited my grin.toml file. How can I get some grins? Is there a faucet?
+If you `curl gringod.info`, it will send some grins to the originating IP:13415. Alternatively you can either mine some grins yourself or join the gitter chat and ask someone to send you some to your IP:13415.
+
+### What is “Immature Coinbase”?  
+After you’ve successfully mined your block, another 1000 blocks need to be found in order for your coinbase to mature. Prior to this occurring, the outputs cannot be spent.
+
+### I have only mined, but my wallet balance is 2880.016. Where did the 0.016 grins come from?
+These are transaction fees. You get paid for including a transaction into a block that you have successfully mined. If you if you run `grin wallet outputs` you will see for which block that was, and can also check it on one of the block explorers.
+
+### Is there a wallet with a GUI?
+There's a WIP [web wallet interface](https://github.com/mimblewimble/grin-web-wallet). A running node is required.
 
 
 ## Privacy and Security
