@@ -2,10 +2,10 @@
 ## General
 
 #### What is grin?
-- An implementation of [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt)
+- A simple, secure, privacy preserving implementation of the [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt) protocol.
 
 #### How is Grin similar to Bitcoin?
-- Both are outputs-based, PoW. See also [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md)
+- Both are output-based and use a PoW consensus model. Check out [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md) for more info.
 
 ### Could grin ever support or make use of... ☑ Probably, or ☐ Probably not
 - ☑ Contracts
