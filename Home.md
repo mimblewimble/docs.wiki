@@ -14,11 +14,12 @@ Grin is an in-progress implementation of the MimbleWimble protocol. Many charact
   * Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
   * Smooth curve for difficulty adjustments.
 
-To learn more, read our [introduction to MimbleWimble and Grin](https://github.com/mimblewimble/grin/blob/master/doc/intro.md).
+To learn more, read our [introduction to MimbleWimble and Grin](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mimblewimble/docs/wiki/FAQ).
 
 ## Status
 
-Grin is still an infant, much is left to be done and [contributions](CONTRIBUTING.md) are welcome (see below). Check our [mailing list archives](https://lists.launchpad.net/mimblewimble/) for the latest status.
+Grin is quickly moving towards a [main net](https://github.com/mimblewimble/grin/milestones) release and [contributions](CONTRIBUTING.md) are welcome!
+<br>You can also check our [mailing list archives](https://lists.launchpad.net/mimblewimble/) for the latest status.
 
 ## Contributing
 
