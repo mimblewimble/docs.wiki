@@ -5,7 +5,6 @@
     - [Andrew Poelstra's Update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [[Principle FAQ|Principle-FAQ]]
 - [[Release history|Release-history]]
 - [[How to use grin|How-to-use-grin]]
 - [Local test network](https://github.com/mimblewimble/grin/blob/436e68d6e07ba422dcae8a58c216c4f8bf17e0b6/doc/local_net.md)
