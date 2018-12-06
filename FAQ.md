@@ -4,6 +4,12 @@
 #### What is grin?
 - A simple, secure, privacy preserving implementation of the [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt) protocol.
 
+#### What is MimbleWimble?
+- A zero-knowledge blockchain protocol that provides privacy and scalability gains by verifying that all tx are valid without needing to store the entire history of the chain.
+
+#### What problem does Grin/MimbleWimble solve?
+- A lot, but mainly it's just like cash except that it's digital and Grins are minted according to a fixed supply schedule.    
+
 #### How is Grin similar to Bitcoin?
 - Both are output-based and use a PoW consensus model. Check out [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md) for more info.
 
