@@ -15,6 +15,9 @@
 ### Where can I check the block height? 
 - HTTP GET /v1/chain on a public peer node or see the [grin explorers and scanners](https://github.com/mimblewimble/docs/wiki/Community-projects#explorers-and-status-pages) in the Community Projects section.
 
+### Where can I build Grin and try it out for myself?
+- Check out the [Build Docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
+
 ### When will Mainnet be launched?
 - Jan 15th 
 
