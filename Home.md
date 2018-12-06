@@ -37,7 +37,7 @@ Find us:
 
 To learn more about the technology, read our [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md).
 
-To build and try out Grin, see the [[Build Doc|Building]].
+To build and try out Grin, see the [Build Doc](https://github.com/mimblewimble/grin/blob/master/doc/build.md).
 
 ## Philosophy
 
