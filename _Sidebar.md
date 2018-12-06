@@ -2,8 +2,8 @@
 - [[Home]]
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[MimbleWimble Origin|MimbleWimble-Origin]]
-    - [Andrew Poelstra's MimbleWimble Update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [Grin's Implementation of MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
+    - [Andrew Poelstra's Update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+    - [Grin's & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
 - [[Principle FAQ|Principle-FAQ]]
 - [[Release history|Release-history]]
