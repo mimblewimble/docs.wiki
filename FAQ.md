@@ -27,7 +27,7 @@
 #### How does grin scale?
 - Very well thanks to transaction cut-through! 
 
-## How do I try it?
+## How do I try Grin?
 
 #### Where can I build Grin myself?
 - Check out the [Build Docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
