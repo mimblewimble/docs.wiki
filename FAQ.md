@@ -34,7 +34,7 @@
 
 #### Where can I find Grin wallets?
 - See this rolling list of [community created wallets](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets)
-- You can also [build] your own node(https://github.com/mimblewimble/grin/blob/master/doc/build.md) and [run your wallet](https://github.com/mimblewimble/docs/wiki/How-to-use-grin) through the CLI.
+- You can also [build](https://github.com/mimblewimble/grin/blob/master/doc/build.md) your own node and [run your wallet](https://github.com/mimblewimble/docs/wiki/How-to-use-grin) through the CLI.
 
 
 ## Money and Monetary Supply
