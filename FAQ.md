@@ -13,7 +13,10 @@
 - https://www.grin-forum.org/t/grin-mining-faq-all-of-the-answers-to-your-mining-questions/71/2
 
 ### Where can I check the block height? 
-- HTTP GET /v1/chain on a public peer node or see the [grin explorers and scanners](https://github.com/mimblewimble/docs/wiki/Community-projects#explorers-and-status-pages)
+- HTTP GET /v1/chain on a public peer node or see the [grin explorers and scanners](https://github.com/mimblewimble/docs/wiki/Community-projects#explorers-and-status-pages) in the Community Projects section.
+
+### When will Mainnet be launched?
+- Jan 15th 
 
 ### Is Grin a stable store of value?
 - No. Grin aims to be a useful cryptocurrency that allows people to transact just like they do with cash, but online.
@@ -25,7 +28,11 @@
 - Very well thanks to transaction cut-through! 
 
 ### Fees? Monetary policy?
-- https://github.com/mimblewimble/grin/wiki/fees-mining and the newer - https://github.com/mimblewimble/docs/wiki/Monetary-Policy
+- https://github.com/mimblewimble/grin/wiki/fees-mining and the newer
+- https://github.com/mimblewimble/docs/wiki/Monetary-Policy
+
+### Is there a pre-mine?
+- No.
 
 ### Roadmap
 - Preparing for main net launch: Check out the [issues and milestones](https://github.com/mimblewimble/grin/milestones)
