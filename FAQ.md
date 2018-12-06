@@ -137,7 +137,7 @@ Then, the network GPS is 42 * 241/29 / 60 ~5.82.
 
 Yes. You're then essentially contributing 10% of all the network mining power.
 
-## Running a Wallet
+## Using the CLI Wallet
 
 ### What do I need to do in order to be able to receive grins?
 1. Set `api_listen_interface = "0.0.0.0"` in your `grin.toml` configuration file.  
