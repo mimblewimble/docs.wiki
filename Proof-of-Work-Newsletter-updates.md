@@ -6,8 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Dec 7 2018: PoW#49
+# Dec 14 2018: PoW#50
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Dec 7 2018: PoW#49
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-01..2018-12-07+) in the past week, by 7 unique contributors.
+* The [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181204-meeting-governance.md) from the last governance meeting. We're conducting two security audits, one tba on the libsecp fork, and another by Quarkslab on the key Grin crates.
+* [Grin v0.4.2](https://github.com/mimblewimble/grin/releases/tag/v0.4.2) was released.
+* [PR#2052](https://github.com/mimblewimble/grin/pull/2052): Keybase is now supported as a wallet plugin to do transaction building with.
+* [wallet713](https://github.com/vault713/wallet713) community project announced, standalone wallet with integrated transaction relay.
+* [3rd Grin London Meetup](https://www.meetup.com/grinlondon/events/257028620/) announced, Jan 8.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Nov 30 2018: PoW#48
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
