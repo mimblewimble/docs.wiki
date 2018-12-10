@@ -1,27 +1,27 @@
-# Overview
-This is a quick tutorial on how to have an automated nightly build of grin and run the server. It pulls the latest changes from github, compiles and restarts, as well as runs grin as a service. You can follow the same principles for wallet too. This was done on an Ubuntu 16.04 host.
+___The below instructions are maybe slightly outdated.____
+
+_NOTE: If you have Docker or run into trouble below, try the [grin Docker image](https://github.com/mimblewimble/grin/blob/master/etc/Dockerfile) instead._
+
+# How to build and run grin manually
+To get an automated build of grin and run the server, pull changes from github, compile and restart, then run grin as a service. Tested on a Ubuntu 16.04 host.
+
 # Steps
-## Build and run grin manually once
-Follow the instructions in [this tutorial](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that you have the server running properly. You should end up with three directories:
-```
-grin
-node1
-wallet
-```
-For this tutorial, these directories are within the `~/mimblewimble` directory.
+## Make sure it works: build and run manually the first time
+Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that you have the server running properly. You should end up with a .grin directory in your home folder.
+
 ## Set up grin as a service
-Edit the file that manages a 'Grin Testnet 1 node' service:
+Edit the file that manages a 'Grin Testnet 4 node' service:
 ```
 sudo nano /etc/systemd/system/grin-testnet.service
 ```
 Paste this into the file:
 ```
 [Unit]
-Description=Grin Testnet 1 node
+Description=Grin Testnet 4 node
 After=network.target
 
 [Service]
-WorkingDirectory=/home/ubuntu/mimblewimble/node1
+WorkingDirectory=/home/ubuntu/.grin/
 User=ubuntu
 PrivateDevices=yes
 Type=simple
@@ -84,9 +84,10 @@ The above puts either success or fail debug output into a file in your main dire
 ```
 0 2 * * * /home/ubuntu/mimblewimble/nightly-build.sh 2>&1 | mail -s "grin build FAIL" you@yourdomain.com
 ```
-This runs the script from the previous step at 2 am UTC. You might want to adjust this time so that we don't have everyone rebuilding at the same time.
+This runs the script from the previous step at 2 am UTC. Please adjust this time with some randomness so your node does not restart at the same time as everyone else.
+
 ## Check that it worked
-After the next 2 am UTC or whatever time you chose, you can check on whether it worked for you. If you run `ps aux |grep grin`, one line should be something like:
+Later, after your chosen time of day has passed, you can check that all is working as expected. If you run `ps aux |grep grin`, you should get one output line that is something like:
 ```
 ubuntu   13065  0.5  1.0 206492 85232 ?        Ssl  02:00   5:30 /home/ubuntu/mimblewimble/grin/target/debug/grin server -m run
 ```
