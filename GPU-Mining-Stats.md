@@ -8,5 +8,6 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1080ti | 10 | Cuckatoo29 | T4 | | 41.49 | 2159 | |
 | RTX 2080ti | 1 | Cuckatoo29 | T4 | | 7.83 | 283 | |
 | RTX 2080 | 1 | Cuckatoo29 | T4 | | 5.50 | 225 | |
-| RTX 2080 | 5 | Cuckaroo29 | T4 | grin-miner-4.0 | 25 | 1125 | |
-| GTX 1070ti | 1 | Cuckaroo29 | T4 | grin-miner-4.0| 2.7 |180 | |
+| RTX 2080 | 5 | Cuckaroo29 | T4 | grin-miner 0.4.0 | 25 | 1125 | |
+| GTX 1070ti | 1 | Cuckaroo29 | T4 | grin-miner 0.4.0| 2.7 |180 | |
+| GTX 1070 | 1 | Cuckatoo30 | T4 | grin-miner 0.4.2 | 1.34 | | 
