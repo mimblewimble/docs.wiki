@@ -6,8 +6,15 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Dec 14 2018: PoW#50
+# Dec 25 2018: PoW#51
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Dec 14 2018: PoW#50
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Full on main net preparation mode, with mainly bug fixes and tweaks going in. Details around some of those fixes are outlined [here](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/19?u=lehnberg).
+* [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-08..2018-12-14+) in the past week, by 8 unique contributors.
+* The [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181211-meeting-development.md) from the latest developer meeting. We're launching what will be the permanent betanet next week, practicing genesis block release process.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Dec 7 2018: PoW#49
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
