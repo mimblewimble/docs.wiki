@@ -29,6 +29,7 @@
 
 **Infrastructure**
 - [[Monetary Policy|Monetary-Policy]]
+- [[Privacy Primer|Grin-Privacy-Primer]]
 - [[No this, no that|No-this,-no-that]]
 - [[Mining stats|GPU-Mining-Stats]]
 - [Licensing](https://github.com/mimblewimble/docs/blob/master/LICENSE)
