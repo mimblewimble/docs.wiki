@@ -19,7 +19,7 @@
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [[Design discussions|Design-discussions]]
 - [[Hacking and contributing|Hacking-and-contributing]]
-- [[Build & run automation|Testnet1---build-and-run-automation]]
+- [[Build & run automation|Build-and-run-automation]]
 - [[Troubleshooting|Troubleshooting]]
 - [Roadmap](https://github.com/mimblewimble/grin/milestones)
 
