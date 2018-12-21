@@ -1,3 +1,5 @@
+When reading the data below, remember that cuckatoo30 is only for testnet, and mainnet is planned to use cuckatoo31+.
+
 Table for all to contribute their mining stats as they become available.
 
 ## Cuckaroo29
