@@ -13,8 +13,12 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1080ti | 1 | T4 | grin-miner 0.4.2 | 4.08 | 220 | 
 | GTX 1070ti | 1 | T4 | grin-miner 0.4.2 | 2.79 | 150 | 
 
+## Cuckatoo31
+| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
+|---|---:|---|---|---:|---:|---|
+| GTX/RTX ? | 1 | FlooNet | grin-miner ? | ? | | 
 
-## Cuckatoo30
+## Cuckatoo30 (outdated)
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
 |---|---:|---|---|---:|---:|---|
 | GTX 1070 | 1 | T4 | grin-miner 0.4.2 | 1.34 | | 
