@@ -1,4 +1,5 @@
-When reading the data below, remember that cuckatoo30 is only for testnet, and mainnet is planned to use cuckatoo31+.
+When reading the data below, remember that starting with FlooNet, cuckatoo 30 is no longer accepted.
+Floonet and Mainnet will accept cuckaroo29 and cuckatoo31+. [For wallet and mining help, ask grin support](https://gitter.im/grin_community/support)
 
 Table for all to contribute their mining stats as they become available.
 
