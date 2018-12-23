@@ -6,12 +6,23 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Dec 25 2018: PoW#51
+# Dec 28 2018: PoW#52
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Dec 21 2018: PoW#51
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Floonet, Grin's permanent testnet, [was released](https://www.grin-forum.org/t/floonet-release-and-upcoming-mainnet/1493) relatively smoothly. Work is underway to tweak stuff uncovered in the process.
+* [Grin++](https://www.grin-forum.org/t/grin-grin-for-windows/1453), the C++ implementation of the Grin node that runs on windows, has been open sourced by @DavidBurkett.
+* [Notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181218-meeting-governance.md) from the latest Governance meeting are up. The second audit is postponed into the new year, and the genesis process is discussed.
+* Yeastplume wraps up the year with a [Holiday Season retrospective](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/20) that's worth reading in full.
+* Massive shout-out to Aurel for once again stepping up and [closing our security audit fund raiser](https://twitter.com/yeastplume/status/1075850088004632577) like the true Grin Hero he is. 
+* [Update from vault713](https://medium.com/vault713/hello-from-vault713-6f7b01d9abec) on support for invoicing, tx batching, and cold storage. _(Disclosure: I'm part of the team)_
+* [Grincon.us](https://grincon.us) is taking place on Jan 28th in San Mateo, CA. 50% of tickets have already sold out.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Dec 14 2018: PoW#50
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
-* Full on main net preparation mode, with mainly bug fixes and tweaks going in. Details around some of those fixes are outlined [here](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/19?u=lehnberg).
+* Full on main net preparation mode, with mainly bug fixes and tweaks going in. Details around some of those fixes are outlined [here](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/19).
 * [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-08..2018-12-14+) in the past week, by 8 unique contributors.
 * The [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181211-meeting-development.md) from the latest developer meeting. We're launching what will be the permanent betanet next week, practicing genesis block release process.
 * More Grin info [here](https://grinnews.substack.com).
