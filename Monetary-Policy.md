@@ -32,7 +32,9 @@ One of the pitfalls of monetary inflation in fiat currencies is governments can 
 
 ## Inflation may make price more stable
 
-As an experimental hypothesis, grin's inflation rate may discourage hoarding, improving its distribution. This disincentivizes "whales," who otherwise have an inordinate amount of control over the price of an asset, and downplays speculative bubbles and price swings. This could provide enhanced supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: bitcoin becoming widely usable as a method of exchange versus a strict store of value depends on the concept of "[Keynesian beauty contests.](https://jpkoning.blogspot.com/2018/10/bitcoin-and-bubble-theory-of-money.html)" The experiment is ongoing.
+As an experimental hypothesis, grin's inflation rate may discourage hoarding, improving its distribution. This disincentivizes "whales," who otherwise have an inordinate amount of control over the price of an asset, and downplays speculative bubbles and price swings.
+This argument is discussed at length in [Bitcoins are not digital greenbacks](https://www.lesswrong.com/posts/P9jggxRZTMJcjnaPw/bitcoins-are-not-digital-greenbacks), in which Wei Dai himself considers "Bitcoin to have failed with regard to its monetary policy".
+ This could provide enhanced supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: bitcoin becoming widely usable as a method of exchange versus a strict store of value depends on the concept of "[Keynesian beauty contests.](https://jpkoning.blogspot.com/2018/10/bitcoin-and-bubble-theory-of-money.html)" The experiment is ongoing.
 
 ## There are already better store of values or "get rich quick" coins
 
