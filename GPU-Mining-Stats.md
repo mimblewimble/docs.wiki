@@ -16,7 +16,9 @@ Table for all to contribute their mining stats as they become available.
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
 |---|---:|---|---|---:|---:|---|
-| GTX/RTX ? | 1 | FlooNet | grin-miner ? | ? | | 
+| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (OCL)| 0.0623 | | 
+| AMD RX 580 | 1 | FlooNet | grin-miner (OCL) | 0.0653 | | 
+| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (CUDA)| 0.0628 | |
 
 ## Cuckatoo30 (outdated)
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
