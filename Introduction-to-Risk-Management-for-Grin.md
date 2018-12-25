@@ -96,7 +96,7 @@ First of all it's important to note that there are two types of risks:
 There are many ways to identify both types of risks, however they can all be broken down into 3 general categories (forward looking, backwards looking, and present focused). It is best practice to do at least one task that focuses on each of these categories. I recommend we use the following tasks:
 
 * **Assumptions analysis.** Present focused, where all the assumptions that go into identifying risks are written out and defined.
-* [**Brain Storming.**](https://github.com/mimblewimble/docs/wiki/Risk-Brainstorming) Forward looking, where a large group of people come up with risks and determine their impact and probability. 
+* **Brain Storming.** Forward looking, where a large group of people come up with risks and determine their impact and probability. 
 * **Checklist.** Backwards looking, where a checklist is created based on past experiences as well as the experiences of others.
 
 ### Defining Risks
