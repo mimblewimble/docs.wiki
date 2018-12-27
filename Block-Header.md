@@ -1,5 +1,5 @@
 ### Block Header
-General format of a **Block Header** in a MilbleWimble/Grin block:
+General format of a **Block Header** in a MimbleWimble/Grin block:
 
 | Field        | Description           | Size  |
 |:-------------|:-------------|:-----|
