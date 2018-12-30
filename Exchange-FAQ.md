@@ -1,4 +1,3 @@
-# Exchange FAQ
 # WORK IN PROGRESS
 This document provides general information to exchanges that are considering listing Grin.
 
