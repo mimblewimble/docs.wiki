@@ -73,12 +73,15 @@ https://grin-tech.org/
 ### Whitepaper
 
 Original MimbleWimble whitepaper: https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt
+
 Andrew Poelstra's MimbleWimble whitepaper: https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf
 
 ### Github repos
 
 https://github.com/mimblewimble/grin
+
 https://github.com/mimblewimble/grin-miner
+
 https://github.com/mimblewimble/grin-pm
 
 and many more in the [mimblewimble](https://github.com/mimblewimble) github org.
@@ -86,6 +89,7 @@ and many more in the [mimblewimble](https://github.com/mimblewimble) github org.
 ### Contact info
 
 https://gitter.im/grin_community/
+
 https://www.grin-forum.org/
 
 TODO: Add Grin council contact info? Twitter? Emails?
