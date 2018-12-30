@@ -6,8 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Dec 28 2018: PoW#52
+# Jan 04 2019: PoW#53
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Dec 28 2018: PoW#52
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [24 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-22..2018-12-28+) in the past week, by 8 unique contributors.
+* The Floonet testnet was re-released as Grin v0.5.0 to make it mirror the pending Mainnet much closer and [add a bunch of nice-to-have features and fixes](https://github.com/mimblewimble/grin/milestone/7?closed=1).
+* JP Aumasson [concluded an audit](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181227-meeting-development.md#6-results-from-libsecp-audit) of Grin's patches and additions on top of libsecp. Big thanks to the  benefactor who facilitated and financed this effort for us.
+* More updates in the [notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20181227-meeting-development.md) from the latest Development meeting. In addition to the above points, adoption of Semver was agreed, and there was a discussion on how best to handle planning of upcoming features.
+* Community effort to provide [FAQ documentation to exchanges](https://www.grin-forum.org/t/help-us-write-an-exchange-faq/1616) has been kicked off.
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Dec 21 2018: PoW#51
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
