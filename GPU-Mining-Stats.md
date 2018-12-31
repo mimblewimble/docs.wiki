@@ -6,7 +6,7 @@ Table for all to contribute their mining stats as they become available.
 ## Cuckaroo29
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
 |---|---:|---|---|---:|---:|---|
-| RTX 2080ti | 1 | floo | grin-miner 0.50 | 6.1 | 230 | nvidia-smi |
+| RTX 2080ti | 1 | floo | grin-miner 0.50 | 6.1 | 240 | nvidia-smi |
 | RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | |
 | GTX 1070ti | 1 | T4 | grin-miner 0.4.0| 2.7 |180 | |
 | RTX 2080 | 1 | T4 | grin-miner 0.4.2 | 4.73 | 225 | 
