@@ -12,6 +12,7 @@ Table for all to contribute their mining stats as they become available.
 | RTX 2070 | 1 | T4 | grin-miner 0.4.2 | 3.70 | 175 | 
 | GTX 1080ti | 1 | T4 | grin-miner 0.4.2 | 4.08 | 220 | 
 | GTX 1070ti | 1 | T4 | grin-miner 0.4.2 | 2.79 | 150 | 
+| GTX 1070 | 6 | floo | grin-miner 0.5.0 | 15 | 775 |
 
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
