@@ -41,6 +41,9 @@ On Ubuntu install the zlib development headers: `apt install zlib1g-dev`.
 ## Build error: `/usr/bin/ld: cannot find -lncursesw`
 On Ubuntu install the ncurses development headers: `apt install libncursesw5-dev`.
 
+## Build error: failed to run custom build command for cuckoo_miner
+Run `CUDA_HOST_COMPILER=gcc-6 cargo build` instead of `cargo build`.
+
 # grin-doctor shell script
 ````bash
 # ./grin-doctor.sh
