@@ -4,28 +4,41 @@ This page is intended to provide basic instructions on how to get started runnin
 
 # Downloading the Software
 
-The latest Grin release can be found on project [Release Page](https://github.com/mimblewimble/grin/releases). Binaries are currently provided for Linux and OSX.
+The latest Grin release can be found on the project [Release Page](https://github.com/mimblewimble/grin/releases). Binaries are currently provided for Linux and OSX.
 
 Distribution-specific releases will likely appear over time, and will be listed here.
 
-# Installing the Software
+# Installation
 
 ## Linux (all distributions)
-Download the binary release onto a directory on your machine, and on the command prompt, unzip it, e.g.
+Download the zipped binary to your machine, and unzip it using the terminal. This will unzip a single file called `grin`, which contains both the server and wallet software. 
+
+For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin.
 
 ```
 tar xzf grin-v0.5.0-473188413-linux-amd64.tgz
-```
-
-This will unzip a single file called `grin`. For now, we'd recommend placing this somewhere in your home directory, and editing your path environment variable to include it. This can be done with the following commands (run from the directory in which you unzipped grin):
-
-```
 mkdir ~/grin
 cp grin ~/grin
 echo export PATH=~/grin:$PATH >> ~/.bashrc
 source ~/.bashrc
 ```
 
-# Running the Grin server
+# Running a Grin Node
 
+After following the installation steps, simply run Grin:
 
+```
+grin
+```
+
+Or, to run a Floonet (i.e. test network) node:
+
+```
+grin --floonet
+```
+
+And that is it! The Grin TUI (Text-User-Interface) should appear and your node should automatically sync up with the blockchain.
+
+# Configuring your Grin node
+
+By default, your Grin node keeps all of its configuration files and data in the `~/.grin` directory under your user home. The main server configuration file can be found in the file `~/.grin/grin-server.toml`. This file is fully documented, and contains many configuration options for your Grin server. Leaving these values at their defaults should work for most people who simply want to run a node.
