@@ -45,13 +45,13 @@ By default, your Grin node keeps all of its configuration files and data in the 
 
 # Running from a Custom Directory
 
-You can also keep Grin's data and configuration files in a custom directory. From the directory in which you want Grin to keep its files:
+You can also keep Grin's data and configuration files in a custom directory. From the directory in which you want Grin to store its files, run:
 
 ```
 grin server config
 ```
 
-This will create a `grin-server.toml` file in the current directory that is configured to place its data files in the same directory. `grin` will always check the current directory for a `grin-server.toml` file, and if one is found it will use it instead of `~/.grin/grin-server.toml`.
+This will create a `grin-server.toml` file in the current directory that is configured to place its data files in the same directory. The `grin` command will always check the current directory for a `grin-server.toml` file, and if one is found it will use it instead of `~/.grin/grin-server.toml`.
 
 # Further Help
 
