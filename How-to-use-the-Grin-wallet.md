@@ -4,14 +4,14 @@ This instructions assume you've downloaded and installed the Grin software, and 
 
 # Initialize the Wallet
 
-Before you can use the Grin wallet, it must be initialized. This process will initialize your wallet's database file and, most importantly, create your secret master seed file which you must keep private at all costs.
+Before you can use the Grin wallet, it must be initialized. This process will initialize your wallet's database and create your secret master seed file.
 
 To do this, run:
 
 ```
 grin wallet init
 ```
-You will then be prompted to enter a password. This password will be used to encrypt your `wallet.seed` file, and you will need to provide this password every time you want to use your wallet.
+You will then be prompted to enter a password. This password will be used to encrypt your master seed file, and you will need to provide this password every time you want to use your wallet.
 
 ```
 File /home/yeastplume/.grin/grin-wallet.toml configured and created
@@ -27,6 +27,6 @@ foster approve pen ancient engage bomb fantasy life short stuff mesh bus design 
 Please back-up these words in a non-digital format.
 Command 'init' completed successfully
 ```
-Your wallet seed file is located at `.grin/wallet_data/wallet.seed`. Again, be sure to back up this file somewhere safe and ensure it remains private.
+Your wallet seed file is located at `.grin/wallet_data/wallet.seed`. Be sure to back up this file somewhere safe and ensure it remains private.
 
 # Checking your Wallet Balance
