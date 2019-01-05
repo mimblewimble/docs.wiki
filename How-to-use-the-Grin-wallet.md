@@ -30,3 +30,17 @@ Command 'init' completed successfully
 Your wallet seed file is located at `.grin/wallet_data/wallet.seed`. Be sure to back up this file somewhere safe and ensure it remains private.
 
 # Checking your Wallet Balance
+
+To check your contents of your wallet, use the `info` command:
+```
+# grin wallet info
+
+____ Wallet Summary Info - Account 'default' as of height 6759 ____
+
+ Total                            | 24.999000000 
+ Immature Coinbase (< 1440)       | 60.000000000
+ Awaiting Confirmation (< 10)     | 24.999000000 
+ Locked by previous transaction   | 25.000000000 
+ -------------------------------- | ------------- 
+ Currently Spendable              | 0.000000000 
+```
