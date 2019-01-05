@@ -42,3 +42,11 @@ And that is it! The Grin TUI (Text-User-Interface) should appear and your node s
 # Configuring your Grin node
 
 By default, your Grin node keeps all of its configuration files and data in the `~/.grin` directory under your user home. The main server configuration file can be found in the file `~/.grin/grin-server.toml`. This file is fully documented, and contains many configuration options for your Grin server. Leaving these values at their defaults should work for most people who simply want to run a node.
+
+# Further Help
+
+You can view further details on the various commmand-line options available from grin using the help command:
+
+`grin help`
+`grin server help`
+`grin wallet help`
