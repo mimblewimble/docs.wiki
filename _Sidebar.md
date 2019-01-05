@@ -1,5 +1,9 @@
 **Basics**
 - [[Home]]
+- [[Getting Started]]
+    -[[How to run a Grin Node|How-to-run-a-Grin-node]]
+    -[[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
+    -[[How to mine Grin|How-to-mine-Grin]]
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
