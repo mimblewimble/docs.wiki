@@ -408,10 +408,9 @@ This will create a file called tx_3.json containing your raw transaction data. N
 
 ## check_repair
 
-If for some reason the wallet [cancel](#cancel) commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check_repair` and [`restore`](#restore). It's highly recommended you try the `check_repair` command first, as it will leave your transaction history intact and sim 
+If for some reason the wallet [cancel](#cancel) commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check_repair` and [`restore`](#restore). It's highly recommended you try the `check_repair` command first, as it will leave your transaction history log intact.
 
-First, you can try the `check_repair` command. This will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked
-'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'
+The `check_repair` command will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked 'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'
 
 For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before trying this command, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
 
