@@ -1,5 +1,5 @@
 # Grin Wallet User Guide
-- [[General Information|#general-information]]
+- [[General Information|# general-information]]
 - [[Getting Started]]
     - [[How to run a Grin Node|How-to-run-a-Grin-node]]
     - [[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
