@@ -1,4 +1,4 @@
-# Grin Wallet Usage
+# Grin Wallet User Guide
 
 ## Wallet Files
 
