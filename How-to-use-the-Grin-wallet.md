@@ -65,4 +65,4 @@ ____ Wallet Summary Info - Account 'default' as of height 6759 ____
 * ****Total**** is your total amount, including any balance awaiting confirmation.
 * ****Immature Coinbase**** denotes any coinbase transactions (i.e. won blocks) that have yet to mature before they can be spent
 * ****Awaiting Confirmation**** is the balance that the wallet won't spend until a given number of confirmations (number of blocks added to the chain since the block in which the transaction was confirmed). This defaults to 10 blocks.
-* **** Locked by previous transaction **** are outputs locked by a previous send transaction, which cannot be included in further transactions. These will generally disappear (become spent) when the transaction confirms.
+* ****Locked by previous transaction**** are outputs locked by a previous send transaction, which cannot be included in further transactions. These will generally disappear (become spent) when the transaction confirms.
