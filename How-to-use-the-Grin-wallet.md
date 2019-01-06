@@ -39,10 +39,11 @@ To check your contents of your wallet, use the `info` command:
 
 ____ Wallet Summary Info - Account 'default' as of height 6759 ____
 
- Total                            | 24.999000000 
+ Total                            | 94.999000000 
  Immature Coinbase (< 1440)       | 60.000000000
  Awaiting Confirmation (< 10)     | 24.999000000 
  Locked by previous transaction   | 25.000000000 
  -------------------------------- | ------------- 
- Currently Spendable              | 0.000000000 
+ Currently Spendable              | 10.000000000 
 ```
+* ****Total**** is the
