@@ -3,7 +3,7 @@
     - [Wallet File Structure](#wallet-file-structure)
     - [Data Directory](#data-directory)
     - [Logging Output](#logging-output)
-- [Global Wallet Arguments]
+- [Global Wallet Arguments](#global-wallet-arguments)
     - [Account](#account)
     - [Node Address](#node-address)
     - [Password](#password)
