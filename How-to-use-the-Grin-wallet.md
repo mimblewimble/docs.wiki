@@ -108,7 +108,7 @@ If successful, the amounts will be confirmed in both wallets after a few blocks 
 
 # Receiving Grins
 
-# Via File
+## Via File
 
 The sender will send you a transaction file (as outlined in [Create a transaction file](#create-a-transaction-file)), which you must import into your wallet via the `receive` command:
 ```
@@ -116,7 +116,7 @@ grin wallet receive -i my_grin_transaction.tx
 ```
 This will create a response file called `my_grin_transaction.tx.response` which you must then send back to the sender to complete and post to the chain.
 
-# Via wallet Listener
+## Via wallet Listener
 
 _Running a wallet listener is considered an advanced operation, and should only be done by those who have the infrastructure to support it and are able to deal with NAT/Firewall issues, DOS concerns, etc, all of which are well beyond the scope of this guide_
 
