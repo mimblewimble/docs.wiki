@@ -15,6 +15,10 @@
 
    It is probably both easier and safer to mine via a pool. If you have some more mining experience and time, even better is if you can [set up your own grin node and keep it updated and synced](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). It's takes just a few minutes!
 
+## Questions?
+
+See the [forum post](https://www.grin-forum.org/t/grin-mining-faq-all-of-the-answers-to-your-mining-questions/71) and then maybe come to the [mining support chat](https://gitter.im/grin_community/support)
+
 ## Daily maintenance
 
 - on grin you can mine using two algorithms. [To decide which to mine, see this guide](https://www.grin-forum.org/t/choice-of-asic-resistant-pow-for-gpu-miners/1017) and [this article from Tromp, the creator of grins PoW](https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732/6)
