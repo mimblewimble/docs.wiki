@@ -6,8 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jan 04 2019: PoW#53
+# Jan 11 2019: PoW#54
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Jan 04 2019: PoW#53
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-29..2019-01-04+) in the past week, by 11 unique contributors.
+* [GPU memory reductions discovered](https://www.grin-forum.org/t/gpu-mean-memory-reductions/1517) that have led to lower GPU minimum requirements. **@tromp** has built miner plugins that supports these and these are now merged in grin-miner. 
+* OpenCL miner for Cuckatoo31 [merged](https://github.com/mimblewimble/grin-miner/pull/86) by **@hashmap**. Cuckaroo up next.
+* [Best GPU for mining grin](https://www.grin-forum.org/t/best-gpu-for-mining-grin/1654).
+* [How to choose between CuckAToo and CuckARoo mining](https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732).
+* [Notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190103-meeting-governance.md) from last Governance meeting. No genesis block message. Non-binding polls for mission statement, currency ticker, and symbol is conducted on the forum and decisions will be made in next meeting.
+* [March-Aug 2019 funding campaign](https://www.grin-forum.org/t/funding-campaign-yeastplume-march-to-aug-2019/1697) for **@yeastplume** kicked off and accepting donations.
+* [Grin London Meetup](https://www.meetup.com/grinlondon/events/257028620) on Tuesday Jan 8 - come and say hi!
+* More Grin info [here](https://grinnews.substack.com).
 
 # Dec 28 2018: PoW#52
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
