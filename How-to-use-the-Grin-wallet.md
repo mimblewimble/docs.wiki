@@ -75,18 +75,18 @@ There are a number of different ways to send grins to another wallet:
 
 Sending Grins via file is currently recommended for beginners. The process is as follows:
 
-1. Create a transaction file:
+### Create a transaction file:
 
 ```
 grin wallet send -m file -d my_grin_transaction.tx 10.25
 ```
 This will create a transaction file called `my_grin_transaction.tx` in the current directory. 
 
-2. Send the transaction file to the recipient
+### Send the transaction file to the recipient
 
 Send this file though whatever means you like (email, ftp) to the intended recipient. The recipient will have to perform their part of the transaction in their wallet, and send the file back to you. See [Receiving a transaction file](receiving-a-transaction-file) below.
 
-3. Finalize the transaction
+### Finalize the transaction
 
 The recipient will send a transaction response file back to you. After confirming with the recipient that they processed your send file, you can then finalize and post the transaction to the chain:
 
