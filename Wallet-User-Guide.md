@@ -1,4 +1,19 @@
 # Grin Wallet User Guide
+- [[General Information|#general-information]]
+- [[Getting Started]]
+    - [[How to run a Grin Node|How-to-run-a-Grin-node]]
+    - [[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
+    - [[How to mine Grin|How-to-mine-Grin]]
+- [[Detailed User Docs]]
+    - [[Wallet User Guide|Wallet-Usage]]
+- [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
+    - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
+    - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+    - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
+- [[FAQ|FAQ]]
+- [[Release history|Release-history]]
+
+# General Information
 
 ## Wallet Files
 
