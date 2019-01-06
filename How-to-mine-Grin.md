@@ -23,5 +23,6 @@
 
 1. wait about 24 hours (1440 blocks) for the mined grins to mature
 2. then you can send them to someone
-  - Floonet? Please send some to the [Floonet faucet](http://gringod.info/)
-  - try out the various [grin wallets](https://github.com/mimblewimble/docs/wiki/Wallets)
+
+   - Floonet? Please send some to the [Floonet faucet](http://gringod.info/)
+   - try out the various [grin wallets](https://github.com/mimblewimble/docs/wiki/Wallets)
