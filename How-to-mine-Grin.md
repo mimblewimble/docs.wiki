@@ -1,3 +1,9 @@
+## Compatibility
+
+To mine, you need:
+
+- a recent CPU (with AVX2)
+- preferably also a good graphics card (a GPU) with at least 5.5GB of fast RAM 
 
 ## Preparations
 
