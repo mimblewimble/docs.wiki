@@ -12,10 +12,10 @@
 
 ### Could grin ever support or make use of... ☑ Probably, or ☐ Probably not
 - ☑ Contracts
-- ☑ [Pruning](pruning.md)
+- ☑ [Pruning](https://github.com/mimblewimble/grin/blob/master/doc/pruning.md)
 - ☐ Identity, like bitauth
 - ☑ Something something SNARK/STARK/NIZKPs
-- [☑ Cross chain atomic swaps, ☑ multisig, ☑ time locks, ☑ lightning network](grin4bitcoiners.md#scripting),
+- [☑ Cross chain atomic swaps, ☑ multisig, ☑ time locks, ☑ lightning network](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md#scripting),
 - ☑ Payment channels
 - ☑ hidden nodes / onion routing
 - ☑ [Scripting - clean & native w/ tiny limits](https://lists.launchpad.net/mimblewimble/msg00029.html)
