@@ -30,7 +30,7 @@ See the [forum post](https://www.grin-forum.org/t/grin-mining-faq-all-of-the-ans
 
 ## Daily maintenance
 
-- on grin you can mine using two algorithms. [To decide which to mine, see this guide](https://www.grin-forum.org/t/choice-of-asic-resistant-pow-for-gpu-miners/1017) and [this article from Tromp, the creator of grins PoW](https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732/6)
+- on grin you can mine using two algorithms. [To decide which to mine, see this guide](https://www.grin-forum.org/t/choice-of-asic-resistant-pow-for-gpu-miners/1017) and [this article from Tromp, the creator of grin's PoW](https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732/6)
 
 ## Mined grins?
 
