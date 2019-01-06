@@ -4,7 +4,7 @@ To mine, you need:
 
 - a recent CPU (with AVX2)
 - preferably also a good graphics card (a GPU) with at least 5.5GB of fast RAM 
-- some skills with linux. Windows support is upcoming - google GrinGoldMiner that has both an open source and a Pro version.
+- some skills with linux. Windows support is upcoming - look for GrinGoldMiner which has both an open source and a Pro version.
 
 ## Preparations
 
