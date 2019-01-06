@@ -110,7 +110,7 @@ If successful, the amounts will be confirmed in both wallets after a few blocks 
 
 # Via File
 
-The sender will send you a transaction file (as outlined in [Create a transaction file](create-a-transaction-file)), which you must import into your wallet via the `receive` command:
+The sender will send you a transaction file (as outlined in [Create a transaction file](#create-a-transaction-file)), which you must import into your wallet via the `receive` command:
 ```
 grin wallet receive -i my_grin_transaction.tx
 ```
@@ -133,4 +133,4 @@ Or any particular IP address you wish to bind to. You can then run an external w
 ```
 grin wallet listen
 ```
-You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](sending-to-a-running-wallet-listener)
+You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
