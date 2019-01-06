@@ -408,7 +408,7 @@ This will create a file called tx_3.json containing your raw transaction data. N
 
 ## check_repair
 
-If for some reason the wallet cancel commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check_repair` and [`restore`](restore). It's highly recommended you try the `check_repair` command first, as it will leave your transaction history intact and sim 
+If for some reason the wallet [cancel](#cancel) commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check_repair` and [`restore`](#restore). It's highly recommended you try the `check_repair` command first, as it will leave your transaction history intact and sim 
 
 First, you can try the `check_repair` command. This will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked
 'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'
@@ -442,7 +442,7 @@ Delete the newly generated wallet data directory and seed file:
 [host@new_wallet_dir]# rm wallet_data/wallet.seed
 ```
 
-If you need to recover your wallet seed from a recovery phrase, use the [`grin wallet recover`](recover) command. Otherwise, if you're restoring from a backed-up seed file, simply copy your backed up `wallet.seed` file into the new `wallet_data` directory.
+If you need to recover your wallet seed from a recovery phrase, use the [`grin wallet recover`](#recover) command. Otherwise, if you're restoring from a backed-up seed file, simply copy your backed up `wallet.seed` file into the new `wallet_data` directory.
 
 Ensure the Grin node with which your wallet is communicating is running, and make sure nothing is attempting to mine into your wallet.
 
