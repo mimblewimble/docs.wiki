@@ -27,7 +27,7 @@ If no configuration file is found, a default configuration file will be auto-gen
 
 At present, the relevant modes of operation are 'server' and 'wallet'. When running in server or wallet mode, any command line switches provided will override the values found in the configuration file.
 
-## Participate on Testnet4
+## Participate on Floonet
 
 Start by exploring the command line with:
 
