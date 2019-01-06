@@ -31,6 +31,22 @@ Command 'init' completed successfully
 ```
 Your wallet seed file is located at `.grin/wallet_data/wallet.seed`. Be sure to back up this file somewhere safe and ensure it remains private.
 
+Your wallet's configuration file is located at `.grin/grin-wallet.toml`. You can change the default node address, default listener ports and many more options by editing this file. More on what these options can be used for is found below.
+
+# Connecting to a Node
+
+Your wallet must always have a running Grin node to talk to. The node should be fully synced. 
+
+We currently recommend that you run your own node. Instructions on how to do this can be found on the [How to Run a Grin Node page](How-to-run-a-Grin-node). 
+
+By default, the wallet attempts to communicate with a node running on your local machine. To communicate with another node, you can either specify the `--api_server_address` (or `-r` for short) on the command line, e.g.:
+
+```
+grin wallet -r http://some_public_node.org:13413 info
+```
+
+or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
+
 # Checking your Wallet Balance
 
 To check your contents of your wallet, use the `info` command:
@@ -46,4 +62,7 @@ ____ Wallet Summary Info - Account 'default' as of height 6759 ____
  -------------------------------- | ------------- 
  Currently Spendable              | 10.000000000 
 ```
-* ****Total**** is the
+* ****Total**** is your total amount, including any balance awaiting confirmation.
+* ****Immature Coinbase**** denotes any coinbase transactions (i.e. won blocks) that have yet to mature before they can be spent
+* ****Awaiting Confirmation**** is the balance that the wallet won't spend until a given number of confirmations (number of blocks added to the chain since the block in which the transaction was confirmed). This defaults to 10 blocks.
+* **** Locked by previous transaction **** are outputs locked by a previous send transaction, which cannot be included in further transactions. These will generally disappear (become spent) when the transaction confirms.
