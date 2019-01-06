@@ -1,6 +1,7 @@
 # Grin Wallet User Guide
-- [[General Information]](#general-information)
-- [[Getting Started]]
+- [General Information](#general-information)
+    - [Wallet File Structure](#wallet-file-structure)
+- [Getting Started]]
     - [[How to run a Grin Node|How-to-run-a-Grin-node]]
     - [[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
     - [[How to mine Grin|How-to-mine-Grin]]
@@ -15,7 +16,7 @@
 
 # General Information
 
-## Wallet Files
+## Wallet File Structure
 
 A Grin wallet maintains its state in an LMDB database, with the master seed stored in a separate file.
 When creating a new wallet, the file structure should be:
