@@ -43,10 +43,9 @@ As a user, you can try to:
 - sync the chain
   - fast sync
   - archive sync
-- mine, using any of these PoW implementations:
-  - cpu_mean_compat mining plugin (typical performance: 0.1 graphs/s) - requires about 2.2GB RAM for the solver, aim for 4GB system memory.
-  - cpu_mean mining plugin (typical performance: 0.2 graphs/s) - requires AVX2 instruction set (Intel Haswell or newer, AMD Excavator or newer) and about 3.5GB of RAM for the solver, aim for 5GB system memory.
-  - GPU miner, 10x to 20x faster than the fastest CPU miner, depending on GPU hardware. Best on a graphics card with 8GB or more of VRAM. CUDA, NVidia, only at this point.
+- mine, using any of the PoW implementations.
+  - CPU mining (for fun) requires AVX2 instruction set (Intel Haswell or newer, AMD Excavator or newer) and mayn GB of RAM.
+  - GPU minign is much much faster than the fastest CPU miner. You'll need at least 5.5GB or preferbly 11GB video RAM.
 
 Ask about errors you see, and try re-telling the answers in your own words.
 That brings attention to them, so we can make them more understandable for
