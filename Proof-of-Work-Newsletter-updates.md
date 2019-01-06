@@ -12,6 +12,11 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 # Jan 04 2019: PoW#53
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [25 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2018-12-29..2019-01-04+) in the past week, by 11 unique contributors.
+* Lots of activity from **@yeastplume** in preparation for mainnet:
+   * [grin-miner binary release process](https://github.com/mimblewimble/grin-miner/releases)
+   * [grin wallet check_repair](https://github.com/mimblewimble/grin/pull/2256) command that checks the contents of the wallet against the live UTXO set and ensuring the wallet’s outputs match.
+   * [Encrypt private slate data](https://github.com/mimblewimble/grin/pull/2189).
+   * [Wallet recovery usability and security fixes](https://github.com/mimblewimble/grin/pull/2276)
 * [GPU memory reductions discovered](https://www.grin-forum.org/t/gpu-mean-memory-reductions/1517) that have led to lower GPU minimum requirements. **@tromp** has built miner plugins that supports these and these are now merged in grin-miner. 
 * OpenCL miner for Cuckatoo31 [merged](https://github.com/mimblewimble/grin-miner/pull/86) by **@hashmap**. Cuckaroo up next.
 * [Best GPU for mining grin](https://www.grin-forum.org/t/best-gpu-for-mining-grin/1654).
