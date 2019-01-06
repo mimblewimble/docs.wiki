@@ -1,25 +1,27 @@
 # Grin Wallet User Guide
 - [General Information](#general-information)
     - [Wallet File Structure](#wallet-file-structure)
-- [Getting Started]]
-    - [[How to run a Grin Node|How-to-run-a-Grin-node]]
-    - [[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
-    - [[How to mine Grin|How-to-mine-Grin]]
-- [[Detailed User Docs]]
-    - [[Wallet User Guide|Wallet-Usage]]
-- [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
-    - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
-    - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
-- [[FAQ|FAQ]]
-- [[Release history|Release-history]]
+    - [Data Directory](#data-directory)
+    - [Logging Output](#logging-output)
+- [Global Wallet Arguments]
+    - [Account](#account)
+    - [Node Address](#node-address)
+    - [Password](#password)
+- [Wallet Commands](#wallet-commands)
+    - [help](#help)
+    - [init](#init)
+    - [recover](#recover)
+    - [account](#account)
+    - [info](#info)
+    - [listen](#listen)
+    - [send](#send)
+    - [outputs](#outputs)
 
 # General Information
 
 ## Wallet File Structure
 
-A Grin wallet maintains its state in an LMDB database, with the master seed stored in a separate file.
-When creating a new wallet, the file structure should be:
+A Grin wallet maintains its state in an LMDB database, with the master seed stored in a separate file. When creating a new wallet, the file structure should be:
 
 ```
 ~/[Wallet Directory]
@@ -31,26 +33,21 @@ When creating a new wallet, the file structure should be:
    grin-wallet.log
 ```
 
-* `grin-wallet.toml` contains configuration information for the wallet. You can modify values within
-  to change ports, the address of your grin node, or logging values.
+* `grin-wallet.toml` contains configuration information for the wallet. You can modify values within to change ports, the address of your grin node, or logging values.
 
-* `wallet_data/wallet.seed` is your master seed file. Its contents are encrypted with your password (required).
-  You should back this file up somewhere in order to be able to recover or restore your wallet. Your seed file
-  can also be recovered using a seed phrase if you lose this file or forget your password.
+* `wallet_data/wallet.seed` is your master seed file. Its contents are encrypted with your password (required). You should back this file up somewhere in order to be able to recover or restore your wallet. Your seed file can also be recovered using a seed phrase if you lose this file or forget your password.
 
-### Data Directory
+## Data Directory
 
-By default grin will create all wallet files in the hidden directory `.grin` under your home directory (i.e. `~/.grin`).
-You can also create and use a wallet with data files in the current directory, as explained in the `grin wallet init`
-command below.
+By default grin will create all wallet files in the hidden directory `.grin` under your home directory (i.e. `~/.grin`). You can also create and use a wallet with data files in the current directory, as explained in the `grin wallet init` command below.
 
-#### Logging + Output
+## Logging Output
 
 Logging configuration for the wallet is read from `grin-wallet.toml`.
 
-#### Switches common to all wallet commands
+# Global Wallet Arguments
 
-### Wallet Account
+## Account
 
 The wallet supports multiple accounts. To set the active account for a wallet command, use the '-a' switch, e.g:
 
@@ -58,103 +55,87 @@ The wallet supports multiple accounts. To set the active account for a wallet co
 grin wallet -a account_1 info
 ```
 
-All output creation, transaction building, and querying is done against a particular account in the wallet.
-If the '-a' switch is not provided for a command, the account named 'default' is used.
+All output creation, transaction building, and querying is done against a particular account in the wallet. If the '-a' switch is not provided for a command, the account named 'default' is used.
 
-##### Grin Node Address
+## Node Address
 
-The wallet generally needs to talk to a running grin node in order to remain up-to-date and verify its contents. By default, the wallet
-tries to contact a node at `127.0.0.1:13413`. To change this, modify the value in the wallet's `grin_wallet.toml` file. Alternatively,
-you can provide the `-r` (seRver) switch to the wallet command, e.g.:
+The wallet generally needs to talk to a running grin node in order to remain up-to-date and verify its contents. By default, the wallet tries to contact a node at `127.0.0.1:13413`. To change this, modify the value in the wallet's `grin_wallet.toml` file. Alternatively, you can provide the `-r` (seRver) switch to the wallet command, e.g.:
 
 ```sh
 grin wallet -r "http://192.168.0.2:1341" info
 ```
 
-If commands that need to update from a grin node can't find one, they will generally inform you that the node couldn't be reached
-and the results verified against the latest chain information.
+If commands that need to update from a grin node can't find one, they will generally inform you that the node couldn't be reached and the results verified against the latest chain information.
 
-##### Password
+## Password
 
-Your wallet.seed file, which contains your wallet's unique master seed, is encrypted with your password. Your password is specified
-at wallet creation time, and must be provided for any wallet operation. You will be prompted for your password when required, but
-you can also specify it on the command line by providing the `-p`argument.
+Your wallet.seed file, which contains your wallet's unique master seed, is encrypted with your password. Your password is specified at wallet creation time, and must be provided for any wallet operation. You will be prompted for your password when required, but you can also specify it on the command line by providing the `-p` argument. Please note this will place your password in your shell's command history, so use this switch with caution.
 
 ```sh
 grin wallet -p mypass info
 ```
 
-## Basic Wallet Commands
+# Wallet Commands
+
+## help
 
 `grin wallet --help` will display usage info and all flags.
 `grin wallet help [command]` will display flags specific to the command, e.g `grin wallet help listen`
 
-### init
+## init
 
-Before using a wallet a new `grin-wallet.toml` configuration file, master seed contained in `wallet.seed` and storage database need
-to be generated via the init command as follows:
+Before using a wallet a new `grin-wallet.toml` configuration file, master seed (contained in `wallet.seed`) and storage database need to be generated via the init command as follows:
 
 ```sh
 grin wallet init
 ```
 
-You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.grin`. Alternatively, 
-if you'd like to run a wallet in a directory other than the default, you can run:
+You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.grin`. Alternatively, if you'd like to run a wallet in a directory other than the default, you can run:
 
 ```sh
 grin wallet -p mypass init -h
 ```
 
-This will create a `grin-wallet.toml` file in the current directory configured to use the data files in the current directory,
-as well as all needed data files. When running any `grin wallet` command, grin will check the current directory to see if
-a `grin-wallet.toml` file exists. If not it will use the default in `~/.grin`
+This will create a `grin-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `grin wallet` command, grin will check the current directory to see if a `grin-wallet.toml` file exists. If not it will use the default in `~/.grin`
 
-The init command will also print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This
-phrase can be used to re-create your master seed file if it gets lost or corrupted, or you forget the wallet password. If you'd prefer
-to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
+The init command will also print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
-It is also highly recommended that you back up the `~/.grin/wallet_data/wallet.seed` file somewhere safe and private,
-and ensure you somehow remember the password used to encrypt the wallet seed file.
+It is also highly recommended that you back up the `~/.grin/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
 
-### recover
+## recover
 
-The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only
-restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can
-delete the `wallet_data/wallet.seed` file from your wallet data directory, run `grin wallet recover`, and (provided you used
-the correct recovery phrase,) your wallet contents should again be usable.
+The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can delete the `wallet_data/wallet.seed` file from your wallet data directory, run `grin wallet recover`, and (provided you used the correct recovery phrase,) your wallet contents should again be usable.
 
-To recover your wallet seed, delete (or backup) the wallet's `wallet_data/wallet.seed` file, then run:
+To recover your wallet seed, delete (or back up) the wallet's `wallet_data/wallet.seed` file, then run:
 
 ```sh
 grin wallet recover
 ```
-
 You will be prompted for your recovery phrase as well as a new password for your seed file.
 
-If you're restoring a wallet from scratch, you'll then need to use the `grin wallet restore` command to scan the chain
-for your outputs and restore them. See the `grin wallet restore` command below for details of the entire process.
+If you're restoring a wallet from scratch, you'll then need to use the [`grin wallet restore`](#restore) command to scan the chain for your outputs and restore them. 
 
 You can also view your recovery phrase with your password by running the recover command with the -d (display) argument, e.g:
-
 
 ```sh
 grin wallet recover -d
 Password:
 Your recovery phrase is:
+
 shiver alarm excuse turtle absorb surface lunch virtual want remind hard slow vacuum park silver asthma engage library battle jelly buffalo female inquiry wire
+
 Please back-up these words in a non-digital format.
 ```
 
-### account
+## account
 
-To create a new account, use the 'grin wallet account' command with the argument '-c', e.g.:
+The `account` command is use used to manage wallet accounts. To create a new account, use the `grin wallet account` command with the argument '-c', e.g.:
 
 ```sh
 grin wallet account -c my_account
 ```
 
-This will create a new account called 'my_account'. To use this account in subsequent commands, provide the '-a' flag to
-all wallet commands:
+This will create a new account called 'my_account'. To use this account in subsequent commands, provide the '-a' flag to all wallet commands:
 
 ```sh
 grin wallet -a my_account info
@@ -163,10 +144,8 @@ grin wallet -a my_account info
 To display a list of created accounts in the wallet, use the 'account' command with no flags:
 
 ```sh
-grin wallet account
-```
-This will print out the following.
-```sh
+# grin wallet account
+
 ____ Wallet Accounts ____
 
  Name       | Parent BIP-32 Derivation Path
@@ -176,9 +155,9 @@ ____ Wallet Accounts ____
  
 ```
 
-### info
+## info
 
-A summary of the wallet's contents can be retrieved from the wallet using the `info` command. Note that the `Total` sum may appear
+The `info` command summarizes wallet account balances. Note that the `Total` sum may appear
 inflated if you have a lot of unconfirmed outputs in your wallet (especially ones where a transaction is initiated by other parties
 who then never it by posting to the chain). `Currently Spendable` is the most accurate field to look at here.
 
@@ -194,44 +173,32 @@ ____ Wallet Summary Info - Account 'default' as of 49 ____
 
 ```
 
-### listen
+## listen
 
-This opens a listener on the specified port, which will listen for:
+The `listen` command opens an http listener on the specified port, which will listen for:
 
 * Coinbase Transaction from a mining server
 * Transactions initiated by other parties
 
-By default the `listen` commands runs in a manner that only allows access from the local machine. To open this port up
-to other machines, use the `-e` switch:
+By default the `listen` commands runs in a manner that only allows access from the local machine. To open this port up to other machines, you can either modify the `api_listen_interface` parameter in `grin-wallet.toml`, or use the `-e` switch:
 
 ```sh
 grin wallet -e listen
 ```
 
-To change the port on which the wallet is listening, either configure `grin-wallet.toml` or use the `-l` flag, e.g:
+To change the port on which the wallet is listening, either configure `api_listen_port` in `grin-wallet.toml` or use the `-l` flag, e.g:
 
 ```sh
 grin wallet -l 14000 listen
 ```
 
-The wallet will listen for requests until the process is cancelled with `<Ctrl-C>`. Note that external ports/firewalls need to be configured
-properly if you're expecting requests from outside your local network (well out of the scope of this document).
+The wallet will listen for requests until the process is cancelled with `<Ctrl-C>`. Note that external ports/firewalls need to be configured properly if you're expecting requests from outside your local network (well out of the scope of this document).
 
-### send
+## send
 
-This builds a transaction interactively with another running wallet, then posts the final transaction to the chain. As the name suggests,
-this is how you send Grins to another party.
+The `send` command is the method through which you interactively send Grins to another party. This can either be an immediate synchronous exchange, as happens when contacting a listening wallet directly via http, or an asynchronous process, such as exchanging transaction files via email. 
 
-The most important fields here are the destination (`-d`)  and the amount itself. To send an amount to another listening wallet:
-
-```sh
-grin wallet send -d "http://192.168.0.10:13415" 60.00
-```
-
-This will create a transaction with the other wallet listening at 192.168.0.10, port 13415 which credits the other wallet 60 grins
-while debiting the 60 Grin + fees from your wallet.
-
-It's important to understand exactly what happens during a send command, so at a very basic level the `send` interaction goes as follows:
+It's important to understand exactly what happens during a send command, so at a very basic level the `send` interaction is as follows:
 
 1) Your wallet selects a number of unspent inputs from your wallet, enough to cover the 60 grins + fees.
 2) Your wallet locks these inputs so as not to select them for other transactions, and creates a change output in your wallet for the difference.
@@ -240,7 +207,42 @@ It's important to understand exactly what happens during a send command, so at a
 5) The sender completes signing of the transaction.
 6) The sender posts the transaction to the chain.
 
-Outputs in your wallet will appear as unconfirmed or locked until the transaction hits the chain and is mined and validated.
+Outputs in your wallet that are involved in a `send` transaction will appear as unconfirmed or locked until the transaction hits the chain and is mined and validated.
+
+There are currently several methods of sending:
+
+### Synchronous HTTP transactions to a listening wallet
+
+If the recipient is running an accessible wallet listener, sending a transaction via HTTP is the most direct method. Usually, all that should be required are the destination (`-d`) and the amount itself. To send an amount to another listening wallet:
+
+```sh
+grin wallet send -d "http://192.168.0.10:13415" 60.00
+```
+
+This will create a transaction with the other wallet listening at 192.168.0.10, port 13415 which credits the other wallet 60 grins while debiting the 60 Grin + fees from your wallet.
+
+### Sending via File
+
+* `-m` 'Method', which can be 'http', 'file' or 'self' (described above). If 'http' is specified (default), the transaction will be sent to the IP address which follows the `-d` flag. 
+
+Transaction can also be created via the exchange of files. If the parameter `-m file` is specified, Grin wallet will generate a partial transaction file under the file name specified in the `-d` flag:
+
+```sh
+grin wallet send -d "transaction.tx" -m file 60.00
+```
+
+This file then needs to be sent to the recipient, who can then import the transaction into their wallet using:
+```sh
+grin wallet receive -i transaction.tx
+```
+
+This will create a `transaction.tx.response` file, which the recipient must send back to the sender to finalize:
+
+```sh
+grin wallet finalize -i transaction.tx.response`
+```
+
+### Self Sending
 
 You can also create a transaction entirely within your own wallet by specifying the method 'self'. Using the 'self' method, you can send yourself money in a single command (for testing purposes,) or distribute funds between accounts within your wallet without having to run a listener or manipulate files. For instance, to send funds from your wallet's 'default' account to an account called 'account1', use:
 
@@ -256,42 +258,30 @@ grin wallet -a "my_source_account" send -m self -d "my_dest_account" 60
 
 When sending to self, the transaction will be created and posted to the chain in the same operation.
 
-Other flags here are:
+### Other flags
 
-* `-m` 'Method', which can be 'http', 'file' or 'self' (described above). If 'http' is specified (default), the transaction will be sent to the IP address which follows the `-d` flag. If 'file' is specified, Grin wallet will generate a partial transaction file under the file name specified in the `-d` flag. This file needs to be signed by the recipient using the `grin wallet receive -i filename` command and finalized by the sender using the `grin wallet finalize -i filename.response` command. To create a partial transaction file, use:
+* `-m` 'Method', which can be 'http', 'file' or 'self' (described above). 
 
- ```sh
-grin wallet send -d "transaction" -m file 60.00
-```
+* `-s` 'Selection strategy', which can be 'all' or 'smallest'. Since it's advantageous for outputs to be removed from the Grin chain, the default strategy for selecting inputs in Step 1 above is to use as many outputs as possible to consolidate your balance into a couple of outputs. This also drastically reduces your wallet size, so everyone wins. The downside is that the entire contents of your wallet remains locked until the transaction is  mined validated on the chain. To instead only select just enough inputs to cover the amount you want to send + fees, use:
 
-* `-s` 'Selection strategy', which can be 'all' or 'smallest'. Since it's advantageous for outputs to be removed from the Grin chain,
-  the default strategy for selecting inputs in Step 1 above is to use as many outputs as possible to consolidate your balance into a
-  couple of outputs. This also drastically reduces your wallet size, so everyone wins. The downside is that the entire contents of
-  your wallet remains locked until the transaction is  mined validated on the chain. To instead only select just enough inputs to
-  cover the amount you want to send + fees, use:
-
- ```sh
+```sh
 grin wallet send -d "http://192.168.0.10:13415" -s smallest 60.00
 ```
 
-* `-f` 'Fluff' Grin uses a protocol called 'Dandelion' which bounces your transaction directly through several listening nodes in a
-  'Stem Phase' before randomly 'Fluffing', i.e. broadcasting it to the entire network. This reduces traceability at the cost of lengthening
-  the time before your transaction appears on the chain. To ignore the stem phase and broadcast immediately:
+* `-f` 'Fluff' Grin uses a protocol called 'Dandelion' which bounces your transaction directly through several listening nodes in a 'Stem Phase' before randomly 'Fluffing', i.e. broadcasting it to the entire network. This reduces traceability at the cost of lengthening the time before your transaction appears on the chain. To ignore the stem phase and broadcast immediately:
 
- ```sh
+```sh
 grin wallet send -f -d "http://192.168.0.10:13415" 60.00
 ```
 
-* `-g` 'Message' - You can specify an optional message to include alongside your transaction data. This message is purely for informational
-purposes between all transacting participants, and is not included in transaction data sent to the chain. Each participant message includes
-a signature that can be verified with the participant's public key. A message can also be specified by the recipient during a `grin wallet receive`
+* `-g` 'Message' - You can specify an optional message to include alongside your transaction data. This message is purely for informational purposes between all transacting participants, and is not included in transaction data sent to the chain. Each participant message includes a signature that can be verified with the participant's public key. A message can also be specified by the recipient during a `grin wallet receive`
 command.
 
 ```sh
 grin wallet send -f -d "http://192.168.0.10:13415" -g "This is from Dave" 60.00
 ```
 
-### outputs
+## outputs
 
 Simply displays all the the outputs in your wallet: e.g:
 
