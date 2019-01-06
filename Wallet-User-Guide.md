@@ -16,6 +16,13 @@
     - [listen](#listen)
     - [send](#send)
     - [outputs](#outputs)
+    - [txs](#txs)
+    - [cancel](#cancel)
+    - [repost](#repost)
+    - [check_repair](#check_repair)
+    - [restore](#restore)
+- [Wallet Plugins](#wallet-plugins)
+    - [Keybase](#keybase)
 
 # General Information
 
@@ -291,17 +298,19 @@ Wallet Outputs - Account 'default' - Block Height: 49
 ------------------------------------------------------------------------------------------------------------------------------------------------
  Key Id                Child Key Index  Block Height  Locked Until  Status       Is Coinbase?  Num. of Confirmations  Value         Transaction
 ================================================================================================================================================
- 13aea76c742ec6298360  2                1             4             Unspent      true          49                     60.000000000  37
-------------------------------------------------------------------------------------------------------------------------------------------------
- ef619c4cdda170f9a4eb  3                2             5             Unspent      true          48                     60.000000000  38
-------------------------------------------------------------------------------------------------------------------------------------------------
- be5a6f68db3ff4b88786  4                3             6             Unspent      true          47                     60.000000000  1
-------------------------------------------------------------------------------------------------------------------------------------------------
- 753a4086bf73246f8206  5                4             7             Unspent      true          46                     60.000000000  2
-------------------------------------------------------------------------------------------------------------------------------------------------
- b2bf4c3e64a67158989f  6                5             8             Unspent      true          45                     60.000000000  4
-------------------------------------------------------------------------------------------------------------------------------------------------
- db427d890fe59824ee64  7                6             9             Unspent      true          44                     60.000000000  11
+Wallet Outputs - Account 'default' - Block Height: 12548
+------------------------------------------------------------------------------------------------------------------------------------------------------
+ Output Commitment                                                   Block Height  Locked Until  Status       Coinbase?  # Confirms  Value         Tx
+======================================================================================================================================================
+ 0916ac8d29511c1c75a190981c09664fc077eb917888ee1755114de0e0d01101fa  12548         0             Unconfirmed  false      0           14.742000000  3
+------------------------------------------------------------------------------------------------------------------------------------------------------
+ 088c087a1efcd3b0711fde1ef56f95b0d781dc7f9678411e8ae7fcfcd94b40c3b1  12548         0             Unconfirmed  false      0           10.250000000  4
+------------------------------------------------------------------------------------------------------------------------------------------------------
+ 08f2218522fcc3b7e6bc24f26de25e429d057219716615e77061fcbed37df73e2b  6762          6762          Locked       false      5787        0.049000000   3
+------------------------------------------------------------------------------------------------------------------------------------------------------
+ 08feb352971ed97918759ba29461aed9634989c3080c9319bcd2a99b46662cd3f2  6762          6762          Locked       false      5787        24.950000000  3
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ```
 
 Spent outputs are not shown by default. To show them, provide the `-s` flag.
@@ -310,12 +319,9 @@ Spent outputs are not shown by default. To show them, provide the `-s` flag.
 grin wallet -s outputs
 ```
 
-### txs
+## txs
 
-Every time an operation is performed in your wallet (receive coinbase, send, receive), an entry is added to an internal transaction log
-containing vital information about the transaction. Because the Mimblewimble chain contains no identifying information whatsoever,
-this transaction log is necessary in order to allow your wallet to keep track of what was sent and received. To view the contents of the
-transaction log, use the `txs`
+Every time an operation is performed in your wallet (receive coinbase, send, receive), an entry is added to an internal transaction log containing vital information about the transaction. Because the Mimblewimble chain contains no identifying information whatsoever, this transaction log is necessary in order to allow your wallet to keep track of what was sent and received. To view the contents of the transaction log, use the `txs` command:
 
 ```sh
 grin wallet txs
@@ -357,16 +363,12 @@ Wallet Outputs - Block Height: 49
 
 ```
 
-#### cancel
+## cancel
 
-Everything before Step 6 in the send phase above happens completely locally in the wallets' data storage and separately from the chain.
-Since it's very easy for a sender, (through error or malice,) to fail to post a transaction to the chain, it's very possible for the contents
-of a wallet to become locked, with all outputs unable to be selected because the wallet is waiting for a transaction that will never hit
-the chain to complete. For example, in the output from `grin wallet txs -i 6` above, the transaction is showing as `confirmed == false`
-meaning the wallet has not seen any of the associated outputs on the chain. If it's evident that this transaction will never be posted, locked
-outputs can be unlocked and associate unconfirmed outputs removed with the `cancel` command.
+Everything before Step 6 in the (send)[send] phase above happens completely locally in the wallets' data storage and separately from the chain. Since it's very easy for a sender, (through error or malice,) to fail to post a transaction to the chain, it's very possible for the contents of a wallet to become locked, with all outputs unable to be selected because the wallet is waiting for a transaction that will never hit the chain to complete. For example, in the output from `grin wallet txs -i 6` above, the transaction is showing as `confirmed == false`
+meaning the wallet has not seen any of the associated outputs on the chain. If it's evident that this transaction will never be posted, locked outputs can be unlocked and associate unconfirmed outputs removed with the `cancel` command.
 
-Running against the data above:
+Running against the data above, as an example:
 
 ```sh
 grin wallet cancel -i 6
@@ -380,14 +382,11 @@ Transaction Log - Account 'default' - Block Height: 49
 
 ```
 
-Note that the Receive transaction has been cancelled, and the corresponding output was removed from the wallet. If I were the sender, my change
-output would have been deleted, and any outputs that were locked for the transaction would again be available for use in another transaction.
+Note that the Receive transaction has been cancelled, and the corresponding output was removed from the wallet. If I were the sender, my change output would have been deleted, and any outputs that were locked for the transaction would again be available for use in another transaction.
 
-Be sure to use this command with caution, as there are many edge cases and possible attacks that still need to be dealt with, particularly if you're
-the recipient of a transaction. For the time being please be 100% certain that the relevant transaction is never, ever going to be posted before
-running `grin wallet cancel`
+Be sure to use this command with caution, as there are many edge cases and possible attacks that still need to be dealt with, particularly if you're the recipient of a transaction. For the time being please be 100% certain that the relevant transaction is never, ever going to be posted before running `grin wallet cancel`
 
-##### repost
+## repost
 
 If you're the sender of a posted transaction that doesn't confirm on the chain (due to a fork or full transaction pool), you can repost the copy of it that grin automatically stores in your wallet data whenever a transaction is finalized. This doesn't need to communicate with the recipient again, it just re-posts a transaction created during a previous `send` attempt.  
 
@@ -407,17 +406,14 @@ grin wallet repost -i 3 -m tx_3.json
 
 This will create a file called tx_3.json containing your raw transaction data. Note that this formatting in the file isn't yet very user-readable.
 
-##### check_repair
+## check_repair
 
-If for some reason the wallet cancel commands above don't work and you believe your outputs are in an inconsistent state, you have two options:
+If for some reason the wallet cancel commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check_repair` and [`restore`](restore). It's highly recommended you try the `check_repair` command first, as it will leave your transaction history intact and sim 
 
-First, you can try the `check_repair` command. This will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to
-be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked
-'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs
-or outputs incorrectly marked 'Spent'
+First, you can try the `check_repair` command. This will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked
+'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'
 
-For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before trying this command,
-(but even it someone does, it should be possible to re-run this command to fix any resulting issues.
+For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before trying this command, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
 
 To attempt a repair, ensure a wallet listener isn't running, and enter:
 
@@ -425,16 +421,13 @@ To attempt a repair, ensure a wallet listener isn't running, and enter:
 grin wallet check_repair
 ```
 
-The operation may take some time (it's advised to only perform this operation using a release build,) and it will report any inconsistencies it finds and repairs it makes.
-Once it's done, the state of your wallet outputs should match the contents of the UTXO set.
+The operation may take some time (it's advised to only perform this operation using a release build,) and it will report any inconsistencies it finds and repairs it makes. Once it's done, the state of your wallet outputs should match the contents of the chain's UTXO set.
 
-##### restore
+## restore
 
-If check_repair isn't working, or you need to restore your wallet from a backed up `wallet.seed` file and password, or have recovered the wallet seed from a recovery phrase,
-you can perform a full wallet restore.
+If check_repair isn't working, or you need to restore your wallet from a backed up `wallet.seed` file and password, or have recovered the wallet seed from a recovery phrase, you can perform a full wallet restore.
 
-This command acts similarly to the check_repair command in that it scans the UTXO set for your outputs, however it will only restore found UTXOs into an empty wallet, 
-refusing to run if the wallet isn't empty.
+This command acts similarly to the check_repair command in that it scans the UTXO set for your outputs, however it will only restore found UTXOs into an empty wallet, refusing to run if the wallet isn't empty.
 
 To restore a wallet, generate an empty wallet somewhere with:
 
@@ -449,27 +442,23 @@ Delete the newly generated wallet data directory and seed file:
 [host@new_wallet_dir]# rm wallet_data/wallet.seed
 ```
 
-If you need to recover your wallet seed from a recovery phrase, use the `grin wallet recover -p "[recovery phrase]"` command
-as outlined above. Otherwise, if you're restoring from a backed-up seed file, simply copy your backed up `wallet.seed` file 
-into the new `wallet_data` directory, ensuring it's called `wallet.seed`
+If you need to recover your wallet seed from a recovery phrase, use the [`grin wallet recover`](recover) command. Otherwise, if you're restoring from a backed-up seed file, simply copy your backed up `wallet.seed` file into the new `wallet_data` directory.
 
-Ensure the Grin node with which your wallet is talking is running, and make sure nothing is attempting to mine into your wallet.
+Ensure the Grin node with which your wallet is communicating is running, and make sure nothing is attempting to mine into your wallet.
+
 Then, in the wallet directory:
 
 ```sh
 grin wallet restore
 ```
 
-Note this operation can potentially take a long time. Once it's done, your wallet outputs should be restored, and you can
-transact with your restored wallet as before the backup. Your transaction log history is not restored, and will simply
-contain incoming transactions for each output found.
+Note this operation can potentially take a long time. Once it's done, your wallet outputs should be restored, and you cantransact with your restored wallet as before the backup. Your transaction log history is not restored, and will simply contain incoming transactions for each output found.
 
-## Wallet plugins
+# Wallet plugins
 
-Other than the default communication methods (http, file), grin exposes an interface that developers can use to integrate
-any communication channel (i.e Telegram, Signal, email) for the exchange of slates.
+Other than the default communication methods (http, file), grin exposes an interface that developers can use to integrate any communication channel (i.e Telegram, Signal, email) for the exchange of slates.
 
-### Keybase
+## Keybase
 
 Grin comes bundled with an experimental keybase.io plugin. The keybase client must be installed in the system. Usage is as follows:
 
