@@ -11,7 +11,9 @@
 
    - Build errors? See [grin's help page for build error troubleshooting](https://github.com/mimblewimble/docs/wiki/Troubleshooting#build-errors).
 
-2. Create an account on [grinpool](https://medium.com/@blade.doyle/mwgrinpool-com-a-grin-mining-pool-345d67cb8e98)
+2. Create an account on some pool:
+   - [mwgrinpool](https://medium.com/@blade.doyle/mwgrinpool-com-a-grin-mining-pool-345d67cb8e98)
+   - [Grin Mint](https://www.grinmint.com/)
 
    It is probably both easier and safer to mine via a pool. If you have some more mining experience and time, even better is if you can [set up your own grin node and keep it updated and synced](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). It's takes just a few minutes!
 
