@@ -106,4 +106,31 @@ grin wallet send -d http://10.20.20.1:13415 10.25
 
 If successful, the amounts will be confirmed in both wallets after a few blocks have been found.
 
-# Receiving Grin
+# Receiving Grins
+
+# Via File
+
+The sender will send you a transaction file (as outlined in [Create a transaction file](create-a-transaction-file)), which you must import into your wallet via the `receive` command:
+```
+grin wallet receive -i my_grin_transaction.tx
+```
+This will create a response file called `my_grin_transaction.tx.response` which you must then send back to the sender to complete and post to the chain.
+
+# Via wallet Listener
+
+_Running a wallet listener is considered an advanced operation, and should only be done by those who have the infrastructure to support it and are able to deal with NAT/Firewall issues, DOS concerns, etc, all of which are well beyond the scope of this guide_
+
+By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you must edit `~./grin-wallet.toml` as follows:
+
+```
+change
+api_listen_interface = "127.0.0.1"
+to
+api_listen_interface = "0.0.0.0"
+```
+
+Or any particular IP address you wish to bind to. You can then run an external wallet listener with
+```
+grin wallet listen
+```
+You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](sending-to-a-running-wallet-listener)
