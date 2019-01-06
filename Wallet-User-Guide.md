@@ -434,10 +434,9 @@ To restore a wallet, generate an empty wallet somewhere with:
 grin wallet init -h
 ```
 
-Delete the newly generated wallet data directory and seed file:
+Delete the newly generated wallet seed file:
 
 ```sh
-[host@new_wallet_dir]# rm -rf wallet_data/db
 [host@new_wallet_dir]# rm wallet_data/wallet.seed
 ```
 
