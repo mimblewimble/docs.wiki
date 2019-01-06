@@ -29,6 +29,7 @@
 
 # Work-in-progresses
 _(pls check them out and help keeping this updated)_
+ * [Grin implementation in C++ for Windows](https://github.com/GrinPlusPlus/GrinPlusPlus)
  * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
  * [Grin implementation in Go](https://github.com/dblokhin/gringo)
  * [Installation Script](https://github.com/jackrack/vault712) by JackRack
