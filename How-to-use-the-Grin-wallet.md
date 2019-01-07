@@ -52,15 +52,18 @@ or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
 To check your contents of your wallet, use the `info` command:
 ```
 # grin wallet info
+Password:
 
-____ Wallet Summary Info - Account 'default' as of height 6759 ____
+____ Wallet Summary Info - Account 'default' as of height 13833 ____
 
- Total                            | 94.999000000 
- Immature Coinbase (< 1440)       | 60.000000000
- Awaiting Confirmation (< 10)     | 24.999000000 
- Locked by previous transaction   | 25.000000000 
- -------------------------------- | ------------- 
- Currently Spendable              | 10.000000000 
+ Total                            | 60.482000000
+ Immature Coinbase (< 1440)       | 60.030000000
+ Awaiting Confirmation (< 10)     | 0.452000000
+ Locked by previous transaction   | 1200.453000000
+ -------------------------------- | -------------
+ Currently Spendable              | 0.000000000
+
+Command 'info' completed successfully
 ```
 * ****Total**** is your total amount, including any balance awaiting confirmation.
 * ****Immature Coinbase**** denotes any coinbase transactions (i.e. won blocks) that have yet to mature before they can be spent
