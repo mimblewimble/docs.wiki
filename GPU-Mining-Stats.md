@@ -24,6 +24,7 @@ Table for all to contribute their mining stats as they become available.
 | Nvidia GTX 1080 | 1 | FlooNet | grin-miner (CUDA)| 0.0628 | |
 | Nvidia GTX 1080ti | 1 | FlooNet | grin-miner (CUDA)| 0.522 | |
 | Nvidia RTX 2080ti | 1 | FlooNet | grin-miner (CUDA)| 1.7 | |
+| Nvidia Tesla V100 | 1 | FlooNet | grin-miner (CUDA)| 0.1835 | |
 
 ## Cuckatoo30 (outdated)
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
