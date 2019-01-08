@@ -138,7 +138,7 @@ grin wallet listen
 ```
 You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
 
-#The Transaction Log
+# The Transaction Log
 
 The Grin wallet maintains a log of all transaction operations. It keeps track of all completed and uncompleted transactions, as well as which outputs are associated with each. This log is useful to see where your Grins have come from, as well as for cancelling partial transactions that may not have been completed.
 
