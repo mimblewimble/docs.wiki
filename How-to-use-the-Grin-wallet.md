@@ -137,3 +137,81 @@ Or any particular IP address you wish to bind to. You can then run an external w
 grin wallet listen
 ```
 You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
+
+#The Transaction Log
+
+The Grin wallet maintains a log of all transaction operations. It keeps track of all completed and uncompleted transactions, as well as which outputs are associated with each. This log is useful to see where your Grins have come from, as well as for cancelling partial transactions that may not have been completed.
+
+To view the transaction log:
+
+```
+grin wallet txs
+
+
+Transaction Log - Account 'default' - Block Height: 13830
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
+ Id  Type         Shared Transaction Id                 Creation Time        Confirmed?  Confirmation Time    Num.    Num.     Amount     Amount     Fee    Net         Tx                                                                    
+                                                                                                              Inputs  Outputs  Credited   Debited           Difference  Data                                                                  
+====================================================================================================================================================================================================================                          
+ 0   Received Tx  20f978d4-d2a5-4df2-a1a4-806330db5718  2019-01-02 12:50:33  true        2019-01-02 15:56:23  0       1        20000.0    0.0        None   20000.0     None                                                                  
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
+ 1   Sent Tx      c2dd4216-7820-4545-bd49-eea8119c39d0  2019-01-02 15:59:20  false       None                 1       1        19998.992  20000.0    0.008  -1.008      c2dd4216-7820-4545-bd49-eea8119c39d0.grintx                           
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
+ 2   Sent Tx      c8a7b02e-78e1-4813-b8a9-7367b630a070  2019-01-02 15:59:27  false       None                 1       1        19997.984  19998.992  0.008  -1.008      c8a7b02e-78e1-4813-b8a9-7367b630a070.grintx                           
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
+ 3   Sent Tx      856c3c85-0cb9-4951-9f33-124f032ac21e  2019-01-02 15:59:31  false       None                 1       1        19996.976  19997.984  0.008  -1.008      856c3c85-0cb9-4951-9f33-124f032ac21e.grintx                           
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- 
+```
+To see the full details of a transaction, as well as which outputs are associated with it, use the `-i` parameter:
+
+```
+#grin wallet txs -i 3
+
+Transaction Log - Account 'default' - Block Height: 13830
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Id  Type     Shared Transaction Id                 Creation Time        Confirmed?  Confirmation Time  Num.    Num.     Amount     Amount     Fee    Net         Tx  
+                                                                                                        Inputs  Outputs  Credited   Debited           Difference  Data 
+==============================================================================================================================================================================================================
+ 3   Sent Tx  856c3c85-0cb9-4951-9f33-124f032ac21e  2019-01-02 15:59:31  false       None               1       1        19996.976  19997.984  0.008  -1.008      856c3c85-0cb9-4951-9f33-124f032ac21e.grintx 
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Wallet Outputs - Account 'default' - Block Height: 13830
+----------------------------------------------------------------------------------------------------------------------------------------------------
+ Output Commitment                                                   Block Height  Locked Until  Status  Coinbase?  # Confirms  Value            Tx 
+====================================================================================================================================================
+ 08ad4948a215e22e37f7909c7e36460afa5e38d6696361b0a27b983b38e78540c5  6742          0             Spent   false      7089        19997.984000000  3 
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Cancelling Transactions
+
+It is very possible when using Grin to create transactions that will never be completed, particularly when using file-based or completely asynchronous transaction exchange methods.
+
+If you have an unconfirmed transaction in your log that you don't believe will be completed, you can cancel a transaction with:
+
+```
+grin wallet cancel -i 3
+```
+
+This will set the transaction's status to 'Cancelled', remove any unconfirmed change outputs and unlock any outputs that were previously locked by the transaction, making them available to spend again. Note that if you or someone else completes the transaction after you've cancelled it, your outputs can still end up spent and unavailable for use by your wallet. Alternatively, if you spend the same outputs in a new transaction and someone tries to complete the cancelled one, the posted transaction will fail.
+
+# Check Repair
+
+Because of all of the possibilities listed in the [cancel](cancelling-transactions) command, as well as the possibility of forks, it is quite possible for your wallet to end up in an inconsistent state. For this reason, Grin provides a manual `check_repair` command that scans the chain's UTXO set for any outputs belonging to your wallet, and ensures they're in a consistent state with your local wallet database. 
+
+It's important to remember that your wallet's state can always be reconstructed from the chain with your wallet's seed file or recovery phrase. If something seems off or unexpected with your balance or outputs, rest assured they're safely in the UTXO set (so long as they haven't been spent) and can always be recovered via `check_repair` or `restore`.
+
+To perform a check on your wallet and ensure its content matches the version on the chain, ensure you have no outstanding transactions, ensure your node is up to date then:
+
+```
+grin wallet check_repair
+```
+
+This scan the chain and cancel all pending transactions, unlock any locked outputs, restore any missing outputs, and ensure your wallet's content is consistent with the chain's version. You can run this command as often as you like to check and update your wallet's contents.
+
+# Further commands
+
+Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](link-tbd). Some particular commands you should also be aware of are:
+
+* [recover](recover) - Recovers your wallet seed from a seed phrase, or view your existing recovery phrase
+* [restore](restore) - Restores an empty wallet from scratch from a seed file
