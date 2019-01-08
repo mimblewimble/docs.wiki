@@ -15,8 +15,8 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1070ti | 1 | T4 | grin-miner 0.4.2 | 2.79 | 150 | 
 | GTX 1070 | 6 | floo | grin-miner 0.5.0 | 15 | 775 | sum of nvidia-smi -q -d POWER |
 | GTX 1070 | 7 | floo | grin-miner 0.5.0 | 19 | 840 | sum of nvidia-smi -q -d POWER |
+| GTX 1060 6GB | 1 | floo | grin-miner 0.5.1 | 1.9 | ? |
 | Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | ? |
-
 
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
