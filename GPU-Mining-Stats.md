@@ -16,7 +16,7 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1070 | 6 | floo | grin-miner 0.5.0 | 15 | 775 | sum of nvidia-smi -q -d POWER |
 | GTX 1070 | 7 | floo | grin-miner 0.5.0 | 19 | 840 | sum of nvidia-smi -q -d POWER |
 | GTX 1060 6GB | 1 | floo | grin-miner 0.5.1 | 1.9 | ? |
-| Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | ? |
+| Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | 300 | nvidia-smi|
 | RX 470 8GB | 4 | floo | GrinGoldMiner | 4 | 200 |gpuz|
 
 ## Cuckatoo31
@@ -27,7 +27,7 @@ Table for all to contribute their mining stats as they become available.
 | Nvidia GTX 1080 | 1 | FlooNet | grin-miner (CUDA)| 0.0628 | |
 | Nvidia GTX 1080ti | 1 | FlooNet | grin-miner (CUDA)| 0.522 | |
 | Nvidia RTX 2080ti | 1 | FlooNet | grin-miner (CUDA)| 1.7 | |
-| Nvidia Tesla V100 | 1 | FlooNet | grin-miner (CUDA)| 0.1835 | |
+| Nvidia Tesla V100 | 1 | FlooNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.325 (DNEPS_A=133 -DNEPS_B=88 ) |300 |
 
 ## Cuckatoo30 (outdated)
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
