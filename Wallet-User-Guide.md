@@ -111,14 +111,28 @@ It is also highly recommended that you back up the `~/.grin/wallet_data/wallet.s
 
 ## recover
 
-The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can delete the `wallet_data/wallet.seed` file from your wallet data directory, run `grin wallet recover`, and (provided you used the correct recovery phrase,) your wallet contents should again be usable.
+The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can run `grin wallet recover`, and (provided you used the correct recovery phrase,) your wallet contents should again be usable.
 
-To recover your wallet seed, delete (or back up) the wallet's `wallet_data/wallet.seed` file, then run:
+To recover your wallet seed, run:
 
 ```sh
 grin wallet recover
+
+Existing wallet.seed file already exists. Continue?
+Continuing will back up your existing 'wallet.seed' file as 'wallet.seed.bak'
+
+Replace seed? (y/n)> y
+Please enter your recovery phrase:
+phrase> bracket sail recipe violin blur trip public dance ladder wire fuel aunt rude vast gas funny deposit health fame illegal spare spell finger deer
+Please provide a new password for the recovered wallet
+Password: 
+Confirm Password: 
+20190109 16:16:00.378 WARN grin_wallet::types - /home/me/wallet_data/wallet.seed backed up as /home/me/wallet_data/wallet.seed.bak
+20190109 16:16:00.383 WARN grin_wallet::types - Seed created from word list
+Command 'recover' completed successfully
 ```
-You will be prompted for your recovery phrase as well as a new password for your seed file.
+
+As shown above, you will be asked to confim backing up your existing `wallet.seed` file, an then prompted for your recovery phrase as well as a new password for your seed file. The old `wallet.seed` file will be renamed as outlined in the log output.
 
 If you're restoring a wallet from scratch, you'll then need to use the [`grin wallet restore`](#restore) command to scan the chain for your outputs and restore them. 
 
