@@ -21,6 +21,11 @@
 * [Grinpool.us](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [GrinMint](http://www.grinmint.com) by BlockCypher
 
+# Miners
+
+* [grin-miner](https://github.com/mimblewimble/grin-miner)
+* [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner)
+
 # Wallets
 
 * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
