@@ -116,7 +116,7 @@ The `recover` command is used to regenerate your wallet seed file from your reco
 To recover your wallet seed, run:
 
 ```sh
-grin wallet recover
+# grin wallet recover
 
 Existing wallet.seed file already exists. Continue?
 Continuing will back up your existing 'wallet.seed' file as 'wallet.seed.bak'
