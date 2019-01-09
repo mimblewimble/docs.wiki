@@ -19,7 +19,7 @@
 
 # Mining Pools
 
-* [Grinpool.us](https://github.com/grin-pool/grin-pool) by @bladedoyle
+* [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [GrinMint](http://www.grinmint.com) by BlockCypher
 
 # Miners
