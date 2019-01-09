@@ -8,6 +8,7 @@
 * [GrinTest.net](http://grintest.net) maintained by @antonio-fr and [GrinTest github](https://github.com/antonio-fr/GrinTest).
 
 # News/Updates
+* [@grincouncil](https://twitter.com/grincouncil) Official account of Grin's technocratic council, focusing on project announcements and updates.
 * [grin.mw](https://grin.mw) and [@grinMW](https://twitter.com/grinMW) Aggregators from many sources (github, reddit, forum, etc), maintained by @0xb100d
 * [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-Newsletter-updates). 
 * [Dedicated newsletter](https://grinnews.substack.com/) with in-depth updates by @lehnberg.
