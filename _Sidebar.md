@@ -53,7 +53,7 @@
 **Grin Internals**
 - [[Block Header|Block-Header]] Data Structure
 - Detailed [validation logic](Validation-logic)
-- [P2P Protocol](P2P Protocol)
+- [P2P Protocol](P2P-Protocol)
 
 **Misc**
 - [[Glossary|Jargon-file-and-glossary]]
