@@ -7,6 +7,7 @@
 ## More In-Depth Information
 
 * [Wallet User Guide](wallet-user-guide)
+* [Introduction to MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 
 ## Support
 
