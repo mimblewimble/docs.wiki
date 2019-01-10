@@ -7,3 +7,7 @@ Some useful starter guides for those just getting started with Grin:
 More In-Depth Information:
 
 * [Wallet User Guide](wallet-user-guide)
+
+Block Explorers, Alternate Miners, Alternate wallets, pools, exchanges, and more:
+
+* [Community Projects](community-projects)
