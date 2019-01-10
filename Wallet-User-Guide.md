@@ -155,7 +155,7 @@ Command 'recover' completed successfully
 
 As shown above, you will be asked to confim backing up your existing `wallet.seed` file, an then prompted for your recovery phrase as well as a new password for your seed file. The old `wallet.seed` file will be renamed as described in the log output.
 
-To recreate a wallet from scratch, you can also pass `-r` to `grin wallet [init](#init)`.
+To recreate a wallet from scratch, you can also pass `-r` to [`grin wallet init)`](#init).
 
 If you're restoring a wallet from scratch, you'll then need to use the [`grin wallet restore`](#restore) command to scan the chain for your outputs and restore them. 
 
