@@ -11,7 +11,8 @@ More In-Depth Information:
 Support (be respectful):
 
 * [Gitter Support Channel](https://gitter.im/grin_community/support)
-* [Forum technical issues](https://www.grin-forum.org/c/support)
+ ** Please use this channel only for tech support issues. Lobby and Dev channels are for general discussion and development.
+* [Technical Support Forum](https://www.grin-forum.org/c/support)
 
 Block Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
 
