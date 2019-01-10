@@ -1,7 +1,7 @@
 ## Grin Starter Guides
 
 * [How to run a Grin node](how-to-run-a-grin-node)
-* [How to run a Grin wallet](how-to-run-a-grin-wallet)
+* [How to run a Grin wallet](how-to-use-the-grin-wallet)
 * [How to mine Grin](how-to-mine-grin)
 
 ## More In-Depth Information
