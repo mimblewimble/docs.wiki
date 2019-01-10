@@ -42,7 +42,9 @@ echo export PATH=~/grin-miner:$PATH >> ~/.bashrc
 source ~/.bashrc
 ```
 
-# Turn on Grin's Stratum Server
+# Running Grin in Mining Mode
+
+## Configure Grin's stratum (mining) server
 
 In the file `~/.grin/grin-server.toml`, change:
 
@@ -55,7 +57,8 @@ to
 ```
 enable_stratum_server = true
 ```
-# Run Grin wallet listener and Node
+
+## Run Grin wallet listener and Node
 
 In one terminal window, run the wallet listener (entering your wallet password when prompted)
 
@@ -69,4 +72,4 @@ In another, run your Grin node:
 grin
 ```
 
-# Configure `grin-miner.toml`
+# Configure grin-miner
