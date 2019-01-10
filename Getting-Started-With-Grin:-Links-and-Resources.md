@@ -8,7 +8,9 @@
 
 * [Wallet User Guide](wallet-user-guide)
 
-## Support (be respectful):
+## Support
+
+Be respectful
 
 * [Gitter Support Channel](https://gitter.im/grin_community/support) - Please use this channel only for help with technical issues. Lobby and Dev channels are for general discussion and development.
 * [Technical Support Forum](https://www.grin-forum.org/c/support)
