@@ -2,7 +2,7 @@ This page is intended to provide basic instructions on how to get started runnin
 
 # Prerequisites
 
-# Downloading the Software
+## Downloading the Software
 
 The latest Grin release can be found on the project [Release Page](https://github.com/mimblewimble/grin/releases). Binaries are currently provided for Linux and OSX.
 
@@ -43,7 +43,7 @@ And that is it! The Grin TUI (Text-User-Interface) should appear and your node s
 
 By default, your Grin node keeps all of its configuration files and data in the `~/.grin` directory under your user home. The main server configuration file can be found in the file `~/.grin/grin-server.toml`. This file is fully documented, and contains many configuration options for your Grin server. Leaving these values at their defaults should work for most people who simply want to run a node.
 
-# Running from a Custom Directory
+## Running from a Custom Directory
 
 You can also keep Grin's data and configuration files in a custom directory. From the directory in which you want Grin to store its files, run:
 
