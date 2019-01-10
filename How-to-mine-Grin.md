@@ -6,7 +6,7 @@
 * A relatively recent CPU
 
 This instructions also assume you've downloaded and installed the Grin software, are running a synced node, and have initialized and are comfortable with running a wallet: 
-* [How to Run a Grin Node page](How-to-run-a-Grin-node)
+* [How to Run a Grin Node](How-to-run-a-Grin-node)
 * [How to use the Grin wallet](How-to-use-the-grin-wallet)
 
 # 
