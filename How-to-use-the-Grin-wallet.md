@@ -214,6 +214,24 @@ grin wallet check
 
 This scan the chain and cancel all pending transactions, unlock any locked outputs, restore any missing outputs, and ensure your wallet's content is consistent with the chain's version. You can run this command as often as you like to check and update your wallet's contents.
 
+# Recovering / Restoring a wallet from a recovery phrase
+
+Create a new directory for the new wallet:
+
+```
+mkdir restored_wallet_dir
+cd restored_wallet_dir
+```
+
+Then:
+
+```
+# grin wallet init -hr
+[... follow onscreen instructions...]
+# grin wallet restore
+```
+See [restore](wallet-user-guide#restore) in the user guide for further information.
+
 # Further commands
 
 Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](wallet-user-guide). We recommend you read through this guide to get a sense of what's possible with the wallet.
