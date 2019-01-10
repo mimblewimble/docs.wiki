@@ -183,14 +183,19 @@ inflated if you have a lot of unconfirmed outputs in your wallet (especially one
 who then never it by posting to the chain). `Currently Spendable` is the most accurate field to look at here.
 
 ```sh
-____ Wallet Summary Info - Account 'default' as of 49 ____
+#grin wallet info
+Password:
 
- Total                            | 3000.000000000
- Awaiting Confirmation            | 60.000000000
- Immature Coinbase                | 180.000000000
- Currently Spendable              | 2760.000000000
- ---------                        | ---------
- (Locked by previous transaction) | 0.000000000
+____ Wallet Summary Info - Account 'default' as of height 13833 ____
+
+ Total                            | 60.482000000
+ Immature Coinbase (< 1440)       | 60.030000000
+ Awaiting Confirmation (< 10)     | 0.452000000
+ Locked by previous transaction   | 1200.453000000
+ -------------------------------- | -------------
+ Currently Spendable              | 0.000000000
+
+Command 'info' completed successfully
 
 ```
 
