@@ -123,7 +123,7 @@ This will create a response file called `my_grin_transaction.tx.response` which 
 
 _Running a wallet listener is considered an advanced operation, and should only be done by those who have the infrastructure to support it and are able to deal with NAT/Firewall issues, DOS concerns, etc, all of which are well beyond the scope of this guide_
 
-By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you must edit `~./grin-wallet.toml` as follows:
+By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you can edit `~./grin-wallet.toml` as follows:
 
 ```
 change
@@ -136,6 +136,12 @@ Or any particular IP address you wish to bind to. You can then run an external w
 ```
 grin wallet listen
 ```
+Alternatively, you can pass in the `-e` (external) wallet argument to listen on 0.0.0.0:
+
+```
+grin wallet -e listen
+```
+
 You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
 
 # The Transaction Log
