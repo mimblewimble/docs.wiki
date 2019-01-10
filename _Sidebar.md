@@ -16,14 +16,14 @@
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
 
 **Contributing**
-- [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [[Hacking and contributing|Hacking-and-contributing]]
+- [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 
 **R&D**
-- [[Design discussions|Design-discussions]]
 - [[Privacy Primer|Grin-Privacy-Primer]]
 - [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
+- [[Design discussions|Design-discussions]]
 
 **Infrastructure**
 - [[Build & run automation|Build-and-run-automation]]
