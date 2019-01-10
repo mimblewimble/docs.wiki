@@ -470,7 +470,7 @@ If [`check`](#check) isn't working, or you need to restore your wallet from a ba
 
 This command acts similarly to the check command in that it scans the UTXO set for your outputs, however it will only restore found UTXOs into an empty wallet, refusing to run if the wallet isn't empty.
 
-### Preparing to restoring from a backed-up `wallet.seed` file
+### Preparing to restore from a backed-up `wallet.seed` file
 Generate an empty wallet somewhere with:
 
 ```sh
@@ -497,7 +497,6 @@ or to create in the current directory instead of in ~/.grin:
 ```
 grin wallet init -hr
 ```
-
 
 Check the the [`grin wallet recover`](#recover) command for further options
 
