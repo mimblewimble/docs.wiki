@@ -6,47 +6,38 @@
     - [[How to mine Grin|How-to-mine-Grin]]
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
+    - [Building Grin](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [[Release history|Release-history]]
-- [[Run a node on Google Cloud for free|How-to:-Run-a-Grin-node-on-Google-Cloud-for-free]]
-    - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
+- [Roadmap](https://github.com/mimblewimble/grin/milestones)
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
 
-**R&D**
-
-- [Building](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
+**Contributing**
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
-- [[Design discussions|Design-discussions]]
 - [[Hacking and contributing|Hacking-and-contributing]]
-- [[Build & run automation|Build-and-run-automation]]
-- [[Troubleshooting|Troubleshooting]]
-- [Roadmap](https://github.com/mimblewimble/grin/milestones)
 
-**Community projects**
-
-- [[Projects List|Community-projects]]
+**R&D**
+- [[Design discussions|Design-discussions]]
+- [[Privacy Primer|Grin-Privacy-Primer]]
+- [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 
 **Infrastructure**
-- [[Monetary Policy|Monetary-Policy]]
-- [[Privacy Primer|Grin-Privacy-Primer]]
-- [[No this, no that|No-this,-no-that]]
-- [[Mining stats|GPU-Mining-Stats]]
-- [Licensing](https://github.com/mimblewimble/docs/blob/master/LICENSE)
+- [[Build & run automation|Build-and-run-automation]]
+- [[Run a node on Google Cloud for free|How-to:-Run-a-Grin-node-on-Google-Cloud-for-free]]
+    - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
+- [[Troubleshooting|Troubleshooting]]
 
-**Grin Technologies**
-- [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents.md)
-
-**Grin Researches**
-- [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
-- [[Debated possible attacks|Debated-possible-attacks]]
+**Community projects**
+- [[Projects List|Community-projects]]
 
 **Grin Governance**
+- [[Monetary Policy|Monetary-Policy]]
 - [[Regarding Foundations|Regarding-Foundations]]
+- [[No this, no that|No-this,-no-that]]
 
 **Risk Management**
 - [[Intro/overview|Introduction-to-Risk-Management-for-Grin]]
@@ -54,9 +45,10 @@
 - [[Risk Brainstorming|risk-brainstorming]]
 - [[Regarding Risk Management (old)|Regarding-Risk-Management]]
 
-**Proof Of Work**
+**Mining**
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
+- [[Mining stats|GPU-Mining-Stats]]
 
 **Grin Internals**
 - [[Block Header|Block-Header]] Data Structure
@@ -65,3 +57,5 @@
 **Misc**
 - [[Glossary|Jargon-file-and-glossary]]
 - [[Resources|Resources]]
+- [[Release history|Release-history]]
+- [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents.md)
