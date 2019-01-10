@@ -1,18 +1,18 @@
-Some useful starter guides for those just getting started with Grin:
+# Starter Guides for Getting Started with Grin
 
 * [How to run a Grin node](how-to-run-a-grin-node)
 * [How to run a Grin wallet](how-to-run-a-grin-wallet)
 * [How to mine Grin](how-to-mine-grin)
 
-More In-Depth Information:
+# More In-Depth Information
 
 * [Wallet User Guide](wallet-user-guide)
 
-Support (be respectful):
+# Support (be respectful):
 
 * [Gitter Support Channel](https://gitter.im/grin_community/support) - Please use this channel only for help with technical issues. Lobby and Dev channels are for general discussion and development.
 * [Technical Support Forum](https://www.grin-forum.org/c/support)
 
-Block Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
+# Block Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
 
 * [Community Projects](community-projects)
