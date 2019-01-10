@@ -216,17 +216,16 @@ This scan the chain and cancel all pending transactions, unlock any locked outpu
 
 # Recovering / Restoring a wallet from a recovery phrase
 
-Create a new directory for the new wallet:
+Back up your existing wallet:
 
 ```
-mkdir restored_wallet_dir
-cd restored_wallet_dir
+mv ~/.grin/wallet_data ~/.grin/wallet_data_bak
 ```
 
 Then:
 
 ```
-# grin wallet init -hr
+# grin wallet init -r
 [... follow onscreen instructions...]
 # grin wallet restore
 ```
