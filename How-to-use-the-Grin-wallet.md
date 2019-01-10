@@ -218,7 +218,9 @@ This scan the chain and cancel all pending transactions, unlock any locked outpu
 
 # Further commands
 
-Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](wallet-user-guide). Some particular commands you should also be aware of are:
+Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](wallet-user-guide). We recommend you read through this guide to get a sense of what's possible with the wallet.
+
+Some commands you should be particularly aware of are:
 
 * [recover](wallet-user-guide#recover) - Recovers your wallet seed from a seed phrase, or view your existing recovery phrase
 * [restore](wallet-user-guide#restore) - Restores an empty wallet from scratch from a seed file
