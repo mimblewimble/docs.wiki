@@ -105,15 +105,36 @@ grin wallet -p mypass init -h
 
 This will create a `grin-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `grin wallet` command, grin will check the current directory to see if a `grin-wallet.toml` file exists. If not it will use the default in `~/.grin`
 
-The init command will also print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
+On success, the init command will also print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
-It is also highly recommended that you back up the `~/.grin/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
+If you need to recreate your wallet, you can `init` a wallet with an existing recovery phrase using the `-r` `recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
+
+```sh
+# grin --floonet wallet init -hr
+File /home/yeastplume/wallet/grin-wallet.toml configured and created
+Please enter your recovery phrase:
+phrase> error decide hen crunch despair play entry decorate moon risk mixed exit century razor endless attack either spray small stable fan result wrong brief
+Please provide a new password for the recovered wallet
+Password:
+Confirm Password:
+20190110 11:33:42.111 WARN grin_wallet::types - Generating wallet seed file at: /home/yeastplume/wallet/wallet_data/wallet.seed                                                                                                                                                 
+Your recovery phrase is:
+
+error decide hen crunch despair play entry decorate moon risk mixed exit century razor endless attack either spray small stable fan result wrong brief
+
+Please back-up these words in a non-digital format.
+Command 'init' completed successfully
+```
+
+Note this will just recreate your wallet seed, not restore your wallet from the chain's UTXO set. If you wish to restore your wallet's outputs, you then need to run `grin wallet [restore](#restore)`
+
+It is highly recommended that you back up the `~/.grin/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
 
 ## recover
 
 The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can run `grin wallet recover`, and (provided you used the correct recovery phrase,) your wallet contents should again be usable.
 
-To recover your wallet seed, run:
+If you're lost your password and want to recover your wallet seed while keeping all wallet contents intact, run:
 
 ```sh
 # grin wallet recover
@@ -133,6 +154,8 @@ Command 'recover' completed successfully
 ```
 
 As shown above, you will be asked to confim backing up your existing `wallet.seed` file, an then prompted for your recovery phrase as well as a new password for your seed file. The old `wallet.seed` file will be renamed as described in the log output.
+
+To recreate a wallet from scratch, you can also pass `-r` to `grin wallet [init](#init)`.
 
 If you're restoring a wallet from scratch, you'll then need to use the [`grin wallet restore`](#restore) command to scan the chain for your outputs and restore them. 
 
@@ -447,7 +470,8 @@ If [`check`](#check) isn't working, or you need to restore your wallet from a ba
 
 This command acts similarly to the check command in that it scans the UTXO set for your outputs, however it will only restore found UTXOs into an empty wallet, refusing to run if the wallet isn't empty.
 
-To restore a wallet, generate an empty wallet somewhere with:
+### Preparing to restoring from a backed-up `wallet.seed` file
+Generate an empty wallet somewhere with:
 
 ```sh
 grin wallet init -h
@@ -458,18 +482,36 @@ Delete the newly generated wallet seed file:
 ```sh
 [host@new_wallet_dir]# rm wallet_data/wallet.seed
 ```
+Copy your backed up `wallet.seed` file into the new `wallet_data` directory.
 
-If you need to recover your wallet seed from a recovery phrase, use the [`grin wallet recover`](#recover) command. Otherwise, if you're restoring from a backed-up seed file, simply copy your backed up `wallet.seed` file into the new `wallet_data` directory.
+### Preparing to restore from a recovery phrase
 
-Ensure the Grin node with which your wallet is communicating is running, and make sure nothing is attempting to mine into your wallet.
+Create a new wallet using the `-r` flag:
 
-Then, in the wallet directory:
+```sh
+grin wallet init -r
+```
+
+or to create in the current directory instead of in ~/.grin:
+
+```
+grin wallet init -hr
+```
+
+
+Check the the [`grin wallet recover`](#recover) command for further options
+
+### Performing the restore
+
+Ensure the Grin node with which your wallet is communicating is running, and make sure nothing is attempting to mine into your wallet. If you're restoring into a custom wallet location, ensure your current directory is the one containing its `grin-wallet.toml` file.
+
+Then:
 
 ```sh
 grin wallet restore
 ```
 
-Note this operation can potentially take a long time. Once it's done, your wallet outputs should be restored, and you cantransact with your restored wallet as before the backup. Your transaction log history is not restored, and will simply contain incoming transactions for each output found.
+Note this operation can potentially take a long time. Once it's done, your wallet outputs should be restored, and you'll be able to transact with your restored wallet as before the backup. Your transaction log history is not restored, and will simply contain incoming transactions for each output found.
 
 # Wallet plugins
 
