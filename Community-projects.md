@@ -1,4 +1,4 @@
-_Note: The Grin Developers/Council do not endorse any of the sites listed below, nor vouch for their accuracy, security or appropriateness. Do your own investigation into each of these services and use them at your own risk_ 
+_Note: Though we only aim to include legitimate links here, the Grin Developers/Council do not endorse any of the sites listed below, nor do we vouch for their accuracy, security or appropriateness. Use these services at your own risk_ 
 
 # Explorers and Status Pages
 
