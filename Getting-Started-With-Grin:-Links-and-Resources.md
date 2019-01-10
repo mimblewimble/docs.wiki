@@ -8,6 +8,11 @@ More In-Depth Information:
 
 * [Wallet User Guide](wallet-user-guide)
 
+Support (be respectful):
+
+* [Gitter Support Channel](https://gitter.im/grin_community/support)
+* [Forum technical issues](https://www.grin-forum.org/c/support)
+
 Block Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
 
 * [Community Projects](community-projects)
