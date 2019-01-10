@@ -110,7 +110,7 @@ On success, the init command will also print a 24 (or 12) word recovery phrase, 
 If you need to recreate your wallet, you can `init` a wallet with an existing recovery phrase using the `-r` `recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
 
 ```sh
-# grin --floonet wallet init -hr
+$grin wallet init -hr
 File /home/yeastplume/wallet/grin-wallet.toml configured and created
 Please enter your recovery phrase:
 phrase> error decide hen crunch despair play entry decorate moon risk mixed exit century razor endless attack either spray small stable fan result wrong brief
