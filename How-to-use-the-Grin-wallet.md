@@ -196,23 +196,23 @@ grin wallet cancel -i 3
 
 This will set the transaction's status to 'Cancelled', remove any unconfirmed change outputs and unlock any outputs that were previously locked by the transaction, making them available to spend again. Note that if you or someone else completes the transaction after you've cancelled it, your outputs can still end up spent and unavailable for use by your wallet. Alternatively, if you spend the same outputs in a new transaction and someone tries to complete the cancelled one, the posted transaction will fail.
 
-# Check Repair
+# Wallet Check
 
-Because of all of the possibilities listed in the [cancel](cancelling-transactions) command, as well as the possibility of forks, it is quite possible for your wallet to end up in an inconsistent state. For this reason, Grin provides a manual `check_repair` command that scans the chain's UTXO set for any outputs belonging to your wallet, and ensures they're in a consistent state with your local wallet database. 
+Because of all of the possibilities listed in the [cancel](cancelling-transactions) command, as well as the possibility of forks, it is quite possible for your wallet to end up in an inconsistent state. For this reason, Grin provides a manual [`check`](Wallet-User-Guide#check) command that scans the chain's UTXO set for any outputs belonging to your wallet, and ensures they're in a consistent state with your local wallet database. 
 
-It's important to remember that your wallet's state can always be reconstructed from the chain with your wallet's seed file or recovery phrase. If something seems off or unexpected with your balance or outputs, rest assured they're safely in the UTXO set (so long as they haven't been spent) and can always be recovered via `check_repair` or `restore`.
+It's important to remember that your wallet's state can always be reconstructed from the chain with your wallet's seed file or recovery phrase. If something seems off or unexpected with your balance or outputs, rest assured they're safely in the UTXO set (so long as they haven't been spent) and can always be recovered via `check` or `restore`.
 
 To perform a check on your wallet and ensure its content matches the version on the chain, ensure you have no outstanding transactions, ensure your node is up to date then:
 
 ```
-grin wallet check_repair
+grin wallet check
 ```
 
 This scan the chain and cancel all pending transactions, unlock any locked outputs, restore any missing outputs, and ensure your wallet's content is consistent with the chain's version. You can run this command as often as you like to check and update your wallet's contents.
 
 # Further commands
 
-Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](link-tbd). Some particular commands you should also be aware of are:
+Other important commands, as well as details on all of the commands on this page, can be found in the detailed [Wallet User Guide](wallet-user-guide). Some particular commands you should also be aware of are:
 
-* [recover](recover) - Recovers your wallet seed from a seed phrase, or view your existing recovery phrase
-* [restore](restore) - Restores an empty wallet from scratch from a seed file
+* [recover](wallet-user-guide#recover) - Recovers your wallet seed from a seed phrase, or view your existing recovery phrase
+* [restore](wallet-user-guide#restore) - Restores an empty wallet from scratch from a seed file
