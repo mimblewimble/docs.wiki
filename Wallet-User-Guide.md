@@ -110,7 +110,7 @@ On success, the init command will also print a 24 (or 12) word recovery phrase, 
 If you need to recreate your wallet, you can `init` a wallet with an existing recovery phrase using the `-r` `recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
 
 ```sh
-$grin wallet init -hr
+grin wallet init -hr
 File /home/yeastplume/wallet/grin-wallet.toml configured and created
 Please enter your recovery phrase:
 phrase> error decide hen crunch despair play entry decorate moon risk mixed exit century razor endless attack either spray small stable fan result wrong brief
@@ -137,7 +137,7 @@ The `recover` command is used to regenerate your wallet seed file from your reco
 If you're lost your password and want to recover your wallet seed while keeping all wallet contents intact, run:
 
 ```sh
-# grin wallet recover
+grin wallet recover
 
 Existing wallet.seed file already exists. Continue?
 Continuing will back up your existing 'wallet.seed' file as 'wallet.seed.bak'
@@ -188,7 +188,7 @@ grin wallet -a my_account info
 To display a list of created accounts in the wallet, use the 'account' command with no flags:
 
 ```sh
-# grin wallet account
+grin wallet account
 
 ____ Wallet Accounts ____
 
@@ -206,7 +206,7 @@ inflated if you have a lot of unconfirmed outputs in your wallet (especially one
 who then never it by posting to the chain). `Currently Spendable` is the most accurate field to look at here.
 
 ```sh
-#grin wallet info
+grin wallet info
 Password:
 
 ____ Wallet Summary Info - Account 'default' as of height 13833 ____
@@ -480,7 +480,7 @@ grin wallet init -h
 Delete the newly generated wallet seed file:
 
 ```sh
-[host@new_wallet_dir]# rm wallet_data/wallet.seed
+[host@new_wallet_dir]$ rm wallet_data/wallet.seed
 ```
 Copy your backed up `wallet.seed` file into the new `wallet_data` directory.
 
