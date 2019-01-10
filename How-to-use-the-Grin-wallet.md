@@ -123,10 +123,12 @@ _Running a wallet listener is considered an advanced operation, and should only 
 
 By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you can edit `~./grin-wallet.toml` as follows:
 
-```
-change
+Change
+```toml
 api_listen_interface = "127.0.0.1"
+```
 to
+```toml
 api_listen_interface = "0.0.0.0"
 ```
 
@@ -169,7 +171,7 @@ Transaction Log - Account 'default' - Block Height: 13830
 To see the full details of a transaction, as well as which outputs are associated with it, use the `-i` parameter:
 
 ```
-#grin wallet txs -i 3
+grin wallet txs -i 3
 
 Transaction Log - Account 'default' - Block Height: 13830
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -225,9 +227,9 @@ mv ~/.grin/wallet_data ~/.grin/wallet_data_bak
 Then:
 
 ```
-# grin wallet init -r
+grin wallet init -r
 [... follow onscreen instructions...]
-# grin wallet restore
+grin wallet restore
 ```
 See [restore](wallet-user-guide#restore) in the user guide for further information.
 
