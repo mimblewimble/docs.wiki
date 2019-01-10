@@ -41,3 +41,32 @@ tar -C ~/ xzf grin-miner-v0.5.1-473188413-linux-amd64.tgz
 echo export PATH=~/grin-miner:$PATH >> ~/.bashrc
 source ~/.bashrc
 ```
+
+# Turn on Grin's Stratum Server
+
+In the file `~/.grin/grin-server.toml`, change:
+
+```
+enable_stratum_server = false
+```
+
+to
+
+```
+enable_stratum_server = true
+```
+# Run Grin wallet listener and Node
+
+In one terminal window, run the wallet listener (entering your wallet password when prompted)
+
+```
+grin wallet listen
+```
+
+In another, run your Grin node:
+
+```
+grin
+```
+
+# Configure `grin-miner.toml`
