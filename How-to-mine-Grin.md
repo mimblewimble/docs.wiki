@@ -23,5 +23,21 @@ Cuckoo uses number of graphs searched per second, or GPS, to determine how fast 
 
 At launch, Grin will adjust to target 90% of blocks be GPU mined, and 10% ASIC mined. Under current plans, this will gradually change to 0% GPU and 100% ASIC over 2 years.
 
-# Installing grin-miner
+# Downloading the grin-miner Software
 
+The latest Grin-miner release can be found on the project [Release Page](https://github.com/mimblewimble/grin-miner/releases). Binaries are currently provided for Linux and OSX.
+
+Distribution-specific releases will likely appear over time, and will be listed here.
+
+# Installation
+
+## Linux (all distributions)
+Download the zipped binary to your machine, and unzip it using the terminal. This will unzip into a directory called `grin-miner` which contains the `grin-miner` binary, GPU and CPU mining plugins, and the main configuration file, `grin-miner.toml`. 
+
+For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin-miner` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin-miner.
+
+```
+tar -C ~/ xzf grin-miner-v0.5.1-473188413-linux-amd64.tgz
+echo export PATH=~/grin-miner:$PATH >> ~/.bashrc
+source ~/.bashrc
+```
