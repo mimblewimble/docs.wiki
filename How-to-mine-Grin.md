@@ -14,8 +14,8 @@ These instructions also assume you've downloaded and installed the Grin software
 
 Grin accepts 2 Proofs-of-Work. Both are variants of a concept called 'Cuckoo Cycle'.
 
-* CuckARoo (or ASIC Resistant) is intended to be mined by GPUs. It can be mined using a 6GB+ GPU.
-* CuckAToo (or ASIC Tuned) is intended to be mined by ASICs in the future. It can also be mined using 11GB+ GPUs.
+* **CuckARoo** (or ASIC Resistant) is intended to be mined by GPUs. It can be mined using a 6GB+ GPU.
+* **CuckAToo** (or ASIC Tuned) is intended to be mined by ASICs in the future. It can also be mined using 11GB+ GPUs.
 
 Cuckoo family solvers use something called Graph Size as a parameter. This determines how much memory is needed to mine. CuckARoo uses a graph size of 29, while CucAToo uses a graph size of 31+, hence the different memory requirements.
 
