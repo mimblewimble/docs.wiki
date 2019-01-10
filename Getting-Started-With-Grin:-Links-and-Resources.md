@@ -8,6 +8,6 @@ More In-Depth Information:
 
 * [Wallet User Guide](wallet-user-guide)
 
-Block Explorers, Alternate Miners, Alternate wallets, pools, exchanges, and more:
+Block Explorers, Alternate Miners, Alternate Wallets, Pools, Exchanges, and more:
 
 * [Community Projects](community-projects)
