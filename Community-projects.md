@@ -1,3 +1,5 @@
+_Note: The Grin Developers/Council do not endorse any of the sites listed below, nor vouch for their accuracy, security or appropriateness. Do your own investigation into each of these services and use them at your own risk_ 
+
 # Explorers and Status Pages
 
 * Grin Explorer [github](https://github.com/mimblewimble/grin-explorer)
