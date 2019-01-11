@@ -78,6 +78,9 @@ All configuration options for the mining plugins can be found, fully documented,
 CPU Mining is Enabled by default in the configuration file. You may wish to use the `cuckaroo_cpu_avx2_29` plugin rather than the default if you have a relatively recent CPU.
 
 ## Setting up grin-miner for GPU Mining (Nvidia)
+
+### ALWAYS ensure your nvidia drivers are up to date
+
 In this section, we will edit the grin-miner settings to mine with your Nvidia GPU.
 
 First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part.
