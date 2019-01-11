@@ -127,7 +127,7 @@ If you have multiple GPUs you’ll need to copy these 5 lines for each device an
 Ensure that your Grin node and wallet are running (see [Running Grin in Mining Mode](running-grin-in-mining-mode)), then, from your `grin-miner-vx.x.x` installation directory:
 
 ```
-grin-miner
+./grin-miner
 ```
 
 grin-miner's Test User Interface should appear and display stats for all configured cards.
