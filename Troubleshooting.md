@@ -44,7 +44,7 @@ On Ubuntu install the ncurses development headers: `apt install libncursesw5-dev
 ## Build error: failed to run custom build command for cuckoo_miner
 Run `CUDA_HOST_COMPILER=gcc-6 cargo build` instead of `cargo build`.
 
-## Build error: failed to run custom build command for `cuckoo_miner v0.5.1 (/root/workspace/grin-miner/cuckoo-miner)`   
+## Build error: The `src/cuckoo_sys/plugins/cuckoo` directory is empty. Did you forget to pull the submodules? 
 Try `git submodule update --init --recursive`
 
 # grin-doctor shell script
