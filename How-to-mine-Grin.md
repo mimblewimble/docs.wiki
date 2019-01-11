@@ -34,11 +34,11 @@ Distribution-specific releases will likely appear over time, and will be listed 
 ## Linux (all distributions)
 Download the zipped binary to your machine, and unzip it using the terminal. This will unzip into a directory called `grin-miner` which contains the `grin-miner` binary, GPU and CPU mining plugins, and the main configuration file, `grin-miner.toml`. 
 
-For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin-miner` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin-miner.
+For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin-miner` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin-miner (substituting the grin-miner version number where necessary).
 
 ```
 tar -C ~/ xzf grin-miner-v0.5.1-473188413-linux-amd64.tgz
-echo export PATH=~/grin-miner:$PATH >> ~/.bashrc
+echo export PATH=~/grin-miner-v0.5.1:$PATH >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -125,3 +125,49 @@ device = 0
 If you have multiple GPUs you’ll need to copy these 5 lines for each device and change the device number.
 
 # Running grin-miner
+
+Ensure that your Grin node and wallet are running (see [Running Grin in Mining Mode](running-grin-in-mining-mode)), then, from your `grin-miner-vx.x.x` installation directory:
+
+```
+grin-miner
+```
+
+grin-miner's Test User Interface should appear and display stats for all configured cards.
+
+# grin-miner Stats
+
+* **Solutions Found** is the number of valid cuckoo solutions you have found. Note that this is not the same as finding a block. Only solutions that pass a further difficulty check, (as tested by the Grin stratum server) can be used to solve a block.
+
+* *** Accepted *** is the number of Solutions your miners found that were accepted by the stratum server as valid shares (or contributions to the pool,). Again, this does not correspond to number of solved blocks or mining rewards.
+
+* *** Rejected *** is the number of rejected shares. This should be 0, otherwise there is something wrong with your mining plugin or in server communication.
+
+* *** Stale *** is the number of Solutions that were found to late (someone else on the network solved the block before the solution was submit).
+
+* *** Blocks found *** is the actual number of blocks that you've solved, that is to say valid cuckoo solutions that passed the difficulty check and were also accepted by the network. If you're mining solo (which you are if you're following this guide,) the rewards in your wallet should be 60 Grins for each block solved.
+
+# Mining CuckAToo
+
+If you have an 11GB+ GPU. It should be possible to configure your plugins to solve CuckAToo (ASIC-Friendly) blocks at graph size 31. As an example:
+```
+[[mining.miner_plugin_config]]
+plugin_name = "cuckatoo_mean_cuda_rtx_31"
+[mining.miner_plugin_config.parameters]
+device = 0
+expand = 2
+cpuload = 1
+```
+You will need to set `expand = 2` to allow the solutions to be performed with the available GPU memory. 
+
+# `cpuload` parameter
+
+The `cpuload` parameter configurable in each CUDA GPU solver reduces the amount of work your CPU has to do during a solve at the expense of solve times.
+
+* `cpuload = 0` (default) will solve more slowly but free up more of your CPU
+* `cpuload = 1` will generally solve faster at the expense of CPU load
+
+It's recommended to manually set `cpuload = 1` for each CUDA solver, unless your encounter specific slowdown issues with your solve times.
+
+# Mining Pools
+
+Once you're comfortable with mining grin, you may want to try a [Mining Pool](community-projects#mining-pools), of which there are several. Note that the Grin Project doesn't run or endorse any of these pools. Please refer to the individual pool's instructions to set up grin-miner.
