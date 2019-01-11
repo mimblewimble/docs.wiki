@@ -150,7 +150,7 @@ grin-miner's Test User Interface should appear and display stats for all configu
 
 # Mining CuckAToo
 
-If you have an 11GB+ GPU. It should be possible to configure your plugins to solve CuckAToo (ASIC-Friendly) blocks at graph size 31. As an example:
+If you have an 11GB+ GPU. It should be possible to configure your plugins to solve CuckAToo (ASIC-Friendly) blocks at graph size 2^31. As an example:
 ```
 [[mining.miner_plugin_config]]
 plugin_name = "cuckatoo_mean_cuda_rtx_31"
