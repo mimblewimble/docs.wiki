@@ -1,3 +1,5 @@
+_Note: Grin's Mainnet is due to launch on January 15th. You can currently try out grin using `floonet` (i.e. Grin's permanent testnet)_
+
 ## Grin Starter Guides
 
 * [How to run a Grin node](how-to-run-a-grin-node)
