@@ -139,13 +139,13 @@ grin-miner's Test User Interface should appear and display stats for all configu
 
 * **Solutions Found** is the number of valid cuckoo solutions you have found. Note that this is not the same as finding a block. Only solutions that pass a further difficulty check, (as tested by the Grin stratum server) can be used to solve a block.
 
-* ** Accepted ** is the number of Solutions your miners found that were accepted by the stratum server as valid shares (or contributions to the pool,). Again, this does not correspond to number of solved blocks or mining rewards.
+* **Accepted** is the number of Solutions your miners found that were accepted by the stratum server as valid shares (or contributions to the pool,). Again, this does not correspond to number of solved blocks or mining rewards.
 
-* ** Rejected ** is the number of rejected shares. This should be 0, otherwise there is something wrong with your mining plugin or in server communication.
+* **Rejected** is the number of rejected shares. This should be 0, otherwise there is something wrong with your mining plugin or in server communication.
 
-* ** Stale ** is the number of Solutions that were found to late (someone else on the network solved the block before the solution was submit).
+* **Stale** is the number of Solutions that were found to late (someone else on the network solved the block before the solution was submit).
 
-* ** Blocks found ** is the actual number of blocks that you've solved, that is to say valid cuckoo solutions that passed the difficulty check and were also accepted by the network. If you're mining solo (which you are if you're following this guide,) the rewards in your wallet should be 60 Grins for each block solved.
+* **Blocks found** is the actual number of blocks that you've solved, that is to say valid cuckoo solutions that passed the difficulty check and were also accepted by the network. If you're mining solo (which you are if you're following this guide,) the rewards in your wallet should be 60 Grins for each block solved.
 
 # Mining CuckAToo
 
