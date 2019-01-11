@@ -31,9 +31,11 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 # Wallets
 
+* `grin wallet` is how you access grin's built-in wallet. It is a command line wallet.
 * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
-* [Wallet 713](https://github.com/vault713/wallet713) Integrates deeply with the Grinbox transaction relay to pave the way for an experience that aims to make it as seamless as possible to send, store, and swap grins.
+* [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with Grinbox and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
+* there are more wallets being worked on, including native mobile apps. To check on the status, come see the [wallet design chat](https://gitter.im/grin_community/design)
 
 # Work-in-progresses
 _(pls check them out and help keeping this updated)_
