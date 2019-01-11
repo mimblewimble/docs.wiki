@@ -23,6 +23,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 * [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [GrinMint](http://www.grinmint.com) by BlockCypher
+* [Sparkpool](https://sparkpool.com)
 
 # Miners
 
