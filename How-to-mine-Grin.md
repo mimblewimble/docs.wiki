@@ -100,7 +100,7 @@ device = 1
 ```
 If you have multiple GPUs you’ll need to copy those four lines for each device and change the device number.
 
-## Setting up Grin-Miner for GPU Mining (AMD)
+## Setting up grin-miner for GPU Mining (AMD)
 
 In this section, we will edit the grin-miner settings to mine with your AMD GPU.
 
