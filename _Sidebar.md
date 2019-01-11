@@ -33,7 +33,7 @@
 
 **R&D**
 - [[Privacy Primer|Grin-Privacy-Primer]]
-- [[Grin vs ZCash|Grin-and-MimbleWimble-vs-ZCash]]
+- [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Design discussions|Design-discussions]]
 
 **Community projects**
