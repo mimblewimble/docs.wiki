@@ -25,6 +25,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinMint](http://www.grinmint.com) by BlockCypher
 * [Sparkpool](https://sparkpool.com)
 * [Grin-Pool](https://grin-pool.org/) by @hendi
+* [CuckooMine](https://cuckoomine.org)
 
 # Miners
 
