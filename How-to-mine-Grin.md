@@ -162,6 +162,7 @@ cpuload = 1
 You will need to set `expand = 2` to allow the solutions to be performed with the available GPU memory.
 
 Refer to the documentation in `grin-miner.toml` for further information on how to mine using Cuckatoo31.
+This [Forum Topic](https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29) discusses chosing between the two PoWs.
 
 # `cpuload` parameter
 
