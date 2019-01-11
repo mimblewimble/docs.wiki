@@ -1,1 +1,1 @@
-[See here](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets)
+[See Wallets under Community Projects](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets)
