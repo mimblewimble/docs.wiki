@@ -2,6 +2,10 @@ This page is intended to provide basic instructions on how to get started runnin
 
 # Prerequisites
 
+* Linux (x86-64 only) or MacOS
+* Relatively recent hardware
+* Some Linux command line knowledge very helpful
+
 ## Downloading the Software
 
 The latest Grin release can be found on the project [Release Page](https://github.com/mimblewimble/grin/releases). Binaries are currently provided for Linux and OSX.
