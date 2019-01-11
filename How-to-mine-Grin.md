@@ -76,11 +76,11 @@ grin
 
 All configuration options for the mining plugins can be found, fully documented, in `grin-miner.toml`. The following steps should work to get most people up and running:
 
-## Setting up grin-giner for CPU mining
+## Setting up grin-miner for CPU mining
 CPU Mining is Enabled by default in the configuration file. You may wish to use the `cuckaroo_cpu_avx2_29` plugin rather than the default if you have a relatively recent CPU.
 
-## Setting up Grin-Miner for GPU Mining (Nvidia)
-In this section, we will edit the Grin-Miner settings to mine with your Nvidia GPU.
+## Setting up grin-miner for GPU Mining (Nvidia)
+In this section, we will edit the grin-miner settings to mine with your Nvidia GPU.
 
 First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part.
 
@@ -102,7 +102,7 @@ If you have multiple GPUs you’ll need to copy those four lines for each device
 
 ## Setting up Grin-Miner for GPU Mining (AMD)
 
-In this section, we will edit the Grin-Miner settings to mine with your AMD GPU.
+In this section, we will edit the grin-miner settings to mine with your AMD GPU.
 
 First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part and comment the following lines (by adding # in front of each line):
 
