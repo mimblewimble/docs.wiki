@@ -20,16 +20,21 @@
 - [[Hacking and contributing|Hacking-and-contributing]]
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 
-**R&D**
-- [[Privacy Primer|Grin-Privacy-Primer]]
-- [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
-- [[Design discussions|Design-discussions]]
+**Mining**
+- [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
+- [Cuckoo](https://github.com/tromp/cuckoo)
+- [[Mining stats|GPU-Mining-Stats]]
 
 **Infrastructure**
 - [[Build & run automation|Build-and-run-automation]]
 - [[Run a node on Google Cloud for free|How-to:-Run-a-Grin-node-on-Google-Cloud-for-free]]
     - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
 - [[Troubleshooting|Troubleshooting]]
+
+**R&D**
+- [[Privacy Primer|Grin-Privacy-Primer]]
+- [Grin vs ZCash|Grin-and-MimbleWimble-vs-ZCash]]
+- [[Design discussions|Design-discussions]]
 
 **Community projects**
 - [[Projects List|Community-projects]]
@@ -44,11 +49,6 @@
 - [[Risk Identification|risk-identification]]
 - [[Risk Brainstorming|risk-brainstorming]]
 - [[Regarding Risk Management (old)|Regarding-Risk-Management]]
-
-**Mining**
-- [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
-- [Cuckoo](https://github.com/tromp/cuckoo)
-- [[Mining stats|GPU-Mining-Stats]]
 
 **Grin Internals**
 - [[Block Header|Block-Header]] Data Structure
