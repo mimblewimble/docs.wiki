@@ -100,7 +100,7 @@ plugin_name = “cuckaroo_cuda_29”
 device = 1
 ```
 If you have multiple GPUs you’ll need to copy those four lines for each device and change the device number.
-You may want to use device numbers in the same PCI Bus ID enumeration order as used by non-CUDA programs like nvidia-smi. To do this set the CUDA_​DEVICE_​ORDER environment variable to PCI_BUS_ID in your shell. The default value of this variable is FASTEST_FIRST. More info on this can be found [http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars]. Note that this is available only in CUDA 7 and later.
+You may want to use device numbers in the same PCI Bus ID enumeration order as used by non-CUDA programs like nvidia-smi. To do this set the CUDA_​DEVICE_​ORDER environment variable to PCI_BUS_ID in your shell. The default value of this variable is FASTEST_FIRST. More info on this can be found [here](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars). Note that this is available only in CUDA 7 and later.
 
 ## Setting up grin-miner for GPU Mining (AMD)
 
