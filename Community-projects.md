@@ -29,6 +29,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Grin-Pool](https://grin-pool.org/) by @hendi
 * [CuckooMine](https://cuckoomine.org)
 * [LeafPool](https://grin.leafpool.com/)
+* [F2Pool](https://www.f2pool.com)
 
 # Miners
 
