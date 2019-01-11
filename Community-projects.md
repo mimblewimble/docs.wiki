@@ -4,7 +4,6 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 * Grin Explorer [github](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) maintained by @hendi
-  * [Explorer.LeSceller.com](http://explorer.lesceller.com/) maintained by @quentinlesceller
   * [GrinMint.com/explorer](http://grinmint.com/explorer/) maintained by BlockCypher
 * [Grin Scan](http://grinscan.net) maintained by @jaspervdm
 * [GrinTest.net](http://grintest.net) maintained by @antonio-fr and [GrinTest github](https://github.com/antonio-fr/GrinTest).
