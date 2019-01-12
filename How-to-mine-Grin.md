@@ -36,7 +36,7 @@ For now, we'd recommend placing this somewhere relative to your home directory, 
 
 ```
 tar -C ~/ xzf grin-miner-v0.5.1-473188413-linux-amd64.tgz
-echo export PATH=~/grin-miner-v0.5.1:$PATH >> ~/.bashrc
+echo 'export PATH=~/grin-miner-v0.5.1:$PATH' >> ~/.bashrc
 source ~/.bashrc
 ```
 
