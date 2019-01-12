@@ -4,7 +4,6 @@ no visible amounts
 no transaction history
 no reward changes
 no fixed supply
-no deflation
 no trusted setup
 no ring sigs
 no moon math
