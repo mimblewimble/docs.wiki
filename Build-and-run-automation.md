@@ -36,7 +36,7 @@ RestartSec=30
 
 [Install]
 WantedBy=multi-user.target
-Alias=grin-testnet.service
+Alias=grin-floonet.service
 ```
 Every time you edit this file, you need to tell systemd to reload:
 ```
