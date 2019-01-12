@@ -55,10 +55,13 @@ That should give you two lines of output like this:
 ubuntu   19175  0.4  0.6 188040 54208 ?        Ssl  17:45   0:07 /home/ubuntu/mimblewimble/grin/target/release/grin --floonet
 ubuntu   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=auto grin
 ```
+*Warning: You may need to disable SeLinux on Fedora in order for the systemd service to run successfully. There is definitely a way to avoid doing that, updating these instructions to do so is more than welcome!*
+
 As a last step, enable this service to run at the next startup:
 ```
 sudo systemctl enable grin-floonet.service
 ```
+
 ## Create an update script
 Copy this text into a `nightly-update.sh` in the same directory as the above:
 ```sh
