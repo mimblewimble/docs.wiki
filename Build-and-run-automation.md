@@ -56,15 +56,15 @@ ubuntu   19175  0.4  0.6 188040 54208 ?        Ssl  17:45   0:07 /home/ubuntu/mi
 ubuntu   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=auto grin
 ```
 
-### SeLinux
-If you use SeLinux in Enforcing mode, the first time you are going to run grin via systemd is going to fail with permission errors. You can grab a profile of those permission errors using `audit2allow`, create a SeLinux module for grin, and add that module in SeLinux's policies.
+### SELinux
+If you use SELinux in Enforcing mode, the first time you are going to run grin via systemd is going to fail with permission errors. You can grab a profile of those permission errors using `audit2allow`, create a SELinux policy module for grin, and add that module in SELinux's policies.
 ```sh
 # capture grin AVC denials in a file
 (sudo audit2allow -w -a | ausearch -c grin) > denials.log
 # create a policy module out of the captured denials
 # avoid piping audit2allow to itself due to https://bugs.centos.org/view.php?id=14220
 cat denials.log | audit2allow -M grin
-# set the module in SeLinux's policies
+# set the module in SELinux's policies
 sudo semodule -i grin.pp
 ```
 
