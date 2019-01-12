@@ -1,6 +1,6 @@
 ___The below instructions are maybe slightly outdated.___
 
-_NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/etc/Dockerfile) instead._
+_NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/doc/build.md#docker) instead._
 
 # How to build and run grin manually
 To get an automated build of grin and run the server, pull changes from github, compile and restart, then run grin as a service. Tested on both Ubuntu 16.04 and Fedora 28.
