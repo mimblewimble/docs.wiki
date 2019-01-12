@@ -1,6 +1,6 @@
-___The below instructions are maybe slightly outdated.____
+___The below instructions are maybe slightly outdated.___
 
-_NOTE: If you have Docker or run into trouble below, try the [grin Docker image](https://github.com/mimblewimble/grin/blob/master/etc/Dockerfile) instead._
+_NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/etc/Dockerfile) instead._
 
 # How to build and run grin manually
 To get an automated build of grin and run the server, pull changes from github, compile and restart, then run grin as a service. Tested on both Ubuntu 16.04 and Fedora 28.
@@ -55,11 +55,17 @@ That should give you two lines of output like this:
 ubuntu   19175  0.4  0.6 188040 54208 ?        Ssl  17:45   0:07 /home/ubuntu/mimblewimble/grin/target/release/grin --floonet
 ubuntu   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=auto grin
 ```
-*Warning: You may need to disable SeLinux on Fedora in order for the systemd service to run successfully. There is definitely a way to avoid doing that, updating these instructions to do so is more than welcome!*
 
-As a last step, enable this service to run at the next startup:
-```
-sudo systemctl enable grin-floonet.service
+### SeLinux
+If you use SeLinux in Enforcing mode, the first time you are going to run grin via systemd is going to fail with permission errors. You can grab a profile of those permission errors using `audit2allow`, create a SeLinux module for grin, and add that module in SeLinux's policies.
+```sh
+# capture grin AVC denials in a file
+(sudo audit2allow -w -a | ausearch -c grin) > denials.log
+# create a policy module out of the captured denials
+# avoid piping audit2allow to itself due to https://bugs.centos.org/view.php?id=14220
+cat denials.log | audit2allow -M grin
+# set the module in SeLinux's policies
+sudo semodule -i grin.pp
 ```
 
 ## Create an update script
