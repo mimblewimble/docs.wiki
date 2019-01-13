@@ -35,9 +35,9 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 # Miners
 
-* [grin-miner](https://github.com/mimblewimble/grin-miner)
-* [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner)
-* [GrinPro Miner](https://grinpro.io)
+* [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
+* [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
+* [GrinPro Miner](https://grinpro.io) (Windows & Linux)
 
 # Wallets
 
