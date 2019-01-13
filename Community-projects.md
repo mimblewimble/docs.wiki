@@ -9,14 +9,16 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinTest.net](http://grintest.net) maintained by @antonio-fr and [GrinTest github](https://github.com/antonio-fr/GrinTest).
 
 # News/Updates
+
 * [@grincouncil](https://twitter.com/grincouncil) Official account of Grin's technocratic council, focusing on project announcements and updates.
 * [@grinMW](https://twitter.com/grinMW) Aggregator from many sources (github, reddit, forum, etc), maintained by @0xb100d
 * [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-Newsletter-updates). 
 * [Dedicated newsletter](https://grinnews.substack.com/) with in-depth updates by @lehnberg.
 * [GrinHub](https://telegram.me/GrinCoin) Community hub for news, updates and discussions.
-* [Grinfans](https://telegram.me/grinfans)with deep-dive articles of Mimblewimble and Grin.
+* [Grinfans](https://telegram.me/grinfans) with deep-dive articles of Mimblewimble and Grin.
 
 # Marketplaces/Exchanges
+
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by @0xb100d
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
 
@@ -46,7 +48,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * there are more wallets being worked on, including native mobile apps. To check on the status, come see the [wallet design chat](https://gitter.im/grin_community/design)
 
 # Work-in-progresses
-_(pls check them out and help keeping this updated)_
+
  * [Grin implementation in C++ for Windows](https://github.com/GrinPlusPlus/GrinPlusPlus)
  * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
  * [Grin implementation in Go](https://github.com/dblokhin/gringo)
