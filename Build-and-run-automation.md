@@ -1,4 +1,4 @@
-___The below instructions are maybe slightly outdated.___
+___The below instructions may be slightly outdated.___
 
 _NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/doc/build.md#docker) instead._
 
