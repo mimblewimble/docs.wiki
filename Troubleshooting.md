@@ -51,7 +51,7 @@ Try `git submodule update --init --recursive`
 ````bash
 # ./grin-doctor.sh
 
-GRIN_API="localhost:13415"
+GRIN_API="localhost:13413"
 echo "API is $GRIN_API"
 
 echo "Asking API for chain status..."
