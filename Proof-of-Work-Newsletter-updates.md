@@ -6,8 +6,23 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jan 11 2019: PoW#54
+# Jan 18 2019: PoW#55
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Jan 11 2019: PoW#54
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* We're on track to initiate the [release process of Mainnet on Jan 15 @ 3PM UTC](https://www.grin-forum.org/t/floonet-release-and-upcoming-mainnet/1493/4)
+* [33 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-05..2019-01-11+) in the past week, by 14 unique contributors.
+* Lots of new [getting started documentation](https://github.com/mimblewimble/docs/wiki/Getting-Started-With-Grin%3A-Links-and-Resources) courtesy of Yeastplume.
+* Photon managed to achieve [50-80% speedups on AMD GPUs](https://gitter.im/grin_community/dev?at=5c38867483c7e37765511adf) and like the trooper he is, contributed it back to the community for use in default grin-miner.
+* Yeastplume delivered [several critical improvements to the wallet](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-18-feb-19/933/26).
+* Bisq exchange [introduced Grin support](https://github.com/bisq-network/bisq/pull/2217).
+* smOS [introduced support for Grin mining](https://www.grin-forum.org/t/smos-for-cuckoo/1651/7). 
+* The developer working on C++ implementation [has been funded, but will not have wallet ready for mainnet](https://www.grin-forum.org/t/grin-status-update-jan-9/1936).
+* Latest dev meeting begun [planning for releases post mainnet](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190108-meeting-development.md).
+* Grin London Meetup was a full house with Yeastplume stopping by to do a technical Q&A, and a [Bay Area Meetup was announced for Jan 29](https://www.meetup.com/Grin-meetup/events/257148808).
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jan 04 2019: PoW#53
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
