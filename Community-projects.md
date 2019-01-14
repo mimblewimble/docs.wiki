@@ -47,7 +47,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 # Wallets
 
-* `grin wallet` is how you access grin's built-in wallet. It is a command line wallet.
+* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
 * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with Grinbox and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
