@@ -26,6 +26,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Galleon](https://galleon.exchange/)
 * [BitMesh](https://bitmesh.com/)
 * [A1.Exchange](https://a1.exchange)
+* [ChainRift](https://www.chainrift.com/)
 
 # Mining Pools
 
