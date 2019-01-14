@@ -25,7 +25,7 @@ Table for all to contribute their mining stats as they become available.
 | RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | 
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a |
 | Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a |
-| R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |gpuz|
+| R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a |
 
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
