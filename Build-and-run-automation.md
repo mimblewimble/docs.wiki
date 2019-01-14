@@ -1,42 +1,41 @@
-___The below instructions may be slightly outdated.___
-
 _NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/doc/build.md#docker) instead._
 
 # How to build and run grin manually
 To get an automated build of grin and run the server, pull changes from github, compile and restart, then run grin as a service. Tested on both Ubuntu 16.04 and Fedora 28.
 
-# Steps
 ## Make sure it works: build and run manually the first time
-Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that you have the server running properly. You should end up with a .grin directory in your home folder.
+Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that [you have the server running properly](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). You should end up with a .grin directory in your home folder.
 
 ## Set up grin as a service
-Edit the file that manages a 'Grin Floonet node' service:
+Create a service file for grin:
 ```
-sudo nano /etc/systemd/system/grin-floonet.service
+sudo nano /etc/systemd/system/grin.service
 ```
-Paste this into the file:
+Paste the following content into the file. Ensure you update it with
+your own user, group, working directory, and path where you placed the
+grin binary.
 ```
 [Unit]
-Description=Grin Floonet node
+Description=Grin node
 After=network.target
 
 [Service]
-WorkingDirectory=/home/ubuntu/.grin/
-User=ubuntu
-Group=ubuntu
+WorkingDirectory=/home/alice/.grin/
+User=alice
+Group=alice
 PrivateDevices=yes
 Type=simple
 ExecReload=/bin/kill -HUP $MAINPID
 KillMode=mixed
 KillSignal=SIGTERM
 TimeoutStopSec=60
-ExecStart=/home/ubuntu/mimblewimble/grin/target/release/grin --floonet
+ExecStart=/home/alice/mimblewimble/grin/target/release/grin
 Restart=on-failure
 RestartSec=30
 
 [Install]
 WantedBy=multi-user.target
-Alias=grin-floonet.service
+Alias=grin.service
 ```
 Every time you edit this file, you need to tell systemd to reload:
 ```
@@ -44,7 +43,7 @@ systemctl daemon-reload
 ```
 Now try to start the server:
 ```
-sudo systemctl start grin-floonet
+sudo systemctl start grin
 ```
 And check to see if it's running:
 ```
@@ -52,8 +51,8 @@ ps aux | grep grin
 ```
 That should give you two lines of output like this:
 ```
-ubuntu   19175  0.4  0.6 188040 54208 ?        Ssl  17:45   0:07 /home/ubuntu/mimblewimble/grin/target/release/grin --floonet
-ubuntu   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=auto grin
+alice   19175  0.4  0.6 188040 54208 ?        Ssl  17:45   0:07 /home/alice/mimblewimble/grin/target/release/grin
+alice   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=auto grin
 ```
 
 ### SELinux
@@ -76,7 +75,7 @@ Copy this text into a `nightly-update.sh` in the same directory as the above:
 cd /home/ubuntu/mimblewimble/grin
 git pull
 cargo build --release
-sudo systemctl restart grin-floonet
+sudo systemctl restart grin
 ```
 If you want to be pedantic and build from scratch every time, you can also insert `cargo clean` before `cargo build --release`.
 
@@ -87,18 +86,18 @@ crontab -e
 ```
 This will open an editor and let you edit the cron file of the current user. Paste this onto the bottom of the file:
 ```
-0 2 * * * /home/ubuntu/mimblewimble/nightly-update.sh 1> /home/ubuntu/mimblewimble/nightly-update.log 2> /home/ubuntu/mimblewimble/nightly-update.log
+0 2 * * * /home/alice/mimblewimble/nightly-update.sh 1> /home/alice/mimblewimble/nightly-update.log 2> /home/alice/mimblewimble/nightly-update.log
 ```
 The above puts either success or fail debug output into a file in your main directory. Alternatively, if mail is enabled on your host, you can also have the results emailed to you:
 ```
-0 2 * * * /home/ubuntu/mimblewimble/nightly-update.sh 2>&1 | mail -s "grin update FAIL" you@yourdomain.com
+0 2 * * * /home/alice/mimblewimble/nightly-update.sh 2>&1 | mail -s "grin update FAIL" you@yourdomain.com
 ```
 This runs the script from the previous step at 2 am UTC. Please adjust this time with some randomness so your node does not restart at the same time as everyone else.
 
 ## Check that it worked
 Later, after your chosen time of day has passed, you can check that all is working as expected. If you run `ps aux | grep grin`, you should get one output line that is something like:
 ```
-ubuntu   13065  0.5  1.0 206492 85232 ?        Ssl  02:00   5:30 /home/ubuntu/mimblewimble/grin/target/release/grin --floonet
+alice   13065  0.5  1.0 206492 85232 ?        Ssl  02:00   5:30 /home/alice/mimblewimble/grin/target/release/grin
 ```
 That means the server is running. Now also check that the latest version was built by running:
 ```
