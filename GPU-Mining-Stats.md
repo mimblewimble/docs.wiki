@@ -24,6 +24,7 @@ Table for all to contribute their mining stats as they become available.
 |1070ti | 1 | floo | grin-gold-miner 2.2 | 3.4 | 140 | total rig power/6, from wall |
 | RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | 
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a |
+| Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a |
 
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
