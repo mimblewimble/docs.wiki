@@ -25,6 +25,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
 * [Galleon](https://galleon.exchange/)
 * [BitMesh](https://bitmesh.com/)
+* [A1.Exchange](https://a1.exchange)
 
 # Mining Pools
 
