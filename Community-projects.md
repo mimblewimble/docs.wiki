@@ -20,6 +20,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 # Marketplaces/Exchanges
 
+* [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by @0xb100d
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
 * [Galleon](https://galleon.exchange/)
