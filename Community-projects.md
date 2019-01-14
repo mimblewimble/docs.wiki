@@ -24,9 +24,10 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by @0xb100d
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by @jaspervdm
 * [Galleon](https://galleon.exchange/)
-* [BitMesh](https://bitmesh.com/)
+* [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [A1.Exchange](https://a1.exchange)
 * [ChainRift](https://www.chainrift.com/)
+* [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 
 # Mining Pools
 
