@@ -4,9 +4,7 @@
 * A relatively recent CPU
 * For mainnet mining, a Recent GPU with 6GB minimum for Cuckaroo29. Nvidia 1080/2080/ti series are known to work well. Support for AMD cards via OpenCL exists but is a recent development. 
 
-These instructions also assume you've downloaded and installed the Grin software, are running a synced node, and have initialized and are comfortable with running a wallet
-* [How to Run a Grin Node](How-to-run-a-Grin-node)
-* [How to use the Grin wallet](How-to-use-the-grin-wallet)
+These instructions also assume you've downloaded and installed the Grin software, are [running a synced node](How-to-run-a-Grin-node), and have initialized and are comfortable with [running a wallet](How-to-use-the-grin-wallet).
 
 # Grin POW Basics
 
@@ -46,13 +44,13 @@ source ~/.bashrc
 
 In the file `~/.grin/grin-server.toml`, change:
 
-```
+```toml
 enable_stratum_server = false
 ```
 
 to
 
-```
+```toml
 enable_stratum_server = true
 ```
 
@@ -86,14 +84,14 @@ In this section, we will edit the grin-miner settings to mine with your Nvidia G
 First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part.
 
 Comment out the CPU plugin configuration as follows (by adding # in front of each line):
-```
+```toml
 #[[mining.miner_plugin_config]]
 #plugin_name = "cuckaroo_cpu_compat_29"
 #[mining.miner_plugin_config.parameters]
 #nthreads = 1
 ```
 Then, uncomment the following lines (remove the #in front of each line):
-```
+```toml
 [[mining.miner_plugin_config]]
 plugin_name = “cuckaroo_cuda_29”
 [mining.miner_plugin_config.parameters]
@@ -108,7 +106,7 @@ In this section, we will edit the grin-miner settings to mine with your AMD GPU.
 
 First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part and comment the following lines (by adding # in front of each line):
 
-```
+```toml
 #[[mining.miner_plugin_config]]
 #plugin_name = "cuckaroo_cpu_compat_29"
 #[mining.miner_plugin_config.parameters]
@@ -116,7 +114,7 @@ First go to the CUCKAROO (i.e. GPU-Friendly) MINER PLUGIN CONFIGURATION part and
 ```
 
 Then go to the CUCKAROO (i.e. ASIC-Resistent) MINER PLUGIN CONFIGURATION part and uncomment the following lines (remove the #in front of each line):
-```
+```toml
 [[mining.miner_plugin_config]]
 plugin_name = "ocl_cuckaroo"
 [mining.miner_plugin_config.parameters]
@@ -151,7 +149,7 @@ grin-miner's Test User Interface should appear and display stats for all configu
 # Mining CuckAToo
 
 If you have an 11GB+ GPU. It should be possible to configure your plugins to solve CuckAToo (ASIC-Friendly) blocks at graph size 2^31. As an example:
-```
+```toml
 [[mining.miner_plugin_config]]
 plugin_name = "cuckatoo_mean_cuda_rtx_31"
 [mining.miner_plugin_config.parameters]
