@@ -1,1 +1,1 @@
-to use grin, send tthem to me
+./grin
