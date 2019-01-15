@@ -7,8 +7,8 @@
 
 # Channels
 
-* [Grin Lobby at Gitter](https://gitter.im/grin_community/Lobby).
-* [Grin Support at Gitter](https://gitter.im/grin_community/Support).
+* [Grin Lobby at Gitter](https://gitter.im/grin_community/Lobby) The main discussion channel for Grin.
+* [Grin Support at Gitter](https://gitter.im/grin_community/Support) The main support channel for Grin.
 * [GrinCoin at Telegram](https://telegram.me/GrinCoin) Telegram chat for news, updates and discussions.
 * [Grinfans at Telegram](https://telegram.me/grinfans) with deep-dive articles of Mimblewimble and Grin.
 * [GrinHub](https://grin-hub.org/) Community hub for news, updates and discussions.
