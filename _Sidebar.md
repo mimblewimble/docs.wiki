@@ -36,8 +36,9 @@
 - [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Design discussions|Design-discussions]]
 
-**Communities**
+**Grin Communities**
 - [[Community Projects|Community-projects]]
+- [[News & Channels|News-Channels]]
 
 **Grin Governance**
 - [[Monetary Policy|Monetary-Policy]]
