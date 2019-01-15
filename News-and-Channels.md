@@ -5,6 +5,11 @@
 * [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-Newsletter-updates). 
 * [Dedicated newsletter](https://grinnews.substack.com/) with in-depth updates by @lehnberg.
 
+## Chinese News
+
+* [链闻CHAINNEWS](https://www.chainnews.com/search/?q=Grin).
+* [GrinUp](http://grinup.io).
+
 # Channels
 
 * [Grin Lobby at Gitter](https://gitter.im/grin_community/Lobby) The main discussion channel for Grin.
