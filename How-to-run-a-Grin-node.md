@@ -23,7 +23,7 @@ For now, we'd recommend placing this somewhere relative to your home directory, 
 tar xzf grin-v0.5.2-478131988-linux-amd64.tgz
 mkdir ~/grin
 cp grin ~/grin
-echo export PATH=~/grin:$PATH >> ~/.bashrc
+echo export 'PATH=~/grin:$PATH' >> ~/.bashrc
 source ~/.bashrc
 ```
 
