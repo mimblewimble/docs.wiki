@@ -36,6 +36,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinPool.co](https://grinpool.co)
 * [Sparkpool](https://sparkpool.com)
 * [Grin-Pool](https://grin-pool.org/) by @hendi
+* [GrinCoin](https://www.grincoin.pl/)
 * [CuckooMine](https://cuckoomine.org)
 * [LeafPool](https://grin.leafpool.com/)
 * [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
