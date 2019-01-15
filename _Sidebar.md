@@ -38,7 +38,7 @@
 
 **Grin Communities**
 - [[Community Projects|Community-projects]]
-- [[News & Channels|News-Channels]]
+- [[News & Channels|News-and-Channels]]
 
 **Grin Governance**
 - [[Monetary Policy|Monetary-Policy]]
