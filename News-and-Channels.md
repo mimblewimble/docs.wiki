@@ -14,7 +14,8 @@
 
 # Forums
 
-* [Grin Forum](https://www.grin-forum.org/)
+* [Grin Main Forum](https://www.grin-forum.org/)
+* [Grin at Reddit](https://www.reddit.com/r/mimblewimble)
 
 
 
