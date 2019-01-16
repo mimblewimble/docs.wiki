@@ -40,7 +40,7 @@ We currently recommend that you run your own node. Instructions on how to do thi
 By default, the wallet attempts to communicate with a node running on your local machine. To communicate with another node, you can either specify the `--api_server_address` (or `-r` for short) on the command line, e.g.:
 
 ```
-grin wallet -r http://some_public_node.org:13413 info
+grin wallet -r http://some_public_node.org:3413 info
 ```
 
 or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
@@ -102,7 +102,7 @@ This will post the transaction to the listening grin node, and the balances shou
 If the recipient is running an HTTP listener, you can send an amount from your wallet to theirs and post the transaction to the chain in a single step:
 
 ```
-grin wallet send -d http://10.20.20.1:13415 10.25
+grin wallet send -d http://10.20.20.1:3415 10.25
 ```
 
 If successful, the amounts will be confirmed in both wallets after a few blocks have been found.
