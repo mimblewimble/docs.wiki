@@ -32,7 +32,7 @@
     - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
 - [[Troubleshooting|Troubleshooting]]
 
-** Exchange integrations**
+**Exchange integrations**
 - [[General Exchange FAQ|Exchange-FAQ]]
 - [[Questions, Exchange A|Exchange-A-Questions]]
 
