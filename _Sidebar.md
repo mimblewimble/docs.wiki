@@ -32,6 +32,10 @@
     - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
 - [[Troubleshooting|Troubleshooting]]
 
+** Exchange integrations**
+- [[General Exchange FAQ|Exchange-FAQ]]
+- [[Questions, Exchange A|Exchange-A-Questions]]
+
 **R&D**
 - [[Privacy Primer|Grin-Privacy-Primer]]
 - [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
