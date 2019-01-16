@@ -42,7 +42,7 @@ source ~/.bashrc
 
 ## Configure Grin's stratum (mining) server
 
-In the file `~/.grin/grin-server.toml`, change:
+In the file `~/.grin/main/grin-server.toml`, change:
 
 ```toml
 enable_stratum_server = false
