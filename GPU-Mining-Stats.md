@@ -17,6 +17,7 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1070 | 7 | floo | grin-miner 0.5.0 | 19 | 840 | sum of nvidia-smi -q -d POWER |
 | GTX 1060 6GB | 1 | floo | grin-miner 0.5.0 | 1.9 | 96 | sum of nvidia-smi -q -d POWER |
 | Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | 300 | nvidia-smi|
+| Tesla V80 | 1 | floo | grin-miner 0.5.1 | 0.733 | 149 | nvidia-smi|
 | RX 470 8GB | 4 | floo | GrinGoldMiner | 4 | 200 |gpuz|
 | RX 570 8GB | 1 | floo | grin-miner 0.5.2 | 0.835 | n/a | 
 | P106-100 | 1 | floo | grin-miner 0.5.1 | 1.94 | 113 | nvidia-smi |
