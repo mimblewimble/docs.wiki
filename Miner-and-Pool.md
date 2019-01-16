@@ -8,12 +8,20 @@
 
 # Mining Pools
 
-* [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle. [Delayed their launch](https://gitter.im/grin_community/support?at=5c3bdc7fdab15872ce8da409) and restricted access to invite-only.
-* [GrinMint](http://www.grinmint.com) by BlockCypher. [Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876). 
+* [GrinMint](http://www.grinmint.com) by BlockCypher. [Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876). ***Actice mining...***
+* [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle. ***Actice mining...***
 * [GrinPool.co](https://grinpool.co)
-* [Sparkpool](https://sparkpool.com)
-* [Grin-Pool](https://grin-pool.org/) by @hendi
-* [GrinCoin](https://www.grincoin.pl/)
+* [Grin-Pool](https://grin-pool.org/) by @hendi. ***Active mining...***
 * [CuckooMine](https://cuckoomine.org)
 * [LeafPool](https://grin.leafpool.com/)
-* [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
+* [Uupool](https://uupool.cn/) ***Active mining...***
+* [Grincoin](https://www.grincoin.pl/) ***Active mining...***
+* [F2Pool](https://www.f2pool.com) ***Active mining...***
+* [Sparkpool](https://sparkpool.com) ***Active mining***
+
+# Pool Hashrate Compare
+
+* [Cuck(AR)oo_29 compare](https://miningpoolstats.stream/grin-c29)
+* [Cuck(AT)oo_31 compare](https://miningpoolstats.stream/grin-c31)
+
+
