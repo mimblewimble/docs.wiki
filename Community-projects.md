@@ -23,7 +23,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
 
 # Mining Pools
-* [BTC.com](https://pool.btc.com) (0 Fee right now!)
+* [BTC.com](https://pool.btc.com) 
 * [CuckooMine](https://cuckoomine.org)
 * [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
 * [GrinCoin](https://www.grincoin.pl/)
