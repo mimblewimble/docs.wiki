@@ -2,6 +2,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 
 # Exchanges
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
+* [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
 * [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [ChainRift](https://www.chainrift.com/)
