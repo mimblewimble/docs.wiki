@@ -17,12 +17,19 @@
 
 ## 2. Funding & Use of Funds
 
-* As it's not possible to invest directly in the Grin project, **there are no investors**. As a result, there are no amounts raised from investors. **We are 100% community funded**, and this funding comes as donations with no enforceable strings attached. We are pretty much broke. 💸 On this note, we welcome contributions back to the [Grin development fund](http://grin-tech.org/funding) as part of any profits you will realise from listing Grin on your exchange.
-* In terms of **stakeholders**, we consider the entire Grin community to be stakeholders in the project.
-* **There is no founders' reward.**
-* In terms of **expenditures** and **crypto holdings**, see [currently active funding campaigns](https://grin-tech.org/funding) as well as the [previous campaigns](https://grin-tech.org/campaigns). Funds have been used for protocol development and security audits. 
+1. As it's not possible to invest directly in the Grin project, **there are no investors**. As a result, there are no amounts raised from investors. **We are 100% community funded**, and this funding comes as donations with no enforceable strings attached. We are pretty much broke. 💸 On this note, we welcome contributions back to the [Grin development fund](http://grin-tech.org/funding) as part of any profits you will realise from listing Grin on your exchange.
+1. In terms of **stakeholders**, we consider the entire Grin community to be stakeholders in the project.
+1. **There is no founders' reward.**
+1. In terms of **expenditures** and **crypto holdings**, see [currently active funding campaigns](https://grin-tech.org/funding) as well as the [previous campaigns](https://grin-tech.org/campaigns). Funds have been used for protocol development and security audits. 
 
 ## 3. Use cases
+1. Grin aims to be a scalable, lightweight, privacy-preserving cryptocurrency that makes it easy to send  electronic transactions between any party that are fungible and censorship-resistant.
+1. Grin restricts information shared publicly on chain on the protocol level, and **there is no way to opt-out of privacy features**. Transacting parties can however prove they participated in a transaction. See discussion [here](https://github.com/mimblewimble/grin/issues/2336).
+1. Demonstrations of products operating Grin:
+   * Default grin wallet  
+   * Ironbelly mobile wallet
+   * Smirk
+   * wallet713
 
 
 ## 4. Performance & stats
