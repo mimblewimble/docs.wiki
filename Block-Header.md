@@ -18,8 +18,8 @@ General format of a **Block Header** in a MimbleWimble/Grin:
 | kernel_mmr_size | Total size of the kernel MMR after applying this block. | 8 bytes  |
 |   |   | Sub-Total: **242** bytes  |
 | - | - | - |
-| pow  | Proof of work data | For cuck(AR)oo 29: 173 bytes. <br>For cuck(AT)oo 31: 183 bytes. |
-|   |   | Total:<br> **415** bytes for C29<br>or **425** bytes for C31  |
+| pow  | Proof of work data | For cuck(AR)oo 29: 174 bytes. <br>For cuck(AT)oo 31: 184 bytes. |
+|   |   | Total:<br> **416** bytes for C29<br>or **426** bytes for C31  |
 
 ### PoW
 General format of a **Proof Of Work** in a MimbleWimble/Grin:
@@ -30,7 +30,7 @@ General format of a **Proof Of Work** in a MimbleWimble/Grin:
 | secondary_scaling   | Variable difficulty scaling factor fo secondary proof of work  | 4 bytes  |
 | nonce | Nonce increment used to mine this block. | 8 bytes  |
 | proof   | Proof of work data | cuckoo_size: 1byte<br>cuckoo_solution of C29: 42*29bits=153bytes<br>cuckoo_solution of C31: 42*31bits=163bytes  |
-|   |   | Sub-Total: **173** bytes for C29 and **183** bytes for C31  |
+|   |   | Sub-Total: **174** bytes for C29 and **184** bytes for C31  |
 
 
 ## Example
