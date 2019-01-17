@@ -18,7 +18,7 @@ General format of a **Block Header** in a MimbleWimble/Grin:
 | kernel_mmr_size | Total size of the kernel MMR after applying this block. | 8 bytes  |
 |   |   | Sub-Total: **242** bytes  |
 | - | - | - |
-| pow  | Proof of work data | For cuck(AR)oo 29: 154 bytes. <br>For cuck(AT)oo 31: 164 bytes. |
+| pow  | Proof of work data | For cuck(AR)oo 29: 173 bytes. <br>For cuck(AT)oo 31: 183 bytes. |
 |   |   | Total:<br> **415** bytes for C29<br>or **425** bytes for C31  |
 
 ### PoW
