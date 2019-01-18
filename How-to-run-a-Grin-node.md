@@ -20,7 +20,7 @@ Download the zipped binary to your machine, and unzip it using the terminal. Thi
 For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin.
 
 ```
-tar xzf grin-v0.5.2-478131988-linux-amd64.tgz
+tar xzf grin-v1.0.0-479973573-linux-amd64.tgz
 mkdir ~/grin
 cp grin ~/grin
 echo export 'PATH=~/grin:$PATH' >> ~/.bashrc
