@@ -33,8 +33,8 @@ Download the zipped binary to your machine, and unzip it using the terminal. Thi
 For now, we'd recommend placing this somewhere relative to your home directory, and editing your path environment variable to ensure the `grin-miner` executable is available from wherever you run it. All of this can be done by running the following commands in the directory to which you downloaded grin-miner (substituting the grin-miner version number where necessary).
 
 ```
-tar -C ~/ xzf grin-miner-v0.5.1-473188413-linux-amd64.tgz
-echo 'export PATH=~/grin-miner-v0.5.1:$PATH' >> ~/.bashrc
+tar -C ~/ xzf grin-miner-v1.0.2-480780316-linux-amd64.tgz
+echo 'export PATH=~/grin-miner-v1.0.2:$PATH' >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -173,4 +173,4 @@ It's recommended to manually set `cpuload = 1` for each CUDA solver, unless your
 
 # Mining Pools
 
-Once you're comfortable with mining grin, you may want to try a [Mining Pool](community-projects#mining-pools), of which there are several. Note that the Grin Project doesn't run or endorse any of these pools. Please refer to the individual pool's instructions to set up grin-miner.
+Once you're comfortable with mining grin, you may want to try a [Mining Pool](Community-projects#mining-pools), of which there are several. Note that the Grin Project doesn't run or endorse any of these pools. Please refer to the individual pool's instructions to set up grin-miner.
