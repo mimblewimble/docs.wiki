@@ -6,7 +6,7 @@ Currently, *[a new grin is emitted every second](https://docs.google.com/spreads
 
 ## It's more similar to Ethereum
 
-Ethereum's reward stayed at 5 ether per block until late 2017. It then changed to 3 ether per block, with no plan for another modification.
+Ethereum's reward stayed at 5 ether per block until late 2017. It then changed to 3 ether per block, with plan to 2 ether per block after Constantinople upgrade.
 
 ## It's even **more** similar to gold
 
