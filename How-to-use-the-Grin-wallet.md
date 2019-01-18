@@ -95,7 +95,7 @@ The recipient will send a transaction response file back to you. After confirmin
 grin wallet finalize -i my_grin_transaction.tx.response
 ```
 
-This will post the transaction to the listening grin node, and the balances should confirm in your both wallet and the recipient's wallet after a few blocks have been found.
+This will post the transaction to the listening grin node, and the balances should confirm in both your wallet and the recipient's wallet after a few blocks have been found.
 
 ## Sending to a running wallet listener
 
