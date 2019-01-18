@@ -8,7 +8,8 @@
 `pmmr`
   Pruneable Merkle Mountain Range
 
-`output` [(defined here)](https://github.com/mimblewimble/grin/blob/master/core/src/core/transaction.rs#L479) contains:
+`output`
+ contains:
 
 	OutputFeatures - currently a Boolean == coinbase or not ("Options for an output's structure or use")
 
@@ -18,7 +19,7 @@
 
 	RangeProof - A proof that the commitment is in the right range
 
-`input` [(defined here)](https://github.com/mimblewimble/grin/blob/master/core/src/core/transaction.rs#L375)
+`input`
 	A reference to an output being spent by a transaction.
 
 `switch commitment`
