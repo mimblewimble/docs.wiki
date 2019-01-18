@@ -46,8 +46,8 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with Grinbox and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
-* [iOS/Android wallet for Grin - Ironbelly Wallet](https://cycle42.com/ironbelly) Developing is on going...
-* there are more wallets being worked on, including native mobile apps. To check on the status, come see the [wallet design chat](https://gitter.im/grin_community/design)
+* [iOS/Android wallet for Grin - Ironbelly Wallet](https://cycle42.com/ironbelly) Development is on-going...
+* there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Work-in-Progresses
  * [Grin implementation in C++ for Windows](https://github.com/GrinPlusPlus/GrinPlusPlus)
