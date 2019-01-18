@@ -27,9 +27,9 @@ foster approve pen ancient engage bomb fantasy life short stuff mesh bus design 
 Please back-up these words in a non-digital format.
 Command 'init' completed successfully
 ```
-Your wallet seed file is located at `.grin/wallet_data/wallet.seed`. Be sure to back up this file somewhere safe and ensure it remains private.
+Your wallet seed file is located at `.grin/main/wallet_data/wallet.seed`. Be sure to back up this file somewhere safe and ensure it remains private.
 
-Your wallet's configuration file is located at `.grin/grin-wallet.toml`. You can change the default node address, default listener ports and many more options by editing this file. More on what these options can be used for is found below.
+Your wallet's configuration file is located at `.grin/main/grin-wallet.toml`. You can change the default node address, default listener ports and many more options by editing this file. More on what these options can be used for is found below.
 
 # Connecting to a Node
 
