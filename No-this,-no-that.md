@@ -17,4 +17,6 @@ no masternodes
 no room for spam
 no genesis message
 no about us
+no Airdrops
+
 `````
