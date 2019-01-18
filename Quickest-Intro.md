@@ -9,7 +9,6 @@
 
 ## Grin is NOT
 - a HODL coin ($)
-- released
 - unfairly rewarding anyone (devs, ASIC makers)
 
 ($) supply is 1 Grin/second forever, which means the inflation seen in % drops very quickly down to approximately 0.
