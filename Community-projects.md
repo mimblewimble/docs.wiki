@@ -15,11 +15,14 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi)
   * [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
+* [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
+* [GrinScan](http://grinscan.net) maintained by @jaspervdm
 
 # Marketplaces
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by [@0xb100d](https://twitter.com/0xb100d)
 
 # Miners
+* [bminer](https://www.bminer.me/) Added Grin support in 12.0.1. Use latest version. 
 * [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
 * [GrinPro Miner](https://grinpro.io) (Windows & Linux)
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
@@ -35,11 +38,6 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [LeafPool](https://grin.leafpool.com/)
 * [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [Sparkpool](https://sparkpool.com)
-
-# Status Pages
-* [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
-* [Grin Scan](http://grinscan.net) maintained by @jaspervdm
-* [GrinTest.net](http://grintest.net) maintained by @antonio-fr and [GitHub](https://github.com/antonio-fr/GrinTest)
 
 # Wallets
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
