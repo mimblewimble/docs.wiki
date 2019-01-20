@@ -6,8 +6,22 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jan 18 2019: PoW#55
+# Jan 25 2019: PoW#56
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Jan 18 2019: PoW#55
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Mainnet was successfully released. [Retrospective by Igno](https://lists.launchpad.net/mimblewimble/msg00622.html) to the mailing list.
+* [22 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-12..2019-01-18+) in the past week, by 13 unique contributors.
+* Wallet [performance enhancements](https://github.com/mimblewimble/grin/pull/2375) by yeastplume.
+* [Governance meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190117-meeting-governance.md), where official currency code (GRIN), currency symbol (ツ) were chosen.
+* Grin [accepted as forum payments](https://bitcointalk.org/index.php?topic=5098450.0) on Bitcointalk.
+* [Smirk](https://github.com/IDEO-coLAB/smirk/blob/master/README.md), a wallet project by IDEO coLAB.
+* https://grin-tech.org has got a new look, courtesy of @nijynot.
+* Grinbox/wallet713 [now supports end to end encryption](https://medium.com/vault713/wallet713-is-on-grin-mainnet-with-free-grinbox-transactions-7efe6be93f0). (I'm affiliated) 
+* Grin meetups held in Beijing and Montreal, with another one planned in Singapore on Jan 23.
+* More Grin info [here](https://grinnews.substack.com).
 
 
 # Jan 11 2019: PoW#54
