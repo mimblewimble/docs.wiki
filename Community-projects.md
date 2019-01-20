@@ -9,7 +9,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Galleon](https://galleon.exchange/)
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
-* [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania
+* [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
