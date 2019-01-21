@@ -14,6 +14,10 @@ These are the tasks ahead:
 |---------|------|----------|-------------|
 | Mainnet | 2019-01-21 | 69.87% coverage, 15834/22663 lines covered | Measured with `cargo clean; cargo tarpaulin --all` |
 
+## Fuzz tests
+
+Fuzz testing has been applied to grin, and some nice and relevant bugs squished before they could to harm. But we need more of this. Any skills and ideas on this are very welcome.
+
 ## Other code metrics
 Complexity metrics?
 
