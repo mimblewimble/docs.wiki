@@ -8,8 +8,8 @@ Grin is an in-progress implementation of the MimbleWimble protocol. Many charact
 
   * Clean and minimal implementation, aiming to stay as such.
   * Follows the MimbleWimble protocol, which provides great anonymity and scaling characteristics.
-  * Cuckoo Cycle proof of work.
-  * Relatively fast block time (a minute).
+  * Cuckoo Cycle proof of work: Cuckaroo and Cuckatoo.
+  * Relatively fast block time: one minute.
   * Fixed block reward over time with a decreasing dilution.
   * Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
   * Smooth curve for difficulty adjustments.
