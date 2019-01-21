@@ -12,7 +12,7 @@
    * Three hard forks are scheduled in the period, six months 
    apart. These will be used to introduce consensus breaking changes, and to tweak one of the two proof of work algorithms deployed in Grin, CuckARoo.
    * The next 3 months will be focused on improving quality and performance. 
-   * During months 4-15 some features and functionality being considered for inclusion are: Multi-signature support, Hashed time lock contracts, BetterHash mining protocol, P2P transaction building, and improved wallet functionality.
+   * During months 4-15 some features and functionality being considered for inclusion are: FlyClient, relative timelocks, multisignature support on the wallet level, BetterHash mining protocol, P2P transaction building, confidential assets and improved wallet functionality.
    * The latter 3 months will be dedicated to more experimental research, such as layer 2 scaling, universal accumulators, BLS signatures, and construction of new harry potter spells.
 
 ## 2. Funding & Use of Funds
