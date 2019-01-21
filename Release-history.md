@@ -29,7 +29,9 @@ Big and/or user-visible changes in Testnet2 were:
  - Text-based user interface
 
 ## Testnet3 (2018)
-Testnet3 is the [current release](https://github.com/mimblewimble/grin/releases). Big and/or user-visible changes in Testnet3 are:
+[Completed](https://github.com/mimblewimble/grin/milestone/5?closed=1)
+
+Big and/or user-visible changes in Testnet3 are:
  - mining pools
  - Use PoW hash as block ID
  - UTXO bitmaps, an optimization that saves both space and time
@@ -40,6 +42,20 @@ Testnet3 is the [current release](https://github.com/mimblewimble/grin/releases)
  - sync: show progress more clearly
  - Wallet: improved robustness and cleanliness
  - optimizations
+
+## Testnet4 (2018)
+[Completed](https://github.com/mimblewimble/grin/milestone/6?closed=1)
+
+## Floonet (2019)
+[Released](https://github.com/mimblewimble/grin/milestone/7?closed=1)
+
+Floonet is the [current permanent testnet](https://github.com/mimblewimble/grin/releases).
+
+## Mainnet (2019)
+1.0.0 released! First Mainnet release!
+
+Mainnet is the [production release](https://github.com/mimblewimble/grin/releases).
+
 
 ## Future directions
 
