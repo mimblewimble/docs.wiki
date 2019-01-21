@@ -114,6 +114,18 @@
    * [/docs](https://github.com/mimblewimble/docs): Wiki
    * [/rust-secp256k1-zkp](https://github.com/mimblewimble/rust-secp256k1-zkp): Rust wrapper for cryptographic operations on secp256k1. Used for range proofs, Pedersen Commitments, etc.
    * [/secp256k1-zkp](https://github.com/mimblewimble/secp256k1-zkp): Optimized C library for Elliptic Curve operations on curve secp256k1.
+1. The combined hashrate is expected to grow over time, as the project becomes more popular, as ASICs become more profitable and more prevalent, and as the Coinbase rewards of 60 grin/block become more attractive.
+1. ASIC Targeted CuckAToo and ASIC Resistant CuckARoo algorithms co-exist for the first 2 yhttps://github.com/mimblewimble/docs/wiki/Exchange-A-Questions/_historyears, with CuckARoo starting at 90% of rewards, and decreasing linearly to 0% and CuckAToo starting at 10% and increasing to 100%. This balance is maintained through dynamically adjusting difficulties of the AR proof of work, as can be seen [here](https://grinscan.net/charts).
+1. Here is a [comparison between Rust and C++](https://www.apriorit.com/dev-blog/520-rust-vs-c-comparison) from Feb 2018.
+1. One of the benefits of Grin is that to sync a chain, only the UTXO set, the block headers, and the transaction kernels need to be validated. This provides the equivalent security guarantees as a "full node" in other projects. More details [here](https://github.com/mimblewimble/grin/blob/master/doc/pruning.md#pruning-blockchain-data).
+1. The current priorities of the team is to improve the [technical documentation](https://github.com/mimblewimble/grin/tree/master/doc) and to prepare for version 1.1.0 of Grin:
+   * Bug fixes, small quality of life stuff, performance improvements.
+   * https://github.com/mimblewimble/grin/issues/2425
+   * https://github.com/mimblewimble/grin-miner/issues/88 
+1. In terms of functionality,
+   * A full node = any node, there is no "light node" in Grin.
+   * [wallet713](https://github.com/vault713/wallet713) works without running your own node locally on both macOS and Linux.
+   * Hardware wallet (Ledger/Trezor) support is not yet available, but is expected to come later this year.
 
 ## 11. Legal
 1. To our knowledge, there are no past or current outstanding legal cases against anyone related to the project. We have limited ability to know this for a fact as there are a lot of contributors, and many prefer to be anonymous.
