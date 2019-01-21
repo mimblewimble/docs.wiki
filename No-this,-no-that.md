@@ -20,4 +20,8 @@ no about us
 no Airdrops
 no middlemen
 no staking
+
+no BLS
+no complicated chain structures, like DAGs
+no physical representations
 `````
