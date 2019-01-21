@@ -17,7 +17,6 @@
 
 **Contributing**
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
-- [[Hacking and contributing|Hacking-and-contributing]]
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 
 **Mining**
