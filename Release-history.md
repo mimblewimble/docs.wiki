@@ -51,6 +51,10 @@ Big and/or user-visible changes in Testnet3 are:
 
 Floonet is the [current permanent testnet](https://github.com/mimblewimble/grin/releases).
 
+Also the grin community birthed many very nice and important community projects, including but not limited to:
+- mining pools: grinmint, mwgrinmint
+- wallets: wallet713
+
 ## mainnet (2019)
 1.0.0 released! First mainnet release!
 
