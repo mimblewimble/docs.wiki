@@ -44,6 +44,7 @@
    * Amount of SAFT agreements: -
    * Advisors involved: N/A
    * Total exchange listing fees paid: $0
+   * Marketing & Promotion budget: $0
 
 ## 5. Community
 1. [Forum](https://www.grin-forum.org)
@@ -51,6 +52,7 @@
    * [Lobby](https://gitter.im/grin_community/Lobby)
    * [Dev](https://gitter.im/grin_community/dev)
    * [Design](https://gitter.im/grin_community/design)
+1. [Mimblewimble technical mailing list](https://launchpad.net/~mimblewimble), 924 active members.
 1. [Discord group](https://discord.gg/RmGhBdM), 5.5k+ members.
 1. Selected Telegram chats:
    * [GrinHub](https://t.me/GrinCoin), 1.9k+ members
@@ -63,22 +65,55 @@
    * [Grin London](https://www.meetup.com/grinlondon), 230+ members
    * [Grin Berlin](https://www.meetup.com/MimbleWimble-Grin-Berlin/), 230+ members
    * [Bay Area Grin](https://www.meetup.com/Grin-meetup/), 110+ members
-
-
+   * [Grinup (China)](http://www.grinup.io)
+1. Example of events, past and future:
+   * Mar 2019, Amsterdam, [meetup](https://www.meetup.com/Grin-Amsterdam/events/258141382/)
+   * Jan 2019, San Mateo CA, [`grincon(0)<US>`](https://grincon.us)
+   * Jan 2019, Beijing, [meetup](https://twitter.com/DoveyWan/status/1086759734600855552)
+   * Jan 2019, London, [3rd meetup](https://www.meetup.com/grinlondon/events/257028620/)
+   * Nov 2018, Berlin, [`grincon(0)`](https://grincon.org)
 
 ## 6. Team Structure
-
+1. [Ignotus Peverell](https://github.com/ignopeverell) is the anonymous founder of the project, which was created on October 20 2016, with the purpose to implement the Mimblewimble protocol. The motivation for this was because the technology was seen as having a lot of potential to enable a scalable and fungible cryptocurrency and deserved to be experimented with further.
+1. There is no management team of the project. There is no operations team. There is no marketing team.
+1. Data over lead developers, core contributors, and GitHub profiles [here](https://github.com/mimblewimble/grin/graphs/contributors).
+1. Contributors are distributed all over the world, some in known locations such as Singapore, Berlin, The Netherlands, London, Dublin, Canada, and California, others working from unknown geographical locations.
+1. Project decisions are made in bi-weekly governance and development meetings on Gitter, in as transparent manner as possible. See [here](https://github.com/mimblewimble/grin-pm) for more information and past meeting notes summaries.
+1. The core contributors to this project are very dedicated, with daily participation for months and years, without receiving any form of payment or compensation for their involvement. With the exception of [Yeastplume](https://github.com/yeastplume), who's been financed to work on the project full time via donations from the community [since Feb 2018](https://grin-tech.org/campaigns).
+1. The project team has no official advisors, but considers members of the community and subscribers to the [technical mailing list](https://launchpad.net/~mimblewimble) to be advisors to the project.
 
 ## 7. Token Governance
-
+1. Grin's emission is 1 grin/s, forever. 
+1. This is realised through 1 minute blocks, with a 60 grin Coinbase reward, in all perpetuity.
+1. Emission decreases asymptotically towards zero over time.
+1. A thorough study about the monetary policy of the project [here](https://medium.com/@CryptoProfG/grin-money-explained-4-exploring-grins-monetary-model-e48b1761653). 
+1. The value of Grin will be determined based on the demand that exists to purchase the coin, vis-a-vis the amount of coins being produced through the linear emission; If `DeltaDemand > DeltaSupply`, the value of a single grin appreciates, and if not, the value decreases.
+1. We imagine people who have a need to use  fungible, digital cash will prefer to use Grin thanks to its elegant design, good scalability, and powerful technology.
+1. As a project, we do not engage in price discussion or speculation. **Price is not of interest to us**, nor is it directing the project. Improvements to security, performance, scalability, and privacy do. 
 
 ## 8. Token Utility
-
+1. The **rate of adoption** for Grin is not something that has been forecasted, but we see this as something that will take considerable time. Bitcoin has existed for 10 years, and overall adoption is low.
+1. We do not see any downsides with having a linear emission schedule.
 
 ## 9. Commercial / Partnerships
-
+1. The project has no partnerships.
+1. All donations received come with no strings attached. Donors cannot exert influence over the project. More info [here](https://grin-tech.org/funding).
+1. Grin does not comment on other projects, in general. A statement about other mimblewimble projects can be found [here](https://www.grin-forum.org/t/on-alternative-mimblewimble-projects/773).
+1. Grin does not offer perfect privacy, see details [here](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer). It's a functional implementation with good privacy capabilities, especially when factors like usability, scalability, and overall performance has been taken into account.
+1. With regards to **exchange integrations**, this was discussed in a [recent governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190117-meeting-governance.md#7-exchange-integrations). In general, we welcome any serious exchange to list the coin. We do not approach exchanges ourselves, and we do not make applications to be listed. We do not pay listing fees. Thus far we've have had conversations with 10+ exchanges, ranging from the small and relatively unknown, to the most known and well established actors in the industry.
 
 ## 10. Tech Stack
-
+1. There are no private repos.
+1. Selected repos from https://github.com/mimblewimble:
+   * [/grin](https://github.com/mimblewimble/grin): Main repo, containing node and reference wallet.
+   * [/grin-miner](https://github.com/mimblewimble/grin-miner): Open source miner and plugins for OpenCL and CUDA with different memory requirements for the CuckARoo and CuckAToo proof of work algorithms.
+   * [/grin-web-wallet](https://github.com/mimblewimble/grin-web-wallet): GUI for the wallet in Angular.
+   * [/site](https://github.com/mimblewimble/site): Repo for design and content of https://grin-tech.org.
+   * [/grin-explorer](https://github.com/mimblewimble/grin-explorer): Grin blockchain explorer.
+   * [/grin-pm](https://github.com/mimblewimble/grin-pm): Project management related contents.
+   * [/docs](https://github.com/mimblewimble/docs): Wiki
+   * [/rust-secp256k1-zkp](https://github.com/mimblewimble/rust-secp256k1-zkp): Rust wrapper for cryptographic operations on secp256k1. Used for range proofs, Pedersen Commitments, etc.
+   * [/secp256k1-zkp](https://github.com/mimblewimble/secp256k1-zkp): Optimized C library for Elliptic Curve operations on curve secp256k1.
 
 ## 11. Legal
+1. To our knowledge, there are no past or current outstanding legal cases against anyone related to the project. We have limited ability to know this for a fact as there are a lot of contributors, and many prefer to be anonymous.
