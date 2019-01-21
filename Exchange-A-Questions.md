@@ -24,18 +24,46 @@
 
 ## 3. Use cases
 1. Grin aims to be a scalable, lightweight, privacy-preserving cryptocurrency that makes it easy to send  electronic transactions between any party that are fungible and censorship-resistant.
-1. Grin restricts information shared publicly on chain on the protocol level, and **there is no way to opt-out of privacy features**. Transacting parties can however prove they participated in a transaction. See discussion [here](https://github.com/mimblewimble/grin/issues/2336).
-1. Demonstrations of products operating Grin:
-   * Default grin wallet  
-   * Ironbelly mobile wallet
-   * Smirk
-   * wallet713
-
+1. Grin restricts information shared publicly on chain on the protocol level, and **there is no way to opt-out of privacy features**. Transacting parties can however prove:
+   * That they are in possession of a particular UTXO. See [here](https://github.com/mimblewimble/grin/issues/2336).
+   * That they participated in a transaction. See [here](https://github.com/vault713/wallet713/pull/88).
+1. Demonstrations of Grin products:
+   * Standard [Grin node](https://www.youtube.com/watch?v=wLmwjLvA22Q) setup  
+   * Preview of [Ironbelly mobile wallet](https://www.youtube.com/watch?v=kCGUhWYUhgc) by Cycle42
+   * Preview of [Smirk](https://github.com/IDEO-coLAB/smirk/blob/master/README.md#features) by Ideo coLABS
+   * [wallet713](https://www.youtube.com/watch?v=n6nG0WDlpmA) by vault713
 
 ## 4. Performance & stats
-
+1. Live mainnet data and charts from:
+   * [Grinscan](https://grinscan.net/charts)
+   * [Grinexplorer](https://grinexplorer.net)
+1. [Grin repo stats](https://github.com/mimblewimble/grin/pulse)
+1. Other useful stats:
+   * Number of pre-sale tokens issued: 0
+   * Size of founder's reward: Null
+   * Amount of SAFT agreements: -
+   * Advisors involved: N/A
+   * Total exchange listing fees paid: $0
 
 ## 5. Community
+1. [Forum](https://www.grin-forum.org)
+1. Main project chat is on Gitter:
+   * [Lobby](https://gitter.im/grin_community/Lobby)
+   * [Dev](https://gitter.im/grin_community/dev)
+   * [Design](https://gitter.im/grin_community/design)
+1. [Discord group](https://discord.gg/RmGhBdM), 5.5k+ members.
+1. Selected Telegram chats:
+   * [GrinHub](https://t.me/GrinCoin), 1.9k+ members
+   * [GrinFans](https://t.me/GrinFans), 1.5k+ members
+   * [GrinItalia](https://t.me/grinitalia), 500+ members
+   * [GrinCoinRussian](https://t.me/GrinCoinRussian), 400+ members
+   * [GrinMining](https://t.me/GrinMining), 250+ members
+   * [GrinPool](https://t.me/grinpool), 300 members
+1. Meetup groups:
+   * [Grin London](https://www.meetup.com/grinlondon), 230+ members
+   * [Grin Berlin](https://www.meetup.com/MimbleWimble-Grin-Berlin/), 230+ members
+   * [Bay Area Grin](https://www.meetup.com/Grin-meetup/), 110+ members
+
 
 
 ## 6. Team Structure
