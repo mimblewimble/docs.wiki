@@ -12,7 +12,7 @@ These are the tasks ahead:
 
 | release | date | coverage | measurement |
 |---------|------|----------|-------------|
-| Mainnet | 2019-01-21 | 69.87% coverage, 15834/22663 lines covered | Measured with `cargo clean; cargo tarpaulin --all` |
+| mainnet | 2019-01-21 | 69.87% coverage, 15834/22663 lines covered | Measured with `cargo clean; cargo tarpaulin --all` |
 
 ## Fuzz tests
 
