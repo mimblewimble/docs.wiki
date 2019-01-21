@@ -4,9 +4,11 @@
 
 # Grin
 
-Grin is an in-progress implementation of the MimbleWimble protocol. Many characteristics are still undefined but the following constitutes a first set of choices:
+Grin is an in-progress implementation of the MimbleWimble protocol.
 
-  * Clean and minimal implementation, aiming to stay as such.
+Here's an overview:
+
+  * Clean and minimal implementation, and aiming to stay as such.
   * Follows the MimbleWimble protocol, which provides great anonymity and scaling characteristics.
   * Cuckoo Cycle proof of work: Cuckaroo and Cuckatoo.
   * Relatively fast block time: one minute.
@@ -18,20 +20,20 @@ To learn more, read our [introduction to MimbleWimble and Grin](https://github.c
 
 ## Status
 
-Grin is quickly moving towards a [main net](https://github.com/mimblewimble/grin/milestones) release and [contributions](CONTRIBUTING.md) are welcome!
-<br>You can also check our [mailing list archives](https://lists.launchpad.net/mimblewimble/) for the latest status.
+Check [the grin project website](https://grin-tech.org/) for the latest status.
 
 ## Contributing
 
-To get involved, read our [contributing docs](https://github.com/mimblewimble/docs/wiki/Hacking-and-contributing).
+To get involved, read our [contributing docs](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md).
 
 Find us:
 
-* Chat: [Gitter](https://gitter.im/grin_community/Lobby).
+* Lobby Chat: [Gitter](https://gitter.im/grin_community/Lobby).
+* Support Chat: [Gitter](https://gitter.im/grin_community/support).
 * [Forum](https://www.grin-forum.org/)
 * [Website](https://grin-tech.org)
 * Mailing list: join the [~MimbleWimble team](https://launchpad.net/~mimblewimble) and subscribe on Launchpad.
-* News: [Twitter](https://twitter.com/grinmw). Twitter bot that scrapes headlines, mailing list, and reddit posts related to MimbleWinble/Grin.
+* News: [Twitter retweeter bot](https://twitter.com/grinmw) collects headlines, mailing list posts, and reddit posts related to MimbleWimble/Grin.
 
 ## Getting Started
 
@@ -41,7 +43,7 @@ To build and try out Grin, see the [Build Doc](https://github.com/mimblewimble/g
 
 ## Philosophy
 
-Grin likes itself small and easy on the eyes. It wants to be inclusive and welcoming for all walks of life, without judgement. Grin is terribly ambitious, but not at the detriment of others, rather to further us all. It may have strong opinions to stay in line with its objectives, which doesn't mean disrepect of others' ideas.
+Grin likes itself small and easy on the eyes. It wants to be inclusive and welcoming for all walks of life, without judgement. Grin is terribly ambitious, but not at the detriment of others, rather to further us all. It may have strong opinions to stay in line with its objectives, which doesn't mean disrespect of others' ideas.
 
 We believe in pull requests, data, and scientific research. We do not believe in unfounded beliefs.
 
