@@ -9,10 +9,23 @@ These are the tasks ahead:
 3. Copy out coverage numbers periodically here.
 
 ## Historical code coverage numbers
-Mainnet | 2019-01-21 | 69.87% coverage, 15834/22663 lines covered | Measured with `cargo clean; cargo tarpaulin --all`
+
+| release | date | coverage | measurement |
+|---------|------|----------|-------------|
+| Mainnet | 2019-01-21 | 69.87% coverage, 15834/22663 lines covered | Measured with `cargo clean; cargo tarpaulin --all` |
 
 ## Other code metrics
 Complexity metrics?
 
 ## Clippy warnings
-Running `cargo clippy -- -A clippy::precedence -A clippy::match_bool -A clippy::cast_lossless -A clippy::redundant_field_names -A clippy::trivially_copy_pass_by_ref -A clippy:clone_on_copy -A clippy::style` is (soon) almost manageable. There are still a lot of easy PRs possible for making this better. Style-only code changes are *important* to make in small chunks to not overwhelm: reviewers, others people's PRs (better not change code style in files while someone else is working on them if at all possible), and to not risk causing some obscure bug that nobody knows where it could've come from.
+Running
+
+`cargo clippy -- -A clippy::precedence -A clippy::match_bool -A clippy::cast_lossless -A clippy::redundant_field_names -A clippy::trivially_copy_pass_by_ref -A clippy:clone_on_copy -A clippy::style` 
+
+is (soon) almost manageable.
+
+There are still a lot of easy PRs possible for making this better.
+
+Note that style-only code changes are not always welcome. Take care to make any such commits in smaller chunks. This avoids causing too large chunks of work for reviewers, others' working on PRs (*), and to spread the risk of causing some obscure bug that nobody knows where it could've come from at least over a longer period of time. Optimally the code coverage would be high enough that most bugs are caught before merge. We still have some bugs getting past the Travis CI guardpost, so if you can write tests, both positive and negative, come to the dev gitter chat and ask for directions on where tests are most sorely needed.
+
+(*) Basically we avoid changing code style in files while someone else is working on them.
