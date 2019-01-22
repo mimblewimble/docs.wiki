@@ -18,7 +18,9 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
   * [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
   * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
 * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
+
 # Marketplaces
+* [bitcointalk.org](https://bitcointalk.org/index.php?topic=5098450.0) accepts Grin for forum payments
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by [@0xb100d](https://twitter.com/0xb100d)
 
 # Miners
