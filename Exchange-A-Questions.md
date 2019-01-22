@@ -39,12 +39,12 @@
    * [Grinexplorer](https://grinexplorer.net)
 1. [Grin repo stats](https://github.com/mimblewimble/grin/pulse)
 1. Other useful stats:
-   * Number of pre-sale tokens issued: 0
-   * Size of founder's reward: Null
-   * Amount of SAFT agreements: -
-   * Advisors involved: N/A
+   * Number of pre-sale tokens issued: None
+   * Size of founder's reward: None
+   * Amount of SAFT agreements: None
+   * Advisors involved: Not applicable
    * Total exchange listing fees paid: $0
-   * Marketing & Promotion budget: $0
+   * Marketing & Promotion budget: $0 -- grin is aiming for organic growth 
 
 ## 5. Community
 1. [Forum](https://www.grin-forum.org)
