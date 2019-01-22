@@ -45,6 +45,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with Grinbox and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Development is on-going...
+* [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin client, built using Electron
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Work-in-Progresses
