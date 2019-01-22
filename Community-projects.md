@@ -16,7 +16,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi) ([_floonet_](https://floonet.grinexplorer.net/))
   * [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
-  * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version)) by xiaojay@gmail.com
+  * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
 * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
 # Marketplaces
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by [@0xb100d](https://twitter.com/0xb100d)
