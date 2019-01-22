@@ -5,6 +5,9 @@ This page is intended to provide basic instructions on how to get started runnin
 * Linux (x86-64 only) or MacOS
 * Relatively recent hardware
 * Some Linux command line knowledge very helpful
+* rust 1.31+ (use [rustup]((https://www.rustup.rs/))- i.e. `curl https://sh.rustup.rs -sSf | sh; source $HOME/.cargo/env`)
+  * if rust is already installed, you can simply update version with `rustup update`
+
 
 ## Downloading the Software
 
