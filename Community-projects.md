@@ -42,16 +42,15 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Sparkpool](https://sparkpool.com)
 
 # Wallets
-* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
-* [Grinbox](http://grinbox.io) A transaction building service for Grin (for "offline" txs), currently under development.
-* [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with Grinbox and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
-* [Grin Web Wallet](https://github.com/mimblewimble/grin-web-wallet) A Grin wallet with a GUI.
+* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet. (Work-in-progress [GUI](https://github.com/mimblewimble/grin-web-wallet))
+* [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](http://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Development is on-going...
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin client, built using Electron
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
-# Work-in-Progresses
- * [Grin implementation in C++ for Windows](https://github.com/GrinPlusPlus/GrinPlusPlus)
- * [Grin implementation in C#](https://github.com/dandcg/grin-dotnet)
- * [Grin implementation in Go](https://github.com/dblokhin/gringo)
+# Other services
+* [Grinbox](http://grinbox.io), a transaction building service for Grin (for "offline" txs), currently under development.
+ * [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node implementation in C++ for Windows
+ * [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C#
+ * [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go
  * [Installation Script](https://github.com/jackrack/vault712) by JackRack
