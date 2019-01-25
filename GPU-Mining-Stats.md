@@ -4,30 +4,32 @@ Floonet and Mainnet will accept cuckaroo29 and cuckatoo31+. [For wallet and mini
 Table for all to contribute their mining stats as they become available.
 
 ## Cuckaroo29
-| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
-|---|---:|---|---|---:|---:|---|
-| RTX 2080ti | 1 | floo | grin-miner 0.5.0 | 6.1 | 240 | nvidia-smi |
-| RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | |
-| GTX 1070ti | 1 | T4 | grin-miner 0.4.0| 2.7 |180 | |
-| RTX 2080 | 1 | T4 | grin-miner 0.4.2 | 4.73 | 225 | 
-| RTX 2070 | 1 | T4 | grin-miner 0.4.2 | 3.70 | 175 | 
-| GTX 1080ti | 1 | T4 | grin-miner 0.4.2 | 4.08 | 220 | 
-| GTX 1070ti | 1 | T4 | grin-miner 0.4.2 | 2.79 | 150 | 
-| GTX 1070 | 6 | floo | grin-miner 0.5.0 | 15 | 775 | sum of nvidia-smi -q -d POWER |
-| GTX 1070 | 7 | floo | grin-miner 0.5.0 | 19 | 840 | sum of nvidia-smi -q -d POWER |
-| GTX 1060 6GB | 1 | floo | grin-miner 0.5.0 | 1.9 | 96 | sum of nvidia-smi -q -d POWER |
-| Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | 300 | nvidia-smi|
-| Tesla V80 | 1 | floo | grin-miner 0.5.1 | 0.733 | 149 | nvidia-smi|
-| RX 470 8GB | 4 | floo | GrinGoldMiner | 4 | 200 |gpuz|
-| RX 570 8GB | 1 | floo | grin-miner 0.5.2 | 0.835 | n/a | 
-| P106-100 | 1 | floo | grin-miner 0.5.1 | 1.94 | 113 | nvidia-smi |
-| P106-100 | 8 | floo | grin-miner 0.5.1 | 15.16 | 822 | nvidia-smi |
-|1070ti | 1 | floo | grin-gold-miner 2.2 | 3.4 | 140 | total rig power/6, from wall |
-| GTX 1080 | 1 | floo | grin-miner 0.5.2 | 3.0 | 164 | nvidia-smi |
-| RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | 
-| RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a |
-| Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a |
-| R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a |
+| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | Settings | CPU |
+|---|---:|---|---|---:|---:|---|---|---|
+| RTX 2080ti | 1 | floo | grin-miner 0.5.0 | 6.1 | 240 | nvidia-smi | | |
+| RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | | | |
+| GTX 1070ti | 1 | T4 | grin-miner 0.4.0| 2.7 |180 | | | |
+| RTX 2080 | 1 | T4 | grin-miner 0.4.2 | 4.73 | 225 | | |
+| RTX 2070 | 1 | T4 | grin-miner 0.4.2 | 3.70 | 175 | | | 
+| GTX 1080ti | 1 | T4 | grin-miner 0.4.2 | 4.08 | 220 | | | 
+| GTX 1070ti | 1 | T4 | grin-miner 0.4.2 | 2.79 | 150 | | | 
+| GTX 1070 | 6 | floo | grin-miner 0.5.0 | 15 | 775 | sum of nvidia-smi -q -d POWER | | |
+| GTX 1070 | 7 | floo | grin-miner 0.5.0 | 19 | 840 | sum of nvidia-smi -q -d POWER | | |
+| GTX 1060 6GB | 1 | floo | grin-miner 0.5.0 | 1.9 | 96 | sum of nvidia-smi -q -d POWER | | |
+| Tesla V100 | 1 | floo | grin-miner 0.5.1 | 6.1 | 300 | nvidia-smi| | |
+| Tesla V80 | 1 | floo | grin-miner 0.5.1 | 0.733 | 149 | nvidia-smi| | |
+| RX 470 8GB | 4 | floo | GrinGoldMiner | 4 | 200 |gpuz| | |
+| RX 570 8GB | 1 | floo | grin-miner 0.5.2 | 0.835 | n/a | | |
+| P106-100 | 1 | floo | grin-miner 0.5.1 | 1.94 | 113 | nvidia-smi | | |
+| P106-100 | 8 | floo | grin-miner 0.5.1 | 15.16 | 822 | nvidia-smi | | |
+|1070ti | 1 | floo | grin-gold-miner 2.2 | 3.4 | 140 | total rig power/6, from wall | | |
+| GTX 1080 | 1 | floo | grin-miner 0.5.2 | 3.0 | 164 | nvidia-smi | | |
+| RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | | |
+| RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a | | |
+| RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k |
+| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k |
+| Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a | | |
+| R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a | | |
 
 ## Cuckatoo31
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
