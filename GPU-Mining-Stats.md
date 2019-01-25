@@ -4,7 +4,7 @@ Floonet and Mainnet will accept cuckaroo29 and cuckatoo31+. [For wallet and mini
 Table for all to contribute their mining stats as they become available.
 
 ## Cuckaroo29
-| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | Settings | Env |
+| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | GPU Settings | Env |
 |---|---:|---|---|---:|---:|---|---|---|
 | RTX 2080ti | 1 | floo | grin-miner 0.5.0 | 6.1 | 240 | nvidia-smi | | |
 | RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | | | |
