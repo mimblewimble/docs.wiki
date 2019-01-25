@@ -4,7 +4,7 @@ Floonet and Mainnet will accept cuckaroo29 and cuckatoo31+. [For wallet and mini
 Table for all to contribute their mining stats as they become available.
 
 ## Cuckaroo29
-| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | Settings | CPU |
+| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | Settings | Env |
 |---|---:|---|---|---:|---:|---|---|---|
 | RTX 2080ti | 1 | floo | grin-miner 0.5.0 | 6.1 | 240 | nvidia-smi | | |
 | RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | | | |
@@ -26,8 +26,8 @@ Table for all to contribute their mining stats as they become available.
 | GTX 1080 | 1 | floo | grin-miner 0.5.2 | 3.0 | 164 | nvidia-smi | | |
 | RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | | |
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a | | |
-| RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k |
-| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k |
+| RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k, Win 10, Adrenaline 18.12.x |
+| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, Win 10, Adrenaline 18.12.x |
 | Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a | | |
 | R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a | | |
 
