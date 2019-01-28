@@ -151,7 +151,7 @@ Yes. You're then essentially contributing 10% of all the network mining power.
 ## Using the CLI Wallet
 
 ### What do I need to do in order to be able to receive grins?
-1. Set `api_listen_interface = "0.0.0.0"` in your `grin.toml` configuration file.  
+1. Set `api_listen_interface = "0.0.0.0"` in your `grin-wallet.toml` configuration file.  
 1. Ensure port 13415 is open on the device that is to receive grins.
 
 ### How can I check if the port is open?
@@ -160,7 +160,7 @@ Visit http://canyouseeme.org from your device and follow instructions.
 ###  My port is closed, what do I do? 
 Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions. Some have also had success setting up mapping using the [portmapper](https://github.com/kaklakariada/portmapper) tool behind a router they don't know the admin password to.
 
-### My port is open, I've edited my grin.toml file. How can I get some grins? Is there a faucet?
+### My port is open, I've edited my grin-walelt.toml file. How can I get some grins? Is there a faucet?
 If you `curl gringod.info`, it will send some grins to the originating IP:13415. Alternatively you can either mine some grins yourself or join the gitter chat and ask someone to send you some to your IP:13415.
 
 ### What is “Immature Coinbase”?  
