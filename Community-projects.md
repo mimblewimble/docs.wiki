@@ -7,11 +7,11 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [ChainRift](https://www.chainrift.com/)
 * [Galleon](https://galleon.exchange/)
-* [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751)
+* [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
 * [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
-* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/)
+* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
