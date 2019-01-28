@@ -6,9 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jan 25 2019: PoW#56
+# Feb 01 2019: PoW#57
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+# Jan 25 2019: PoW#56
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [26 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-19..2019-01-25+) in the past week, by 13 unique contributors.
+* [Development meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190122-meeting-development.md): v.1.1.0 planning, pull request review process, release work processes, and mainnet retrospective.
+* [Live stream URL](https://www.youtube.com/watch?v=wftY1qZl-Fw) for GrinconUS is up.
+* [San Francisco meetup on Tuesday Jan 29](https://www.meetup.com/Grin-meetup/events/257148808/), come and say hello.
+* [Berlin meetup announced](https://www.meetup.com/MimbleWimble-Grin-Berlin/events/258289958/) for Feb 7.
+* Grinbox is now [open sourced](https://medium.com/vault713/opening-up-grinbox-a40ba1090bcd) and has integration documentation.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jan 18 2019: PoW#55
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
