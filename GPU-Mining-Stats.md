@@ -8,7 +8,7 @@ Table for all to contribute their mining stats as they become available.
 |---|---:|---|---|---:|---:|---|---|---|
 | RTX 2080ti | 1 | floo | grin-miner 0.5.0 | 6.1 | 240 | nvidia-smi | | |
 | RTX 2080 | 5 | T4 | grin-miner 0.4.0 | 25 | 1125 | | | |
-| RTX 2080 | 2 | Mainnet | grin-miner 1.0.2 | 4.7 | 350 | nvidia-smi | | Intel Xeon E5-2609v4 1.7 GHz, 32 GB RAM, 480 GB SSD, 1 Gbps Port |
+| RTX 2080 | 2 | Mainnet | grin-miner 1.0.2 | 9.2 | 350 | nvidia-smi | | Intel Xeon E5-2609v4 1.7 GHz, 32 GB RAM, 480 GB SSD, 1 Gbps Port |
 | GTX 1070ti | 1 | T4 | grin-miner 0.4.0| 2.7 |180 | | | |
 | RTX 2080 | 1 | T4 | grin-miner 0.4.2 | 4.73 | 225 | | | |
 | RTX 2070 | 1 | T4 | grin-miner 0.4.2 | 3.70 | 175 | | | |
