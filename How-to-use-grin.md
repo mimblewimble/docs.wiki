@@ -1,3 +1,24 @@
+___ This page is somewhat outdated -- see links on the right for the most updated instructions!! ___
+
+# Introduction
+
+A grin node is the base component of grin. It keeps a copy of the grin chain and allows you to send and receive transactions.
+
+With some configuration or additional work, you can also enable a stratum server, and then you can mine grin if you have a recent GPU with around 6-8GB or more graphics memory. GPUs with 12GB or more very fast DRAM have a huge advantage, so before spending a lot of electricity, please come join the mining forums and get a feeling for where grin can help you or where you can help grin. And thank you for participating!
+
+# Supported platforms
+
+Linux and MacOS is to be expected to be fully functional.
+Or else it is a bug to be reported.
+Any problems installing or running grin? Then please become part of our [support community chat](https://gitter.im/grin_community/support).
+
+
+# Install
+Most users should install the binary release.
+You can also build from source, and if you have some problem to debug, you will probably be asked to try if the bug occurs also on the latest grin version that you have to build from source.
+
+# Running
+
 Running grin can be as simple as
 ```
 target/release/grin
@@ -19,7 +40,7 @@ Configure grin using `grin-server.toml` and/or `grin-wallet.toml` on the command
 At startup, grin looks for a configuration file called `grin-server.toml` and/or `grin-wallet.toml` in the following places in the following order, using the first one it finds:
 
 1. The current working directory
-2. {USER_HOME}/.grin
+2. {USER_HOME}/.grin/{main,floo}/
 
 Command line switches can be used to override settings in these configuration files.
 
