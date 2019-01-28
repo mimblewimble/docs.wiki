@@ -12,7 +12,7 @@
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [Grin & MimbleWimble](https://github.com/mimblewimble/grin/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [Roadmap](https://github.com/mimblewimble/grin/milestones)
+- [Planned releases (Roadmap)](https://github.com/mimblewimble/grin/milestones)
 - [Code of Conduct](https://github.com/mimblewimble/grin/blob/master/CODE_OF_CONDUCT.md)
 
 **Contributing**
