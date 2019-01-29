@@ -6,6 +6,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [ChainRift](https://www.chainrift.com/)
+* [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Galleon](https://galleon.exchange/)
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
