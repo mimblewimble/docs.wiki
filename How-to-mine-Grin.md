@@ -93,7 +93,7 @@ Comment out the CPU plugin configuration as follows (by adding # in front of eac
 Then, uncomment the following lines (remove the #in front of each line):
 ```toml
 [[mining.miner_plugin_config]]
-plugin_name = “cuckaroo_cuda_29”
+plugin_name = "cuckaroo_cuda_29"
 [mining.miner_plugin_config.parameters]
 device = 0
 ```
