@@ -28,22 +28,23 @@ Table for all to contribute their mining stats as they become available.
 | RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | | | |
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a | | | |
 | RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
-| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, Win 10, Adrenaline 18.12.x |
+| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
 | Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a | | | |
 | Vega 64 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 3.13 | 161 | wall | 1500/800 (mem_p3 disabled) @ 830mv | i7 8700k, 16GB, Win 10, Adrenaline 18.12.x |
 | Vega 64 8GB | 1 | Mainnet | GrinPro 1.0 | 3.31 | 168 | wall | 1500/800 (mem_p3 disabled) @ 830mv | i7 8700k, 16GB, Win 10, Adrenaline 18.12.x |
 | R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a | | |
 
 ## Cuckatoo31
-| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
-|---|---:|---|---|---:|---:|---|
-| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (OCL)| 0.0623 | | 
-| AMD RX 580 | 1 | FlooNet | grin-miner (OCL) | 0.0653 | | 
-| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (CUDA)| 0.0628 | |
-| Nvidia GTX 1080ti | 1 | FlooNet | grin-miner (CUDA)| 0.522 | 240 | nvidia-smi |
-| Nvidia RTX 2080ti | 1 | FlooNet | grin-miner (CUDA)| 1.7 | |
-| Nvidia Tesla V100 | 1 | FlooNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.325 (DNEPS_A=133 -DNEPS_B=88 ) |300 |
-| Nvidia GTX 1080ti | 2 | MainNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.06 | 460W|
+| GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption | GPU Settings | Env |
+|---|---:|---|---|---:|---:|---|---|---|
+| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (OCL)| 0.0623 | | | | |
+| AMD RX 580 | 1 | FlooNet | grin-miner (OCL) | 0.0653 | | | | |
+| Nvidia GTX 1080 | 1 | FlooNet | grin-miner (CUDA)| 0.0628 | | | | |
+| Nvidia GTX 1080ti | 1 | FlooNet | grin-miner (CUDA)| 0.522 | 240 | nvidia-smi | | |
+| Nvidia RTX 2080ti | 1 | FlooNet | grin-miner (CUDA)| 1.7 | | | | |
+| Nvidia Tesla V100 | 1 | FlooNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.325 (DNEPS_A=133 -DNEPS_B=88 ) |300 | | | |
+| Nvidia GTX 1080ti | 2 | MainNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.06 | 460W| | | |
+| Vega 64 8GB | 1 | Mainnet | kbminer 0.7.0 | 0.438 | 165 | wall | 1500/800 @ 830mv | i7 8700k, 16GB, Ubuntu Server 18.04, amdgpu-pro 18.50 |
 
 ## Cuckatoo30 (outdated)
 | GPU Model | # of GPUs | Network | Miner used | Graphs per Second (GPS) | Power consumption (W) | Method used to measure power consumption |
