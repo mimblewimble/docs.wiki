@@ -45,6 +45,7 @@ Table for all to contribute their mining stats as they become available.
 | Nvidia RTX 2080ti | 1 | FlooNet | grin-miner (CUDA)| 1.7 | | | | |
 | Nvidia Tesla V100 | 1 | FlooNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.325 (DNEPS_A=133 -DNEPS_B=88 ) |300 | | | |
 | Nvidia GTX 1080ti | 2 | MainNet | grin-miner (cuckatoo_mean_cuda_gtx_31)| 1.06 | 460W| | | |
+| Vega 64 8GB | 1 | Mainnet | grin-miner | 0.197 | 145 | wall | 1500/800 @ 880mv | i7 8700k, 16GB, Ubuntu Server 18.04, amdgpu-pro 18.50 |
 | Vega 64 8GB | 1 | Mainnet | kbminer 0.7.0 | 0.438 | 165 | wall | 1500/800 @ 830mv | i7 8700k, 16GB, Ubuntu Server 18.04, amdgpu-pro 18.50 |
 
 ## Cuckatoo30 (outdated)
