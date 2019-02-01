@@ -28,10 +28,11 @@ Table for all to contribute their mining stats as they become available.
 | RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | | | |
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a | | | |
 | RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
-| RX 580 8GB | 1 | Mainnet | GrinPro 1.0 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
+| RX 580 8GB | 1 | Mainnet | GrinPro 1.1 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
 | Vega 56 8GB | 1 | floo | grin-miner 0.5.3 | 2.94 | n/a | | | |
+| Vega 56 8GB | 1 | Mainnet | GrinPro 1.1 | 3.21 | | | 1475/800 (mem_p3 disabled) @ 845mv | i7 2700k, 8GB, Win 10, Adrenaline 18.12.x |
 | Vega 64 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 3.13 | 161 | wall | 1500/800 (mem_p3 disabled) @ 830mv | i7 8700k, 16GB, Win 10, Adrenaline 18.12.x |
-| Vega 64 8GB | 1 | Mainnet | GrinPro 1.0 | 3.31 | 168 | wall | 1500/800 (mem_p3 disabled) @ 830mv | i7 8700k, 16GB, Win 10, Adrenaline 18.12.x |
+| Vega 64 8GB | 1 | Mainnet | GrinPro 1.1 | 3.39 | 168 | wall | 1500/800 (mem_p3 disabled) @ 830mv | i7 8700k, 16GB, Win 10, Adrenaline 18.12.x |
 | R9 390 8GB | 1 | floo | GrinGoldMiner | 1.6 | n/a |n/a | | |
 
 ## Cuckatoo31
