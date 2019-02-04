@@ -34,6 +34,10 @@ sumtrees/rangeproof  The PMMR is just a prunable tree. The summation isn't used.
 sumtrees/utxo Summation, Merklish tree of all valid UTXOs
 ````
 
+# In-memory cached data
+
+The txpool and reorg-cache (simply a list of recent transactions) are kept in-menory only, since after restart they are likely to be stale anyway, and to avoid code complexity.
+
 # Understanding kernels
 
 @dmdeemer pasted https://pastebin.com/aCdznJW1 and there was a Lobby discussion with @tromp
