@@ -6,8 +6,21 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Feb 01 2019: PoW#57
+# Feb 08 2019: PoW#58
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Feb 01 2019: PoW#57
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [18 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-26..2019-02-01+) in the past week, by 10 unique contributors.
+* [Grin v1.0.1](https://www.grin-forum.org/t/grin-v1-0-1-released/3765) is out.
+* It took a [small little nudge](https://www.grin-forum.org/t/solved-early-disappointments/3682) but Yeastplume's funding has now been closed. Thanks to all the supporters for contributing to the project.
+* Meanwhile @yeastplume has been hard at work getting [Grin running on windows](https://twitter.com/yeastplume/status/1091374644664418304?s=12). 
+* @quentinlesceller gave a [Grin talk](https://youtu.be/XckwEw8FyEA?t=652) at Stanford Blockchain Conference. 
+* [Governance meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190129-meeting-governance.md): Fund transparency report, Promoting continuous donations, Grin stackexchange
+* Who will buy the first Grin pizza, you ask? Sheesh, we got our own [pizza delivery service](https://grin.pizza) up in this.
+* Oh and we got forked. Twice. In the same day! And then the two forks started [trash talking](https://twitter.com/cryptochrisw/status/1091487015500218368?s=12) one another. ツ
+* [Berlin meetup this week](https://www.meetup.com/MimbleWimble-Grin-Berlin/events/258289958/) on Feb 7 - come say hi!
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jan 25 2019: PoW#56
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
