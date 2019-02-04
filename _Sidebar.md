@@ -18,7 +18,7 @@
 **Contributing**
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
-- [Code coverage and metrics](Code-metrics)
+- [Code coverage and metrics](Code-coverage-and-metrics)
 
 **Mining**
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
