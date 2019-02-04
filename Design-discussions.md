@@ -38,6 +38,8 @@ sumtrees/utxo Summation, Merklish tree of all valid UTXOs
 
 The txpool and reorg-cache (simply a list of recent transactions) are kept in-menory only, since after restart they are likely to be stale anyway, and to avoid code complexity.
 
+Discussion [here](https://gitter.im/grin_community/dev?at=5c4ef48c1b62f12650615e74) about these caches.
+
 # Understanding kernels
 
 @dmdeemer pasted https://pastebin.com/aCdznJW1 and there was a Lobby discussion with @tromp
