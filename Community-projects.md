@@ -21,7 +21,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
   * [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
   * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
 * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
-* [Blockscan](https://grin.blockscan.com/): made by the same team behind *Etherscan*.
+* [Blockscan](https://grin.blockscan.com/) by the same team behind *Etherscan*
 
 # Marketplaces
 * [bitcointalk.org](https://bitcointalk.org/index.php?topic=5098450.0) accepts Grin for forum payments
@@ -46,9 +46,9 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Sparkpool](https://sparkpool.com)
 
 # Wallets
-* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet. (Work-in-progress [GUI](https://github.com/mimblewimble/grin-web-wallet))
+* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](http://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
-* [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Development is on-going...
+* [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin client, built using Electron
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
