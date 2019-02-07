@@ -4,10 +4,6 @@ RECENT CHANGES:
 
 # Grin Wallet API Guide
 - [General Information](#general-information)
-    - [Configuration](#wallet-configuration)
-    - [Data Directory](#data-directory)
-    - [Logging Output](#logging-output)
-    - [API Password](#api-password)
 - [Wallet Sending via API](#wallet-send-apis)
     - [HTTP/s](#http-method)
     - [File](#file-method)
@@ -125,6 +121,23 @@ $ tree  ~/.grin/main/wallet_data/
 │   ├── b55a062a-32b4-45d1-b4d9-f921f922555a.grintx
 │   └── edea1387-a797-4a50-92b5-4cdadfae6052.grintx
 └── wallet.seed
+
+### 5. Log Output
+I suggest to enable both stdout and file log, as follows. And `stdout_log_level = "Info"`, the "Info" level is better than "Warning" level for stdout, because with this you will get some immediate useful feedbacks when using some grin wallet command.
+```
+#whether to log to stdout
+log_to_stdout = true
+
+#log level for stdout: Error, Warning, Info, Debug, Trace
+stdout_log_level = "Info"
+
+#whether to log to a file
+log_to_file = true
+
+#log level for file: Error, Warning, Info, Debug, Trace
+file_log_level = "Debug"
+```
+
 ```
 
 [To Be Completed]
