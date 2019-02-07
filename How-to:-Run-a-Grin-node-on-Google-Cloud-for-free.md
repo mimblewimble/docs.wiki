@@ -130,9 +130,9 @@ _Note: Your external IP is [ephemeral](https://cloud.google.com/compute/docs/ip-
 
 # Syncing a mainnet Grin node
 To sync and use a mainnet grin node and wallet, perform the above steps with the following modifications:
-- ommit the `--floonet` flag when running `./grin`
+- omit the `--floonet` flag when running `./grin`
 - substitute `floo` with `main` when navigating directories and managing tmux sessions
-- when changing the instance firewall rules, open port `3415` instead of `13415` (`--rules=tcp:3415`)
+- create a different firewall rule for the mainnet port: `gcloud compute firewall-rules create main-wallet-port --direction=INGRESS --action=ALLOW --rules=tcp:3415 --target-tags=grin-node`
 
 
 # Future work
