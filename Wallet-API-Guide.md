@@ -259,7 +259,67 @@ $ data=`cat post_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owne
 
 **Note**: In above usage demo, I use `?fluff` to bypass the Dandelion relay, but it's not proposed.
 
-Then, in normal case, a wallet sending (payment) is done. We will discuss how to handle some exception cases in  [How to Collaborate Sending and Query](#send-and-query).
+Then, in normal case, a wallet sending (payment) is done. We will discuss how to handle the exception cases in  [How to Collaborate Sending and Query](#send-and-query).
+
+## File Method
+
+For some use cases, the `file` method is useful. For example, payment by email, or by file download/upload plus a `finalize` step, in which case the user will login to the website and request a payout, and then download a raw transaction file, then execute a `receive` on his/her local Grin wallet, and then upload the output file, and the website will call the `finalize` once the uploading is completed, and call the last step `post`. Payment by email is similar.
+
+### 1st Step
+Construct a JSON format parameters.
+
+For example:
+```
+{
+  "amount": 120000000, 
+  "minimum_confirmations": 10,
+  "method": "file",
+  "dest": "file1.json",
+  "max_outputs": 2,
+  "num_change_outputs": 1,
+  "selection_strategy_is_use_all": true
+}
+```
+
+**Note**: the generated file `file1.json` will be in the same folder as you run the `grin wallet owner_api`.
+
+### 2nd Step
+This should be executed by the payment receiver! Remember that the Grin transaction is an **interactive procedure**.
+
+Suppose the payee already downloaded the file `file1.json`, and ask him/her to run following command on his local wallet:
+
+```
+$ grin wallet receive -i file1.json
+```
+and this command will generate file `file1.json.response`, in the same folder as `file1.json`.
+
+Then the payee need upload this `file1.json.response` file to the payer.
+
+### 3rd Step
+Once the payer received above uploaded file `file1.json.response`, call the `finalize_tx` API with the file. For detailed info about this API, refer to [finalize_tx API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-finalize-tx).
+
+Still use `curl` to simulate this API call:
+
+```
+$ data=`cat file1.json.response`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/finalize_tx -d "$data" 2>/dev/null  | jq
+```
+
+The output format is similar as the output of `issue_send_tx` API output, so I will not paste here.
+
+### 4th Step
+We need call the `post_tx` API with the `finalize_tx` API outputs from 3rd step. Refer to detailed info in [Post Tx API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-post-tx).
+
+Suppose we save above JSON format output as a file `post_tx_2.json`, then, let's still use `curl` to simulate this API call:
+
+```
+$ data=`cat post_tx-2.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/post_tx?fluff  -d "$data" 2>/dev/null  
+```
+
+Same comments as before about the `?fluff`.
+
+Then, in normal case, a wallet sending (payment) is done. We will discuss how to handle the exception cases in  [How to Collaborate Sending and Query](#send-and-query).
+
+
 
 [To Be Completed]
 
