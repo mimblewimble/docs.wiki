@@ -90,7 +90,7 @@ Have a fully synced node up and running? Congrats, you're a Grin user! Time to r
 
 On your physical machine, open a [Cloud Shell](https://cloud.google.com/shell/) console window, and set up a firewall rule to allow ingress tcp connections on port 13415 to `grin-node1` so you can receive communication from other grin wallets:
 ```
-gcloud compute firewall-rules create grin-wallet-port --direction=INGRESS --action=ALLOW --rules=tcp:13415 --target-tags=grin-node
+gcloud compute firewall-rules create floo-wallet-port --direction=INGRESS --action=ALLOW --rules=tcp:13415 --target-tags=grin-node
 ```
 Also obtain the internal and external IPs of your instance and write them down:
 ```
@@ -112,7 +112,7 @@ tmux new -s floo-wl
 ./grin --floonet wallet listen
 ```
 
-Detatch from the wallet listener, and you're now ready to receive floonet grins. Try asking the GrinGod faucet for some. In a new terminal window on `grin-node1` whilst your node and wallet listener are still running:
+Detach from the wallet listener, and you're now ready to receive floonet grins. Try asking the GrinGod faucet for some. In a new terminal window on `grin-node1` whilst your node and wallet listener are still running:
 ```
 curl gringod.info
 ```
