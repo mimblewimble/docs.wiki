@@ -5,7 +5,7 @@ RECENT CHANGES:
 # Grin Wallet API Guide
 - [General Information](#general-information)
 - [Wallet Sending via API](#wallet-sending-via-api)
-    - [HTTP/s](#http-method)
+    - [HTTP/s](#https-method)
     - [File](#file-method)
     - [Keybase](#keybase-method)
 - [Wallet Query via API](#wallet-query-apis)
@@ -248,7 +248,18 @@ The output example:
 }
 ```
 
+### 3rd Step
+Call the `post_tx` API with above outputs from 2nd step. Refer to detailed info in [Post Tx API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-post-tx).
 
+Suppose we save above JSON format output as a file `post_tx_1.json`, then, let's still use `curl` to simulate this API call:
+
+```
+$ data=`cat post_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/post_tx?fluff  -d "$data" 2>/dev/null  
+```
+
+**Note**: In above usage demo, I use `?fluff` to bypass the Dandelion relay, but it's not proposed.
+
+Then, in normal case, a wallet sending (payment) is done. We will discuss how to handle some exception cases in  [How to Collaborate Sending and Query](#send-and-query).
 
 [To Be Completed]
 
