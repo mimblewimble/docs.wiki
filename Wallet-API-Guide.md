@@ -152,7 +152,9 @@ $ grin wallet owner_api
 
 ## Http/s Method
 
-1. Construct a Json format parameters.
+### 1st Step
+Construct a JSON format parameters.
+
 For example:
 ```
 {
@@ -173,6 +175,78 @@ Some additional notes on above parameters:
 3. `"dest": "https://demo.grin.icu:3415"` here is using https. If you need use http, just modify the url as `http://...`.
 4. For a simple case, normally we have one change output for self and another output for payee, that's why in this example I set it as `"max_outputs": 2` and `"num_change_outputs": 1`.
 5. `"selection_strategy_is_use_all": true` is the proposed setting (to make the chain has the minimum UTXO sets). But if you have multiple payments need to be done quickly, you can set it as `false`. Because with `true`, we will get all the balance locked until current transaction is confirmed on the chain (that's 10 blocks or about 10 minutes). With `"selection_strategy_is_use_all": false`, only part of UTXOs (sum up to be able to pay the amount) will be used.
+
+### 2nd Step
+Call the `issue_send_tx` API with above parameters.
+
+Let's use `curl` for a demo here on calling this API, if we save above JSON parameters into a file `issue_send_tx-1.json`:
+```
+$ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/issue_send_tx  -d "$data" 2>/dev/null  | jq
+```
+
+**Note**: In production environment with API secret, the above `curl` would be `curl -0 -XGET -u grin:"$api_secret" http://... `, i.e. add `-u grin:password`.
+
+The output example:
+```
+{
+  "num_participants": 2,
+  "id": "8ba033b6-3e05-4cad-81ec-937f3056b1e8",
+  "tx": {
+    "offset": [...],
+    "body": {
+      "inputs": [
+        {
+          "features": "Plain",
+          "commit": [...],
+        }
+      ],
+      "outputs": [
+        {
+          "features": "Plain",
+          "commit": [...],
+          "proof": [...],
+        },
+        {
+          "features": "Plain",
+          "commit": [...],
+          "proof": [...],
+       }
+      ],
+      "kernels": [
+        {
+          "features": "HeightLocked",
+          "fee": 8000000,
+          "lock_height": 18187,
+          "excess": [...],
+          "excess_sig": [..],
+       }
+      ]
+    }
+  },
+  "amount": 110000000,
+  "fee": 8000000,
+  "height": 18187,
+  "lock_height": 18187,
+  "participant_data": [
+    {
+      "id": 0,
+      "public_blind_excess": [...],
+      "public_nonce": [...],
+      "part_sig": [...],
+      "message": null,
+      "message_sig": null
+    },
+    {
+      "id": 1,
+      "public_blind_excess": [...],
+      "public_nonce": [...],
+      "part_sig": [...],
+      "message": null,
+      "message_sig": null
+     }
+  ]
+}
+```
 
 
 
