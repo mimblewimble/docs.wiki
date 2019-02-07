@@ -4,7 +4,7 @@ RECENT CHANGES:
 
 # Grin Wallet API Guide
 - [General Information](#general-information)
-- [Wallet Sending via API](#wallet-send-apis)
+- [Wallet Sending via API](#wallet-sending-via-api)
     - [HTTP/s](#http-method)
     - [File](#file-method)
     - [Keybase](#keybase-method)
@@ -139,6 +139,40 @@ log_to_file = true
 #log level for file: Error, Warning, Info, Debug, Trace
 file_log_level = "Debug"
 ```
+
+# Wallet Sending via API
+
+Before we can call the following wallet API, we need run a grin wallet listening on owner api:
+```
+$ grin wallet owner_api
+
+```
+
+**Note**: please run this `grin wallet owner_api` command from a designed folder and which folder will also be used to store some possible temporary files (when using `file` method).
+
+## Http/s Method
+
+1. Construct a Json format parameters.
+For example:
+```
+{
+  "amount": 110000000, 
+  "minimum_confirmations": 10,
+  "method": "http",
+  "dest": "https://demo.grin.icu:3415",
+  "max_outputs": 2,
+  "num_change_outputs": 1,
+  "selection_strategy_is_use_all": true
+}
+```
+For the detailed parameter description, please refer to [issue_send_tx API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-issue-send-tx).
+
+Some additional notes on above parameters:
+1. `amount` is using Nano Grin as unit, i.e. 10^-9 Grin. For example, the amount `110000000` here means `0.11` Grin coins.
+2. both https and https share the same `method` name: `http`.
+3. `"dest": "https://demo.grin.icu:3415"` here is using https. If you need use http, just modify the url as `http://...`.
+4. For a simple case, normally we have one change output for self and another output for payee, that's why in this example I set it as `"max_outputs": 2` and `"num_change_outputs": 1`.
+5. `"selection_strategy_is_use_all": true` is the proposed setting (to make the chain has the minimum UTXO sets). But if you have multiple payments need to be done quickly, you can set it as `false`. Because with `true`, we will get all the balance locked until current transaction is confirmed on the chain (that's 10 blocks or about 10 minutes). With `"selection_strategy_is_use_all": false`, only part of UTXOs (sum up to be able to pay the amount) will be used.
 
 
 
