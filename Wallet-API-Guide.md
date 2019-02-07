@@ -121,9 +121,11 @@ $ tree  ~/.grin/main/wallet_data/
 │   ├── b55a062a-32b4-45d1-b4d9-f921f922555a.grintx
 │   └── edea1387-a797-4a50-92b5-4cdadfae6052.grintx
 └── wallet.seed
+```
 
 ### 5. Log Output
 I suggest to enable both stdout and file log, as follows. And `stdout_log_level = "Info"`, the "Info" level is better than "Warning" level for stdout, because with this you will get some immediate useful feedbacks when using some grin wallet command.
+
 ```
 #whether to log to stdout
 log_to_stdout = true
