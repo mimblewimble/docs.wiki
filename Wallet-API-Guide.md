@@ -30,7 +30,16 @@ By default, the wallet configuration file `~/.grin/main/grin-wallet.toml` will b
 **Note**: On all following introductions, I will only write `main` for mainnet. If you're runing Floonet, please remember to replace `main` as `floo`.
 
 Some default configuration need to be modified according to your practical requirements:
-1. Listen Interface:
+### 1. Chain Type
+```
+#Floonet - For the long term Floonet test network
+chain_type = "Mainnet"
+```
+Please double check the `chain_type` here is configured as `Mainnet`.
+
+`Floonet` is only for the test network.
+
+### 2. Listen Interface:
 ```
 #host IP for wallet listener, change to "0.0.0.0" to receive grins
 api_listen_interface = "0.0.0.0"
@@ -47,28 +56,76 @@ that means my wallet's listening on localhost only.
 
 **Note**: For **send-only** wallet, it's OK to keep `api_listen_interface = "127.0.0.1"` as the default configuration for it.
 
-2. API Secrets
+### 3. API Secrets
 
 On the 1st time running of grin, a random API secret will be generated into `~/.grin/main/.api_secret` file. You can use your own secret but please make sure using some kinds of password generator to ensure this secret has enough complexity.
 
 ```
 #path of the secret token used by the API to authenticate the calls
 #comment it to disable basic auth
-#api_secret_path = "/Users/garyyu/.grin/main/.api_secret"
+#api_secret_path = "/home/garyyu/.grin/main/.api_secret"
 
 #location of the node api secret for basic auth on the Grin API
-#node_api_secret_path = "/Users/garyyu/.grin/main/.api_secret"
+#node_api_secret_path = "/home/garyyu/.grin/main/.api_secret"
 
 #where the wallet should find a running node
 check_node_api_http_addr = "http://127.0.0.1:3413"
 ```
 These are my configurations, and yours should be different on the home directory name.
 
-As you see, I disabled the wallet API secret, it's ONLY for the conveniency of the following demos and this API secret is **strongly** suggested on the production environment. Same for the node API secret. (`node` means a Grin server)
+As you see, I disabled the wallet API secret, this disable is **ONLY for the following demos** (for simple) and this API **secret is strongly suggested** on the production environment. Same for the node API secret. (`node` means a Grin server)
 
 Regarding the `check_node_api_http_addr`, in my case I have a Grin server running on same server, so I can use `"http://127.0.0.1:3413"`. If you're using an external Grin server, you can modify this to point to your Grin server. `3413` is the default node API port.
 
+### 4. HTTPS
 
+For the wallet which is listening on external network interface, it's a **MUST** to enable the https, unless you know exactly what you're doing by HTTP!
+
+To enable https, we only need to configure the following TLS certificate files:
+```
+#path of TLS certificate file, self-signed certificates are not supported
+tls_certificate_file = "/etc/letsencrypt/live/demo.grin.icu/fullchain.pem"
+#private key for the TLS certificate
+tls_certificate_key =  "/etc/letsencrypt/live/demo.grin.icu/privkey.pem"
+```
+Please replace these files with your own TLS certificate files.
+
+If you want to use `letsencrypt` like me, you can refer to the [Wallet TLS Setup Guide](https://github.com/mimblewimble/grin/blob/master/doc/wallet/tls-setup.md).
+
+BTW, we will do some enhancement on this in the future, refer to [#2523](https://github.com/mimblewimble/grin/issues/2523) for the detail.
+
+### 5. Wallet Data File Directory
+By default, grin wallet will create wallet data folder in `~/.grin/main/wallet_data`. And you can modify this folder as you want, to put `wallet_data` into any location.
+```
+#where to find wallet files (seed, data, etc)
+data_file_dir = "/home/garyyu/.grin/main/wallet_data"
+```
+In this `wallet_data`, you will find 3 types of files:
+* wallet database files: lmdb database.
+* wallet.seed: the encrypted wallet seed file.
+* saved_txs: the folder to save those raw transaction data, in file format, with the `Shared Transaction Id` (i.e. an UUID) as the file name. **Note**: only those sending transactions have the corresponding `saved_txs` file, and the purpose of this saved raw transaction data is for `reposting`, in case any failure of previous `post_tx`.
+
+Here is an example in this `wallet_data` folder:
+```
+$ tree  ~/.grin/main/wallet_data/
+/home/garyyu/.grin/main/wallet_data/
+├── db
+│   └── lmdb
+│       ├── data.mdb
+│       └── lock.mdb
+├── saved_txs
+│   ├── 205d9cde-af28-44ff-b425-3be4a7e939dd.grintx
+│   ├── 4caee644-f8d1-4f5c-b3af-f11de5a41586.grintx
+│   ├── 507aa335-246d-4d6c-84bb-2516fb8e44ac.grintx
+│   ├── 78efaa87-f7c2-4fde-a14b-68338f9c32fd.grintx
+│   ├── 8ba033b6-3e05-4cad-81ec-937f3056b1e8.grintx
+│   ├── 8d2fc370-b442-41a5-b889-715a1dae9cf2.grintx
+│   ├── 8e298bd0-2bd5-4184-a810-3d0a9f6086b8.grintx
+│   ├── a063be0e-7523-4a1c-a993-ae3592c10191.grintx
+│   ├── b55a062a-32b4-45d1-b4d9-f921f922555a.grintx
+│   └── edea1387-a797-4a50-92b5-4cdadfae6052.grintx
+└── wallet.seed
+```
 
 [To Be Completed]
 
