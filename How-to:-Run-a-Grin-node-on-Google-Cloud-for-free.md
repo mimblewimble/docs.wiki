@@ -3,8 +3,9 @@
 - [Google Cloud Set up](#google-cloud-set-up)
 - [Provisioning an instance](#provisioning-an-instance)
 - [Building](#building)
-- [Syncing the Grin node](#syncing-the-grin-node)
-- [Receiving some grins](#receiving-some-grins)
+- [Syncing a floonet (testnet) Grin node](#syncing-a-floonet-testnet-grin-node)
+- [Receiving some floonet grins](#receiving-some-floonet-grins)
+- [Syncing a mainnet Grin node](#syncing-a-mainnet-grin-node)
 - [Future work](#future-work)
 ------
 
@@ -72,17 +73,19 @@ cargo build --release
 ```
 Building takes ~60 minutes on the `grin-node1` instance. Slow, but it's free. Good time for a coffee break.
 
-## Syncing the Grin node
+# Syncing a floonet (testnet) Grin node
 
-When the build has completed, move `grin.toml` to the release directory, and launch the Grin node:
+When the build has completed, create a new `tmux` session and launch your Grin node in it:
 ```
-mv grin.toml target/release
+tmux new -s floo
 cd target/release
-RUST_BACKTRACE=1 ./grin
+./grin --floonet
 ```
-The node should automatically connect to peers and begin syncing. This might also take a while, so you might want to go for another break. `tmux` is your friend. Once completed, the node should be at the same block height as http://grinscan.net/.
+The node should automatically connect to peers and begin syncing. This might also take a while, so you might want to go for another break. 
 
-# Receiving some grins
+Once completed, the node should be at the same block height as https://floonet.grinscan.net/. We can now detach from the tmux session running the node by pressing `ctrl+b`, then `d`. This will allow us to continue interfacing with the gcloud instance command line, with the node running in the background. If you want to check in on the node at a later time, you can attach back into it's tmux session with `tmux a -t floo`
+
+## Receiving some floonet grins
 Have a fully synced node up and running? Congrats, you're a Grin user! Time to receive some grins.
 
 On your physical machine, open a [Cloud Shell](https://cloud.google.com/shell/) console window, and set up a firewall rule to allow ingress tcp connections on port 13415 to `grin-node1` so you can receive communication from other grin wallets:
@@ -94,32 +97,43 @@ Also obtain the internal and external IPs of your instance and write them down:
 gcloud compute instances list
 ```
 
-Now ssh back into `grin-node1`. Quit any running Grin node. Edit `grin.toml` to set `api_listen_interface = "INTERNAL_IP"` where `INTERNAL_IP` is the internal IP assigned to your instance by Google, which you obtained in the previous step.
+Now ssh back into `grin-node1`. Initialize a wallet configuration, then edit `grin-wallet.toml` to set `api_listen_interface = "INTERNAL_IP"` where `INTERNAL_IP` is the internal IP assigned to your instance by Google, which you obtained in the previous step.
 ```
-cd grin/target/release
-nano grin.toml
-```
-
-Edit, save, and exit `grin.toml`, and then launch your grin node again:
-```
-RUST_BACKTRACE=1 ./grin
+cd ~/grin/target/release
+./grin --floonet wallet init
+cd ~/.grin/floo/
+nano grin-wallet.toml
 ```
 
-You're now ready to receive grins. Try asking the GrinGod faucet for some. In a new terminal window on `grin-node1` whilst your node is still running:
+Edit, save, and exit `grin-wallet.toml`, and then launch a grin wallet listener in a new tmux session:
+```
+cd ~/grin/target/release
+tmux new -s floo-wl
+./grin --floonet wallet listen
+```
+
+Detatch from the wallet listener, and you're now ready to receive floonet grins. Try asking the GrinGod faucet for some. In a new terminal window on `grin-node1` whilst your node and wallet listener are still running:
 ```
 curl gringod.info
 ```
 To check on the balance of your wallet, run:
 ```
-RUST_BACKTRACE=1 ./grin wallet info
+./grin --floonet wallet info
 ```
 And to view the transaction log:
 ```
-RUST_BACKTRACE=1 ./grin wallet txs
+./grin --floonet wallet txs
 ```
-Now you can receive grins from any other wallet on the network, simply give them your `http://EXTERNAL_IP:13415` where EXTERNAL_IP is the external IP assigned to your instance by Google, which you obtained at the beginning of this section.
+Now you can receive floonet grins from any other wallet on the network, simply give them your `http://EXTERNAL_IP:13415` where EXTERNAL_IP is the external IP assigned to your instance by Google, which you obtained at the beginning of this section.
 
 _Note: Your external IP is [ephemeral](https://cloud.google.com/compute/docs/ip-addresses/#ephemeraladdress) by default, so the moment you shut down or delete your instance, it will be released and you may not get the same assigned to you the next time you take an instance live. You can optionally choose to [assign a static IP](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address) if you want to avoid, but that's beyond the scope of this document._
+
+# Syncing a mainnet Grin node
+To sync and use a mainnet grin node and wallet, perform the above steps with the following modifications:
+- ommit the `--floonet` flag when running `./grin`
+- substitute `floo` with `main` when navigating directories and managing tmux sessions
+- when changing the instance firewall rules, open port `3415` instead of `13415` (`--rules=tcp:3415`)
+
 
 # Future work
 * Updating your node
