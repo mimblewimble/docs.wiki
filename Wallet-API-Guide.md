@@ -9,8 +9,8 @@ RECENT CHANGES:
     - [File](#file-method)
     - [Keybase](#keybase-method)
 - [Wallet Query via API](#wallet-query-apis)
-    - [Outputs Query](#outputs-query)
     - [Transaction Query](#transactions-query)
+    - [Outputs Query](#outputs-query)
     - [Summary Query](#summary-query)
 - [How to Collaborate Sending and Query](#send-and-query)
 - [Some Special Use Cases](#special-use-cases)
@@ -338,6 +338,21 @@ Then, in normal case, a wallet sending (payment) is done. We will discuss how to
 [To Be Completed]
 
 # Wallet Query APIs
+
+## Transactions Query
+
+We can use `retrieve_txs` API for transactions query. For detail info of this API, refers to [retrieve_txs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-txs).
+
+Let's simulate this API call with `curl`:
+
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_txs?tx_id=e2195b2c-9fd5-442b-86ce-8c7693671484 2>/dev/null | jq
+```
+**Note**:
+1. The `tx_id` here is the `Shared Transaction Id` for wallet, it's a local generated random UUID, and this UUID is not stored in the blockchain (please don't mix it with Bitcoin/Ethereum TxId concept).
+2. When using wallet API for payment, it's important to cache this UUID, so as to query the transaction status with this UUID, for example using it here.
+
+[To Be Completed]
 
 ## Outputs Query
 
