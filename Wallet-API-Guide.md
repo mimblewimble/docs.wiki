@@ -13,7 +13,7 @@ RECENT CHANGES:
     - [Outputs Query](#outputs-query)
     - [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query)
     - [Wallet Summary Query](#wallet-summary-query)
-- [How to Collaborate Sending and Query](#send-and-query)
+- [How to Collaborate Send/Receive and Query](#collaborate-send--receive-and-query)
 - [Some Special Use Cases](#special-use-cases)
 
 # General Information
@@ -615,6 +615,38 @@ ____ Wallet Summary Info - Account 'default' as of height 32427 ____
  Currently Spendable              | 118.125000000 
 ```
 
+## Collaborate Send/Receive and Query/Cancel/Post
+
+In production environment, there're always some exception cases which sending/receiving can't finish. The possible reasons here but not limited:
+* For Sending
+  1.The receiver is not ready to receive, such as wallet is not listening, unreachable under NAT, etc.
+  2.The transaction posting failed for some reasons, so the transaction status stays in `Unconfirmed` for ever.
+* For Receiving
+  1.The sender didn't finish the remaining steps (i.e. `finalize` and `posting`) of a transaction, so the received output always shows as `Unconfirmed`.
+  2.The sender double spent an output.
+
+On these exception cases, we need call `cancel_tx` or `post_tx` API, depending on the actual query status. For query steps, please refer to [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query).
+
+### Cancel a Transaction
+
+For an `Unconfirmed` sending transaction, we can call `cancel_tx` API to cancel it. Refer to [Cancel Tx API Doc] for detail.
+
+An example to call this API:
+```Bash
+$ curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/cancel_tx?id=2 2>/dev/null  | jq
+```
+
+To avoid the racing exception, either you're sure this transaction can't finish, or waiting enough time before you cancel it.
+
+### Re-Posting a Transaction
+
+For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 10 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try posting it to the chain.
+
+[To Be Completed]
+
+Or as an option solution, you can run `grin wallet repost` command for this purpose, refer to [repost usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
+
+## Special Use Cases
 
 [To Be Completed]
 
