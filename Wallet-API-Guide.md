@@ -621,11 +621,11 @@ ____ Wallet Summary Info - Account 'default' as of height 32427 ____
 
 In production environment, there're always some exception cases which sending/receiving can't finish. The possible reasons here but not limited:
 * For Sending
-  1.The receiver is not ready to receive, such as wallet is not listening, unreachable under NAT, etc.
-  2.The transaction posting failed for some reasons, so the transaction status stays in `Unconfirmed` for ever.
+  1. The receiver is not ready to receive, such as wallet is not listening, unreachable under NAT, etc.
+  2. The transaction posting failed for some reasons, so the transaction status stays in `Unconfirmed` for ever.
 * For Receiving
-  1.The sender didn't finish the remaining steps (i.e. `finalize` and `posting`) of a transaction, so the received output always shows as `Unconfirmed`.
-  2.The sender double spent an output.
+  1. The sender didn't finish the remaining steps (i.e. `finalize` and `posting`) of a transaction, so the received output always shows as `Unconfirmed`.
+  2. The sender double spent an output.
 
 On these exception cases, we need call `cancel_tx` or `post_tx` API, depending on the actual query status. For query steps, please refer to [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query).
 
