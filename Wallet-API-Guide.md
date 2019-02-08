@@ -11,7 +11,8 @@ RECENT CHANGES:
 - [Wallet Query via API](#wallet-query-apis)
     - [Transaction Query](#transactions-query)
     - [Outputs Query](#outputs-query)
-    - [Summary Query](#summary-query)
+    - [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query)
+    - [Wallet Summary Query](#wallet-summary-query)
 - [How to Collaborate Sending and Query](#send-and-query)
 - [Some Special Use Cases](#special-use-cases)
 
@@ -515,7 +516,8 @@ So, both above `"confirmed": true` and `"status": "Unspent"` just means the outp
 To query the confirmations of an output, propose to use node API with the unspent output commitment.
 
 For example: 
-1. Suppose we got an unspent output commitment with `retrieve_outputs` API and after its `status` becomes `Unspent`:
+### Step 1
+Suppose we got an unspent output commitment with `retrieve_outputs` API:
 
 ```Bash
 $ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_outputs?refresh\&show_spent\&tx_id=9 2>/dev/null  | jq
@@ -537,7 +539,8 @@ part of the outputs:
       },
 ```
 
-2. Then we can call node API `chain/outputs/byids` with this `commit` to query:
+### Step 2
+Repeat step 1 until its `status` becomes `Unspent`, then we call node API `chain/outputs/byids` with this `commit` to query whether it's still on the chain:
 ```Bash
 $ curl -0 -XGET http://127.0.0.1:3413/v1/chain/outputs/byids?id=08b5c829f81cdf2a1f600517907607f22591ef96673b1145f6b5d0eda425cb4df8 2>/dev/null | jq
 ```
@@ -553,7 +556,8 @@ The output of above query:
 ```
 **Note**: for the details of this node API, please refer to [Node API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/node_api.md).
 
-3. Repeat step 2 (in every minute for example) until the node height is high enough, i.e. `node_height - output_height > minimum_confirmations`.
+### Step 3
+Repeat step 2 (in every minute for example) until the node height is high enough, i.e. `node_height - output_height > minimum_confirmations`.
 
 `output_height` is `32344` in this example.
 
