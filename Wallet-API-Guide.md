@@ -631,7 +631,7 @@ On these exception cases, we need call `cancel_tx` or `post_tx` API, depending o
 
 ### Cancel a Transaction
 
-For an `Unconfirmed` sending transaction, we can call `cancel_tx` API to cancel it. Refer to [Cancel Tx API Doc] for detail.
+For an `Unconfirmed` sending transaction, we can call `cancel_tx` API to cancel it. Refer to [Cancel Tx API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-cancel-tx) for detail.
 
 An example to call this API:
 ```Bash
@@ -642,7 +642,7 @@ To avoid the racing exception, either you're sure this transaction can't finish,
 
 ### Re-Posting a Transaction
 
-For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 10 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try posting it to the chain.
+For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 10 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try re-posting it to the chain.
 
 [To Be Completed]
 
