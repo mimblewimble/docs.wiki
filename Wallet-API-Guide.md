@@ -343,6 +343,68 @@ Then, in normal case, a wallet sending (payment) is done. We will discuss how to
 
 We can use `retrieve_outputs` API for outputs query. For detail info of this API, refers to [retrieve_outputs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-outputs).
 
+To simulate this API call with `curl`:
+
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_outputs?refresh\&show_spent\&tx_id=1 2>/dev/null  | jq
+```
+In this example, we query the transaction with `tx_log_entry = 1`, and with `refresh` to refresh the transaction status from Grin server (node) with node API, and with `show_spent` to show the `Input(s)` of this transaction.
+
+<details>
+  <summary>The output example for above command: (Click to expand)</summary>
+  <p>
+<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
+
+
+```javascript
+[
+  false,
+  [
+    [
+      {
+        "root_key_id": "0200000000000000000000000000000000",
+        "key_id": "0300000000000000000000000000000000",
+        "n_child": 0,
+        "commit": "090ece191f5e29c1ab07cdf8f51a0e464d0d4bab3eeeeb01ffaf106f09e33ade98",
+        "mmr_index": null,
+        "value": 1000000000,
+        "status": "Spent”,
+        "height": 17587,
+        "lock_height": 0,
+        "is_coinbase": false,
+        "tx_log_entry": 1
+      },
+      [...]
+    ],
+    [
+      {
+        "root_key_id": "0200000000000000000000000000000000",
+        "key_id": "0300000000000000000000000400000000",
+        "n_child": 4,
+        "commit": "0888738231e755c348b512e681b6147c6d4f37e8d7054d2ffc700d7ea38c945341",
+        "mmr_index": null,
+        "value": 892000000,
+        "status": "Unspent",
+        "height": 17609,
+        "lock_height": 0,
+        "is_coinbase": false,
+        "tx_log_entry": 1
+      },
+      [...]
+    ]
+  ]
+]
+```
+
+</P></details>
+
+**Note**:
+1. In this example, the [input commitment](https://grin.blockscan.com/commit/090ece191f5e29c1ab07cdf8f51a0e464d0d4bab3eeeeb01ffaf106f09e33ade98) and [output commitment](https://grin.blockscan.com/commit/0888738231e755c348b512e681b6147c6d4f37e8d7054d2ffc700d7ea38c945341) can be found in the explorer.
+2. You can find this transaction in [block 17609](https://grinscan.net/block/17609).
+3. In this example, the input is `1.0` Grin coin, and the output (it's the change output here) is `0.892` Grin coin, where's another leg? :) the  answer is the `retrieve_outputs` wallet API is used to retrieve your own outputs! and the status (confirmed / unconfirmed) of another leg (or other outputs) is same as your own change output, because all outputs in one transaction share same transaction kernel, i.e. they're in same transaction.
+4. Then, how to query the outputs you sent to receiver? the answer is: `retrieve_stored_tx` API, we will show the usage in next section.
+5. Please note that, for your own outputs, there're two types: one is spent output, another is unspent output (i.e. UTXO). To avoid showing a long history, the `grin wallet outputs` command will only show the `Locked | Unspent | Unconfirmed` outputs. But you can query the spent outputs by this `retrieve_outputs` API.
+6. For spent outputs, another note is: it will be bound to same `tx_log_entry` as the spent transaction. In this example, you can see the `tx_log_entry=1` and it include both your spent output/s (i.e. Input/s) and your change output/s.
 
 
 [To Be Completed]
