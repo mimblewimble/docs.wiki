@@ -13,7 +13,7 @@ RECENT CHANGES:
     - [Outputs Query](#outputs-query)
     - [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query)
     - [Wallet Summary Query](#wallet-summary-query)
-- [How to Collaborate Send/Receive and Query/Cancel/Post](#collaborate-send--receive-and-query--cancel--post)
+- [How to Collaborate Send/Receive and Query/Cancel/Post](#collaborate-sendreceive-and-querycancelpost)
 - [Some Special Use Cases](#special-use-cases)
     - [Batch Payment](#batch-payment)
     - [Messages and Signature](#messages-and-signature)
