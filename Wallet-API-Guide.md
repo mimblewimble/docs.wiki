@@ -36,12 +36,12 @@ Please double check the `chain_type` here is configured as `Mainnet`.
 `Floonet` is only for the test network.
 
 ### 2. Listen Interface:
-```
+```Toml
 #host IP for wallet listener, change to "0.0.0.0" to receive grins
 api_listen_interface = "0.0.0.0"
 ```
 And remember to double check the listening interface after you start wallet listening:
-```
+```Bash
 netstat -tlna | grep 3415
 ```
 For example, my output is:
@@ -56,7 +56,7 @@ that means my wallet's listening on localhost only.
 
 On the 1st time running of grin, a random API secret will be generated into `~/.grin/main/.api_secret` file. You can use your own secret but please make sure using some kinds of password generator to ensure this secret has enough complexity.
 
-```
+```Toml
 #path of the secret token used by the API to authenticate the calls
 #comment it to disable basic auth
 #api_secret_path = "/home/garyyu/.grin/main/.api_secret"
@@ -78,7 +78,7 @@ Regarding the `check_node_api_http_addr`, in my case I have a Grin server runnin
 For the wallet which is listening on external network interface, it's a **MUST** to enable the https, unless you know exactly what you're doing by HTTP!
 
 To enable https, we only need to configure the following TLS certificate files:
-```
+```Toml
 #path of TLS certificate file, self-signed certificates are not supported
 tls_certificate_file = "/etc/letsencrypt/live/demo.grin.icu/fullchain.pem"
 #private key for the TLS certificate
@@ -92,7 +92,7 @@ BTW, we will do some enhancement on this in the future, refer to [#2523](https:/
 
 ### 5. Wallet Data File Directory
 By default, grin wallet will create wallet data folder in `~/.grin/main/wallet_data`. And you can modify this folder as you want, to put `wallet_data` into any location.
-```
+```Toml
 #where to find wallet files (seed, data, etc)
 data_file_dir = "/home/garyyu/.grin/main/wallet_data"
 ```
@@ -107,7 +107,7 @@ In this `wallet_data`, you will find 3 types of files:
   <p>
 <!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
 
-```javascript
+```Bash
 $ tree  ~/.grin/main/wallet_data/
 /home/garyyu/.grin/main/wallet_data/
 ├── db
@@ -150,7 +150,7 @@ file_log_level = "Debug"
 # Wallet Sending via API
 
 Before we can call the following wallet API, we need run a grin wallet listening on owner api:
-```
+```Bash
 $ grin wallet owner_api
 
 ```
@@ -187,7 +187,7 @@ Some additional notes on above parameters:
 Call the `issue_send_tx` API with above parameters.
 
 Let's use `curl` for a demo here on calling this API, if we save above JSON parameters into a file `issue_send_tx-1.json`:
-```
+```Bash
 $ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/issue_send_tx  -d "$data" 2>/dev/null  | jq
 ```
 
@@ -230,7 +230,7 @@ $ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/walle
           "fee": 8000000,
           "lock_height": 18187,
           "excess": [...],
-          "excess_sig": [..],
+          "excess_sig": [...],
        }
       ]
     }
@@ -267,7 +267,7 @@ Call the `post_tx` API with above outputs from 2nd step. Refer to detailed info 
 
 Suppose we save above JSON format output as a file `post_tx_1.json`, then, let's still use `curl` to simulate this API call:
 
-```
+```Bash
 $ data=`cat post_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/post_tx?fluff  -d "$data" 2>/dev/null  
 ```
 
@@ -302,7 +302,7 @@ This should be executed by the payment receiver! Remember that the Grin transact
 
 Suppose the payee already downloaded the file `file1.json`, and ask him/her to run following command on his local wallet:
 
-```
+```Bash
 $ grin wallet receive -i file1.json
 ```
 and this command will generate file `file1.json.response`, in the same folder as `file1.json`.
@@ -314,7 +314,7 @@ Once the payer received above uploaded file `file1.json.response`, call the `fin
 
 Still use `curl` to simulate this API call:
 
-```
+```Bash
 $ data=`cat file1.json.response`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/finalize_tx -d "$data" 2>/dev/null  | jq
 ```
 
@@ -325,7 +325,7 @@ We need call the `post_tx` API with the `finalize_tx` API outputs from 3rd step.
 
 Suppose we save above JSON format output as a file `post_tx_2.json`, then, let's still use `curl` to simulate this API call:
 
-```
+```Bash
 $ data=`cat post_tx-2.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/post_tx?fluff  -d "$data" 2>/dev/null  
 ```
 
