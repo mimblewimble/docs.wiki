@@ -578,6 +578,43 @@ When `node_height - output_height > minimum_confirmations` is true, the query lo
 
 **Note**: for the details of this API, please refer to [Node Height API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-node-height).
 
+## Wallet Summary Query
+
+To get the same info as the `grin wallet info` command, we can use `retrieve_summary_info` API.
+
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_summary_info?refresh\&minimum_confirmations=10 2>/dev/null | jq
+```
+An example output:
+```Javascript
+[
+  true,
+  {
+    "last_confirmed_height": 32427,
+    "minimum_confirmations": 10,
+    "total": 118125000000,
+    "amount_awaiting_confirmation": 0,
+    "amount_immature": 0,
+    "amount_currently_spendable": 118125000000,
+    "amount_locked": 0
+  }
+]
+```
+
+And compare it with the command `grin wallet info`:
+```Bash
+$ grin wallet info --min_conf=10
+Password: 
+
+____ Wallet Summary Info - Account 'default' as of height 32427 ____
+
+ Total                            | 118.125000000 
+ Awaiting Confirmation (< 10)     | 0.000000000 
+ Locked by previous transaction   | 0.000000000 
+ -------------------------------- | ------------- 
+ Currently Spendable              | 118.125000000 
+```
+
 
 [To Be Completed]
 
