@@ -368,13 +368,13 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
         "commit": "090ece191f5e29c1ab07cdf8f51a0e464d0d4bab3eeeeb01ffaf106f09e33ade98",
         "mmr_index": null,
         "value": 1000000000,
-        "status": "Spent”,
+        "status": "Spent",
         "height": 17587,
         "lock_height": 0,
         "is_coinbase": false,
         "tx_log_entry": 1
       },
-      [...]
+      [...(33 bytes commit data)...]
     ],
     [
       {
@@ -390,7 +390,7 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
         "is_coinbase": false,
         "tx_log_entry": 1
       },
-      [...]
+      [...(33 bytes commit data)...]
     ]
   ]
 ]
@@ -405,6 +405,7 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
 4. Then, how to query the outputs you sent to receiver? the answer is: `retrieve_stored_tx` API, we will show the usage in next section.
 5. Please note that, for your own outputs, there're two types: one is spent output, another is unspent output (i.e. UTXO). To avoid showing a long history, the `grin wallet outputs` command will only show the `Locked | Unspent | Unconfirmed` outputs. But you can query the spent outputs by this `retrieve_outputs` API.
 6. For spent outputs, another note is: it will be bound to same `tx_log_entry` as the spent transaction. In this example, you can see the `tx_log_entry=1` and it include both your spent output/s (i.e. Input/s) and your change output/s.
+7. The returned value looks like not in a pure JSON format, this could deserve an improvement in the future, will submit an issue on this (if not having).
 
 
 [To Be Completed]
