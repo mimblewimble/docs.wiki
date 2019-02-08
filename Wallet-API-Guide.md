@@ -1,6 +1,6 @@
 RECENT CHANGES:
 
-* (7 Feb 2019) Creation for Grin v1.0.x, Author: @garyyu
+* (7 Feb 2019) Creation for Grin v1.0.x
 
 # Grin Wallet API Guide
 - [General Information](#general-information)
@@ -348,11 +348,88 @@ Let's simulate this API call with `curl`:
 ```Bash
 $ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_txs?tx_id=e2195b2c-9fd5-442b-86ce-8c7693671484 2>/dev/null | jq
 ```
+
+<details>
+  <summary>The output example for above command: (Click to expand)</summary>
+  <p>
+<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
+
+
+```javascript
+[
+  false,
+  [
+    {
+      "parent_key_id": "0200000000000000000000000000000000",
+      "id": 0,
+      "tx_slate_id": "e2195b2c-9fd5-442b-86ce-8c7693671484",
+      "tx_type": "TxReceived",
+      "creation_ts": "2019-01-28T00:01:00.122919Z",
+      "confirmation_ts": null,
+      "confirmed": false,
+      "num_inputs": 0,
+      "num_outputs": 1,
+      "amount_credited": 1000000000,
+      "amount_debited": 0,
+      "fee": null,
+      "stored_tx": null
+    }
+  ]
+]
+```
+
+</P></details>
+
 **Note**:
 1. The `tx_id` here is the `Shared Transaction Id` for wallet, it's a local generated random UUID, and this UUID is not stored in the blockchain (please don't mix it with Bitcoin/Ethereum TxId concept).
 2. When using wallet API for payment, it's important to cache this UUID, so as to query the transaction status with this UUID, for example using it here.
+3. In this example, it's a `TxReceived` transaction, so some fields are invalid such as `num_inputs`, `fee`, and `stored_tx`. As you see, this transaction status is `"confirmed": false`, that means it's pending on payer side to post it.
 
-[To Be Completed]
+Let's take another example here for a `TxSent` transaction:
+
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_txs?tx_id=8e298bd0-2bd5-4184-a810-3d0a9f6086b8 2>/dev/null | jq
+```
+
+<details>
+  <summary>The output example for above command: (Click to expand)</summary>
+  <p>
+<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
+
+
+```javascript
+[
+  false,
+  [
+    {
+      "parent_key_id": "0200000000000000000000000000000000",
+      "id": 1,
+      "tx_slate_id": "8e298bd0-2bd5-4184-a810-3d0a9f6086b8",
+      "tx_type": "TxSent",
+      "creation_ts": "2019-01-28T00:23:20.025622Z",
+      "confirmation_ts": "2019-01-28T00:28:23.305599Z",
+      "confirmed": true,
+      "num_inputs": 1,
+      "num_outputs": 1,
+      "amount_credited": 892000000,
+      "amount_debited": 1000000000,
+      "fee": 8000000,
+      "stored_tx": "8e298bd0-2bd5-4184-a810-3d0a9f6086b8.grintx"
+    }
+  ]
+]
+```
+
+</P></details>
+
+**Note**:
+1. For `TxSent` type transactions, the `stored_tx` contains the file name which stored the raw transaction data, the file location is in `~/.grin/main/wallet_data/saved_txs` by default.
+2. `fee` is the transaction fee of this transaction. `0.008` Grin is a typical fee for a transaction with 1 input and 2 outputs (1 change plus 1 output for receiver).
+3. `amount_debited` is the sum of all inputs amount. It's `1.0` Grin in this example.
+4. `amount_credited` is the your own change output amount. It's `0.892` Grin in this example, and `amount_debited - amount_credited - fee` is the paid amount in this transaction.
+5. `"confirmed": true` here just means this transaction has been picked up in the chain, you still need check the output status to get the confirmation numbers, with `retrieve_outputs` API.
+6. `"id": 1` refers to the `tx_log_entry`, which will be used for `retrieve_outputs` API (next chapter).
+
 
 ## Outputs Query
 
