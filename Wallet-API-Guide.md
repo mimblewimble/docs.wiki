@@ -642,7 +642,7 @@ To avoid the racing exception, either you're sure this transaction can't finish,
 
 ### Re-Posting a Transaction
 
-For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 10 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try re-posting it to the chain.
+For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 2 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try re-posting it to the chain. The re-posting is a safe operation.
 
 [To Be Completed]
 
