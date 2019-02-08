@@ -341,7 +341,7 @@ Then, in normal case, a wallet sending (payment) is done. We will discuss how to
 
 ## Transactions Query
 
-We can use `retrieve_txs` API for transactions query. For detail info of this API, refers to [retrieve_txs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-txs).
+We can use `retrieve_txs` API for transactions query, normally this is the **1st step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction UUID). For detail info of this API, refers to [retrieve_txs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-txs).
 
 Let's simulate this API call with `curl`:
 
@@ -433,7 +433,7 @@ $ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_txs?tx_id=8e298bd
 
 ## Outputs Query
 
-We can use `retrieve_outputs` API for outputs query. For detail info of this API, refers to [retrieve_outputs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-outputs).
+We can use `retrieve_outputs` API for outputs query, normally this is the **2nd step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction UUID). For detail info of this API, refers to [retrieve_outputs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-outputs).
 
 To simulate this API call with `curl`:
 
@@ -450,7 +450,7 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
 
 ```javascript
 [
-  false,
+  true,
   [
     [
       {
@@ -497,7 +497,82 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
 4. Then, how to query the outputs you sent to receiver? the answer is: `retrieve_stored_tx` API, we will show the usage in next section.
 5. Please note that, for your own outputs, there're two types: one is spent output, another is unspent output (i.e. UTXO). To avoid showing a long history, the `grin wallet outputs` command will only show the `Locked | Unspent | Unconfirmed` outputs. But you can query the spent outputs by this `retrieve_outputs` API.
 6. For spent outputs, another note is: it will be bound to same `tx_log_entry` as the spent transaction. In this example, you can see the `tx_log_entry=1` and it include both your spent output/s (i.e. Input/s) and your change output/s.
-7. The returned value looks like not in a pure JSON format, this could deserve an improvement in the future, will submit an issue on this (if not having).
+7. The first element `true` is the validated status. With `refresh` parameter in this API call, this `true` means the output status is validated on the chain, via node API.
+8. The returned value looks like not in a pure JSON format, this could deserve an improvement in the future, will submit an issue on this (if not having). And the `[...(33 bytes commit data)...]` part is the duplication of `"commit"`.
+
+And regarding the output status, totally we have 4 status:
+* Unconfirmed
+* Unspent
+* Locked
+* Spent
+
+## Transactions / Outputs Confirmation Query
+
+With `retrieve_txs` API, we can get something like `"confirmed": true` for a transaction status. And with `retrieve_outputs` API, we can get something like `"status": "Unspent"` for an output status. But an important concept for blockchain transaction is the **confirmations**, that means how many consequent blocks have been mined after this transaction included in one block.
+
+So, both above `"confirmed": true` and `"status": "Unspent"` just means the outputs have been included in the chain, and we still need query the `confirmations` for this transaction / output, normally this is the **3rd step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction UUID).
+
+To query the confirmations of an output, propose to use node API with the unspent output commitment.
+
+For example: 
+1. Suppose we got an unspent output commitment with `retrieve_outputs` API and after its `status` becomes `Unspent`:
+
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_outputs?refresh\&show_spent\&tx_id=9 2>/dev/null  | jq
+```
+part of the outputs:
+```Javascript
+      {
+        "root_key_id": "0200000000000000000000000000000000",
+        "key_id": "0300000000000000000000000e00000000",
+        "n_child": 14,
+        "commit": "08cef2eee0ee9b8ff79d3fabf63da57e520255c749553c2ac72b874c1e8d7a02cb",
+        "mmr_index": null,
+        "value": 174333334,
+        "status": "Unspent",
+        "height": 32344,
+        "lock_height": 0,
+        "is_coinbase": false,
+        "tx_log_entry": 9
+      },
+```
+
+2. Then we can call node API `chain/outputs/byids` with this `commit` to query:
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3413/v1/chain/outputs/byids?id=08b5c829f81cdf2a1f600517907607f22591ef96673b1145f6b5d0eda425cb4df8 2>/dev/null | jq
+```
+The output of above query:
+```Javascript
+[
+  {
+    "commit": "08b5c829f81cdf2a1f600517907607f22591ef96673b1145f6b5d0eda425cb4df8",
+    "height": 32344,
+    "mmr_index": 646506
+  }
+]
+```
+**Note**: for the details of this node API, please refer to [Node API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/node_api.md).
+
+3. Repeat step 2 (in every minute for example) until the node height is high enough, i.e. `node_height - output_height > minimum_confirmations`.
+
+`output_height` is `32344` in this example.
+
+`minimum_confirmations` can be your self configuration, at this moment, the proposed minimum confirmations value is `10`.
+
+And we can query `node_height` by `node_height` API:
+```Bash
+$ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/node_height 2>/dev/null | jq
+```
+At this moment (when writing this wiki), the output could be:
+```Javascript
+[
+  34191,
+  true
+]
+```
+When `node_height - output_height > minimum_confirmations` is true, the query loop can stop and the output status is finalized.
+
+**Note**: for the details of this API, please refer to [Node Height API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-node-height).
 
 
 [To Be Completed]
