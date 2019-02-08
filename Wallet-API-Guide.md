@@ -13,7 +13,7 @@ RECENT CHANGES:
     - [Outputs Query](#outputs-query)
     - [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query)
     - [Wallet Summary Query](#wallet-summary-query)
-- [How to Collaborate Send/Receive and Query](#collaborate-send--receive-and-query)
+- [How to Collaborate Send/Receive and Query/Cancel/Post](#collaborate-send--receive-and-query--cancel--post)
 - [Some Special Use Cases](#special-use-cases)
     - [Batch Payment](#batch-payment)
     - [Messages and Signature](#messages-and-signature)
@@ -515,7 +515,7 @@ With `retrieve_txs` API, we can get something like `"confirmed": true` for a tra
 
 So, both above `"confirmed": true` and `"status": "Unspent"` just means the outputs have been included in the chain, and we still need query the `confirmations` for this transaction / output, normally this is the **3rd step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction UUID).
 
-To query the confirmations of an output, propose to use node API with the unspent output commitment.
+To query the confirmations of an output, propose to use node API `chain/outputs/byids` with the unspent output commitment, normally this "unspent output" is either the `change output` in a sending transaction, or the received output in a receiving transaction. And please remember you can't query a spent output commitment on the chain, because of MimbleWimble [cut-through](https://github.com/mimblewimble/grin/blob/master/doc/intro.md#cut-through) feature.
 
 For example: 
 ### Step 1
