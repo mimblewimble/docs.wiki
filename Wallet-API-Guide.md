@@ -10,7 +10,7 @@ RECENT CHANGES:
     - [Keybase](#keybase-method)
 - [Wallet Query via API](#wallet-query-apis)
     - [Outputs Query](#outputs-query)
-    - [Transaction Query](#txs-query)
+    - [Transaction Query](#transactions-query)
     - [Summary Query](#summary-query)
 - [How to Collaborate Sending and Query](#send-and-query)
 - [Some Special Use Cases](#special-use-cases)
@@ -186,8 +186,13 @@ $ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/walle
 
 **Note**: In production environment with API secret, the above `curl` would be `curl -0 -XGET -u grin:"$api_secret" http://... `, i.e. add `-u grin:password`.
 
-The output example:
-```
+<details>
+  <summary>The output example: (Click to expand)</summary>
+  <p>
+<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
+
+
+```JSON
 {
   "num_participants": 2,
   "id": "8ba033b6-3e05-4cad-81ec-937f3056b1e8",
@@ -247,6 +252,8 @@ The output example:
   ]
 }
 ```
+
+</p></details>
 
 ### 3rd Step
 Call the `post_tx` API with above outputs from 2nd step. Refer to detailed info in [Post Tx API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-post-tx).
@@ -318,6 +325,16 @@ $ data=`cat post_tx-2.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owne
 Same comments as before about the `?fluff`.
 
 Then, in normal case, a wallet sending (payment) is done. We will discuss how to handle the exception cases in  [How to Collaborate Sending and Query](#send-and-query).
+
+## Keybase Method
+
+[To Be Completed]
+
+# Wallet Query APIs
+
+## Outputs Query
+
+We can use `retrieve_outputs` API for outputs query. For detail info of this API, refers to [retrieve_outputs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-outputs).
 
 
 
