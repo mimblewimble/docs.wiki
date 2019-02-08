@@ -15,6 +15,8 @@ RECENT CHANGES:
     - [Wallet Summary Query](#wallet-summary-query)
 - [How to Collaborate Send/Receive and Query](#collaborate-send--receive-and-query)
 - [Some Special Use Cases](#special-use-cases)
+    - [Batch Payment](#batch-payment)
+    - [Messages and Signature](#messages-and-signature)
 
 # General Information
 
