@@ -27,7 +27,7 @@ By default, the wallet configuration file `~/.grin/main/grin-wallet.toml` will b
 
 Some default configuration need to be modified according to your practical requirements:
 ### 1. Chain Type
-```
+```Toml
 #Floonet - For the long term Floonet test network
 chain_type = "Mainnet"
 ```
@@ -101,8 +101,13 @@ In this `wallet_data`, you will find 3 types of files:
 * wallet.seed: the encrypted wallet seed file.
 * saved_txs: the folder to save those raw transaction data, in file format, with the `Shared Transaction Id` (i.e. an UUID) as the file name. **Note**: only those sending transactions have the corresponding `saved_txs` file, and the purpose of this saved raw transaction data is for `reposting`, in case any failure of previous `post_tx`.
 
-Here is an example in this `wallet_data` folder:
-```
+
+<details>
+  <summary>Here is an example in this `wallet_data` folder: (Click to expand)</summary>
+  <p>
+<!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
+
+```javascript
 $ tree  ~/.grin/main/wallet_data/
 /home/garyyu/.grin/main/wallet_data/
 ├── db
@@ -123,10 +128,12 @@ $ tree  ~/.grin/main/wallet_data/
 └── wallet.seed
 ```
 
+</p></details>
+
 ### 5. Log Output
 I suggest to enable both stdout and file log, as follows. And `stdout_log_level = "Info"`, the "Info" level is better than "Warning" level for stdout, because with this you will get some immediate useful feedbacks when using some grin wallet command.
 
-```
+```Toml
 #whether to log to stdout
 log_to_stdout = true
 
@@ -156,7 +163,7 @@ $ grin wallet owner_api
 Construct a JSON format parameters.
 
 For example:
-```
+```javascript
 {
   "amount": 110000000, 
   "minimum_confirmations": 10,
@@ -192,7 +199,7 @@ $ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/walle
 <!-- the above p cannot start right at the beginning of the line and is mandatory for everything else to work -->
 
 
-```JSON
+```javascript
 {
   "num_participants": 2,
   "id": "8ba033b6-3e05-4cad-81ec-937f3056b1e8",
@@ -276,7 +283,7 @@ For some use cases, the `file` method is useful. For example, payment by email, 
 Construct a JSON format parameters.
 
 For example:
-```
+```javascript
 {
   "amount": 120000000, 
   "minimum_confirmations": 10,
