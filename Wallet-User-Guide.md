@@ -222,6 +222,23 @@ Command 'info' completed successfully
 
 ```
 
+And you can pass the `minimum confirmations` optional parameter for this `info` command:
+```sh
+grin wallet info --min_conf=100
+Password:
+
+____ Wallet Summary Info - Account 'default' as of height 33868 ____
+
+ Total                            | 0.407000000 
+ Awaiting Confirmation (< 100)    | 0.058333333 
+ Locked by previous transaction   | 0.174333333 
+ -------------------------------- | ------------- 
+ Currently Spendable              | 0.348666667 
+
+Command 'info' completed successfully
+
+```
+
 ## listen
 
 The `listen` command opens an http listener on the specified port, which will listen for:
