@@ -676,7 +676,7 @@ Construct a JSON format parameters:
   "minimum_confirmations": 10,
   "method": "file",
   "dest": "split.500.grin",
-  "max_outputs": 1,
+  "max_outputs": 500,
   "num_change_outputs": 499,
   "selection_strategy_is_use_all": true
 }
