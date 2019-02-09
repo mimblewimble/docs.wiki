@@ -652,6 +652,46 @@ Or as an option solution, you can run `grin wallet repost` command for this purp
 
 ## Special Use Cases
 
+### Batch Payment
+
+For example, in mining pool use case, we could setup an automatic payout on a scheduled periodic time, and we need make hundred/thousand payments in one time. And there're some similar batch payment use cases like this.
+
+The batch payment (i.e. multiple receivers for one transaction) feature is planed in the future release, at this moment, we only can pay one receiver for one transaction. Because we need wait 10 confirmations (suppose we set `minimum_confirmations=10`) for each transaction, the wallet balance will be locked for about 10 minutes after we did one transaction. That's quite inconvenient and inefficient for batch payment use case.
+
+But we have a workaround solution here, before we release the real `batch payment` feature.
+
+The basic idea is to split our wallet balance before we do the batch payment.
+
+For example, if we have total 1,000 spendable Grin coins in the wallet, and we need do a 500 receivers batch payment, and suppose every payment is less than 2 Grin coins, then we can do it at the following steps:
+
+1. Split Wallet Outputs
+We can use `issue_send_tx` API to generate 500 UTXOs for ourselves at one time.
+
+Construct a JSON format parameters:
+```Javascript
+{
+  "amount": 2000000000, 
+  "minimum_confirmations": 10,
+  "method": "file",
+  "dest": "split.500.grin",
+  "max_outputs": 1,
+  "num_change_outputs": 499,
+  "selection_strategy_is_use_all": true
+}
+```
+**Note**:
+* The `num_change_outputs` is the desired numbers minus one, since we have one `receiver` output on this transaction.
+* `selection_strategy_is_use_all` is `true` here, to ensure we use all the existing UTXOs for getting enough input balance.
+* `"method": "file"` is strongly suggested for this splitting, for safety.
+
+Then, the remaining parts for finishing this splitting transaction, we can follow the above guide: [Wallet Sending via API (Method: File)](#file-method).
+
+
+2. Make 500 Transactions with Generated 500 UTXOs
+
+[To Be Completed]
+
+
 [To Be Completed]
 
 
