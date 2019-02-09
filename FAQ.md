@@ -1,14 +1,13 @@
-
 ## General
 
 #### What is MimbleWimble?
-- A blockchain protocol that provides privacy and scalability gains by verifying that all tx are valid without needing to store the entire history of the chain.
+A blockchain protocol that provides privacy and scalability gains by verifying that all tx are valid without needing to store the entire history of the chain.
 
 #### What is Grin?
-- A lightweight implementation of the [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt) protocol.
+A lightweight implementation of the [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt) protocol.
 
 #### How is Grin similar to Bitcoin?
-- Both are output-based and use a PoW consensus model. Check out [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md) for more info.
+Both are output-based and use a PoW consensus model. Check out [Grin for Bitcoiners](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md) for more info.
 
 ### Could grin ever support or make use of... ☑ Probably, or ☐ Probably not
 - ☑ Contracts
@@ -22,45 +21,44 @@
 - ☑ Dandelion privacy mixed with tx cut through (already implemented)
 
 #### Where can I check the block height? 
-- HTTP GET /v1/chain on a public peer node or see the [grin explorers and scanners](https://github.com/mimblewimble/docs/wiki/Community-projects#explorers-and-status-pages) in the Community Projects section.
+HTTP GET /v1/chain on a public peer node or see the [grin explorers and scanners](https://github.com/mimblewimble/docs/wiki/Community-projects#explorers-and-status-pages) in the Community Projects section.
 
 #### Is there a block size limit? Target mean block time?
-- Target mean block time is 1 block per 60 seconds. The size is limited by transaction "weight", though there is also a hard cap on the order of tens of MB.
+Target mean block time is 1 block per 60 seconds. The size is limited by transaction "weight", though there is also a hard cap on the order of tens of MB.
 
 #### How does Grin scale?
-- Very well thanks to transaction cut-through!
+Very well on the storage layer thanks to transaction cut-through! Sligthly better than Bitcoin on transaction throughput but still not an order of magnitude better.
 
 ## How do I try Grin?
 
 #### Download the Grin binary
-- https://github.com/mimblewimble/grin/releases
+https://github.com/mimblewimble/grin/releases
 
 #### Where can I build Grin myself?
-- Check out the [Build Docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
+Check out the [Build Docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md).
 
 #### Where can I find Grin wallets?
-- [Use the default Grin wallet provided in the grin binary](https://github.com/mimblewimble/grin/blob/dca9462669ae0bf29f9da7fabb7607ea261bdedb/doc/wallet/usage.md)
-- See this rolling list of [community created wallets](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets)
+See this rolling list of [community created wallets](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets).
 
 ## Money and Monetary Supply
 
 #### What is Grin's monetary policy regarding emission rate and block rewards?
-- https://github.com/mimblewimble/docs/wiki/Monetary-Policy
+https://github.com/mimblewimble/docs/wiki/Monetary-Policy
 
 #### What are the fees and how do they work?
-- https://github.com/mimblewimble/grin/wiki/fees-mining
+https://github.com/mimblewimble/grin/wiki/fees-mining
 
 #### Is there an ICO?
-- No.
+No.
 
 #### Is there a founders' treasury?
-- No.
+No.
 
 #### Is there a pre-mine?
-- No.
+No.
 
 #### Is there an airdrop?
-- No.
+No.
 
 #### Will there be a way to verify proof of payments?
 - You can attach receipts or order IDs through the slate that comes with every tx
@@ -73,9 +71,8 @@
 - https://www.grin-forum.org/t/best-gpu-for-mining-grin/1654/2
 
 #### How does mining work?
-- https://github.com/mimblewimble/grin-miner
+- https://github.com/mimblewimble/docs/wiki/how-to-mine-grin
 - https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732
-- https://www.grin-forum.org/t/grin-mining-faq-all-of-the-answers-to-your-mining-questions/71 (may contain stale info)
 
 ### I’m running a grin node, it seems like I’m synced, but I’m not mining anything, why is that?
 You need to clone, build, and run [grin-miner](https://github.com/mimblewimble/grin-miner) separately from your [grin](https://github.com/mimblewimble/grin) node in order to mine.
@@ -123,7 +120,6 @@ Mining pools will use the amount of shares to estimate your graph rate and thus 
  That’s 1 Graph Per Second, i.e. trying one random graph in one second to see if it’s a valid solution.
 
 ### How is total network GPS derived from network difficulty?
-
 On average you need to search 42 graphs to find a 42-cycle.
 
 Also on average you need to find diff/scale 42-cycles to solve a block, where
@@ -145,14 +141,13 @@ As an example, let's assume:
 Then, the network GPS is 42 * 241/29 / 60 ~5.82.
 
 ### If total network GPS is 5.82 in the above example, and I am currently mining at 0.582 GPS on my own, does that mean I can expect to win 10% of all blocks roughly?
-
 Yes. You're then essentially contributing 10% of all the network mining power.
 
 ## Using the CLI Wallet
 
 ### What do I need to do in order to be able to receive grins?
 1. Set `api_listen_interface = "0.0.0.0"` in your `grin-wallet.toml` configuration file.  
-1. Ensure port 13415 is open on the device that is to receive grins.
+1. Ensure port 3415 is open on the device that is to receive grins.
 
 ### How can I check if the port is open?
 Visit http://canyouseeme.org from your device and follow instructions. 
@@ -160,29 +155,23 @@ Visit http://canyouseeme.org from your device and follow instructions.
 ###  My port is closed, what do I do? 
 Check that any firewalls set up on your device are letting through connections and that you have set up port forwarding on your router. Google "port forward" and the model and make of your router for further instructions. Some have also had success setting up mapping using the [portmapper](https://github.com/kaklakariada/portmapper) tool behind a router they don't know the admin password to.
 
-### My port is open, I've edited my grin-walelt.toml file. How can I get some grins? Is there a faucet?
-If you `curl gringod.info`, it will send some grins to the originating IP:13415. Alternatively you can either mine some grins yourself or join the gitter chat and ask someone to send you some to your IP:13415.
-
 ### What is “Immature Coinbase”?  
 After you’ve successfully mined your block, another 1000 blocks need to be found in order for your coinbase to mature. Prior to this occurring, the outputs cannot be spent.
 
 ### I have only mined, but my wallet balance is 2880.016. Where did the 0.016 grins come from?
 These are transaction fees. You get paid for including a transaction into a block that you have successfully mined. If you if you run `grin wallet outputs` you will see for which block that was, and can also check it on one of the block explorers.
 
-### Is there a wallet with a GUI?
-There's a WIP [web wallet interface](https://github.com/mimblewimble/grin-web-wallet). A running node is required.
-
 
 ## Privacy and Security
 
 #### How does Grin compare to other privacy preserving zero-knowledge blockchains like Zcash?
-- https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash
+https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash
 
 #### Is Grin quantum safe? 
-- See [this](https://www.grin-forum.org/t/tx-graph-confidentiality/1260/6) conversation.
+See [this](https://www.grin-forum.org/t/tx-graph-confidentiality/1260/6) conversation.
 
 #### Where can I learn more about the privacy preserving properties of Grin?
-- See the [privacy primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer)
+See the [privacy primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer)
 
 ## Contributing
 
@@ -196,11 +185,3 @@ That's great!
 * Look at the [open pull requests](https://github.com/mimblewimble/grin/pulls).
 * There is a bi-weekly dev meeting every other Tuesday at 15:00 UTC (on odd-numbered weeks) on the `/dev` channel on Gitter. Feel free to listen in. Notes from these meetings are checked into [grin-pm](https://github.com/mimblewimble/grin-pm/tree/master/notes).
 * @yeastplume is publishing a [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
-
-## Roadmap
-
-#### What is the next big thing happening with Grin?
-- Preparing for main net launch! Check out the [issues and milestones](https://github.com/mimblewimble/grin/milestones)
-
-#### When will Mainnet be launched?
-- Jan 15th 
