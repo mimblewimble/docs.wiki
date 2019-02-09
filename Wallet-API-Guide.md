@@ -686,8 +686,10 @@ Construct a JSON format parameters:
 * `selection_strategy_is_use_all` is `true` here, to ensure we use all the existing UTXOs for getting enough input balance.
 * `"method": "file"` is strongly suggested for this splitting, for safety.
 * Regarding the transaction fee of the splitting: in this example, the fee will be `output_len * 4 + kernel_len - input_len = 500 * 4 + 500 - 500 = 2000` Milli-Grin  (i.e.  2.0 Grin Coins). So the estimated fee rate is about `0.2%` in this example.  (Note: here we suppose the total inputs number is also `500`, it's a reasonable assumption since we most likely got one change output for one transaction.)
+* Before calling `issue_send_tx` API to execute this splitting, remember to use `retrieve_summary_info` API to retrieve the `amount_currently_spendable` and make sure the total spendable amount is enough for this splitting, including the fee.
+* The `499` split change output will have the same amount for each. That means we will get 499 UTXOs and each UTXO has an amount: `(origin_total_spendable - fee - 2) / 499`.
 
-Then, the remaining parts for finishing this splitting transaction, we can follow the above guide: [Wallet Sending via API (Method: File)](#file-method).
+Then, for the remaining parts to finish this splitting transaction, we can follow the above guide: [Wallet Sending via API (Method: File)](#file-method).
 
 
 2. Make 500 Transactions with Generated 500 UTXOs
