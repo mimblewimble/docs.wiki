@@ -654,9 +654,11 @@ Or as an option solution, you can run `grin wallet repost` command for this purp
 
 ### Batch Payment
 
-For example, in mining pool use case, we could setup an automatic payout on a scheduled periodic time, and we need make hundred/thousand payments in one time. And there're some similar batch payment use cases like this.
+For example, in mining pool use case, we could setup an automatic payout on a scheduled periodic time, and we need make hundred/thousand payments in one time. Surely there're also a lot of other similar batch payment use cases like this.
 
-The batch payment (i.e. multiple receivers for one transaction) feature is planed in the future release, at this moment, we only can pay one receiver for one transaction. Because we need wait 10 confirmations (suppose we set `minimum_confirmations=10`) for each transaction, the wallet balance will be locked for about 10 minutes after we did one transaction. That's quite inconvenient and inefficient for batch payment use case.
+The batch payment (i.e. multiple receivers for one transaction) feature is planed in the future release. At this moment (for version 1.0.x), we only can pay one receiver for one transaction.
+
+Because we need wait 10 confirmations (suppose we set `minimum_confirmations=10`) for each transaction, the wallet balance will be locked for about 10 minutes after we did one transaction. That's quite inconvenient and inefficient for batch payment use case.
 
 But we have a workaround solution here, before we release the real `batch payment` feature.
 
