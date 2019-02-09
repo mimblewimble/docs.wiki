@@ -685,6 +685,7 @@ Construct a JSON format parameters:
 * The `num_change_outputs` is the desired numbers minus one, since we have one `receiver` output on this transaction.
 * `selection_strategy_is_use_all` is `true` here, to ensure we use all the existing UTXOs for getting enough input balance.
 * `"method": "file"` is strongly suggested for this splitting, for safety.
+* Regarding the transaction fee of the splitting: in this example, the fee will be `output_len * 4 + kernel_len - input_len = 500 * 4 + 500 - 500 = 2000` Milli-Grin  (i.e.  2.0 Grin Coins). So the estimated fee rate is about `0.2%` in this example.  (Note: here we suppose the total inputs number is also `500`, it's a reasonable assumption since we most likely got one change output for one transaction.)
 
 Then, the remaining parts for finishing this splitting transaction, we can follow the above guide: [Wallet Sending via API (Method: File)](#file-method).
 
