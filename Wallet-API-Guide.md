@@ -644,6 +644,8 @@ To avoid the racing exception, either you're sure this transaction can't finish,
 
 For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 2 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try re-posting it to the chain. The re-posting is a safe operation.
 
+In case of this transaction is already included on the chain, the `post_tx` API will get `500 Internal Server Error`, with an error message `failed to validate tx`.
+
 [To Be Completed]
 
 Or as an option solution, you can run `grin wallet repost` command for this purpose, refer to [repost usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
