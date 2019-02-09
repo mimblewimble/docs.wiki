@@ -698,6 +698,21 @@ Remember to query the transaction / output status, and wait till 10 (for example
 
 With the generated `1,000` UTXOs in step 1, we're ready to make `1,000` transactions to those `1,000` receivers. There's nothing special here compared to making a payment to one receiver, just follow those steps which has been introduced in [Wallet Sending via API](#wallet-sending-via-api) (and don't forget the [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query) and [How to Collaborate Send/Receive and Query/Cancel/Post](#collaborate-sendreceive-and-querycancelpost) ), and make these payments one by one.
 
+An important **note** is, please remember to set `selection_strategy_is_use_all` as `false` for these payments! 
+
+For example, the constructed JSON format parameters of a payment:
+```Javascript
+{
+  "amount": 2000000000, 
+  "minimum_confirmations": 10,
+  "method": "http",
+  "dest": "https://{one-receiver's address and port}",
+  "max_outputs": 2,
+  "num_change_outputs": 1,
+  "selection_strategy_is_use_all": false
+}
+```
+
 For wallet performance reason, depending on what kind of CPU your wallet's running, you could need sleep 1 or 2 seconds between each payment. Then, `1,000` payments could need 15 or 30 minutes to complete. If that can't reach your requirement, you can consider using multiple wallet instances for parallel calling, each wallet instance is a completely independent wallet with its own `wallet_data`, configuration file, and port.
 
 
