@@ -664,10 +664,11 @@ But we have a workaround solution here, before we release the real `batch paymen
 
 The basic idea is to split our wallet balance before we do the batch payment.
 
-For example, if we have total 1,000 spendable Grin coins in the wallet, and we need do a 500 receivers batch payment, and suppose every payment is less than 2 Grin coins, then we can do it at the following steps:
+For example, if we have total 2,004 spendable Grin coins in the wallet, and we need do a 1,000 receivers batch payments, and suppose every payment is less than 2 Grin coins, then we can do it at the following steps:
 
-1. Split Wallet Outputs
-We can use `issue_send_tx` API to generate 500 UTXOs for ourselves at one time.
+#### 1. Split Wallet Outputs
+
+We can use `issue_send_tx` API to generate 1,000 UTXOs for ourselves at one time.
 
 Construct a JSON format parameters:
 ```Javascript
@@ -675,9 +676,9 @@ Construct a JSON format parameters:
   "amount": 2000000000, 
   "minimum_confirmations": 10,
   "method": "file",
-  "dest": "split.500.grin",
-  "max_outputs": 500,
-  "num_change_outputs": 499,
+  "dest": "split.1000.grin",
+  "max_outputs": 1000,
+  "num_change_outputs": 999,
   "selection_strategy_is_use_all": true
 }
 ```
@@ -685,14 +686,20 @@ Construct a JSON format parameters:
 * The `num_change_outputs` is the desired numbers minus one, since we have one `receiver` output on this transaction.
 * `selection_strategy_is_use_all` is `true` here, to ensure we use all the existing UTXOs for getting enough input balance.
 * `"method": "file"` is strongly suggested for this splitting, for safety.
-* Regarding the transaction fee of the splitting: in this example, the fee will be `output_len * 4 + kernel_len - input_len = 500 * 4 + 500 - 500 = 2000` Milli-Grin  (i.e.  2.0 Grin Coins). So the estimated fee rate is about `0.2%` in this example.  (Note: here we suppose the total inputs number is also `500`, it's a reasonable assumption since we most likely got one change output for one transaction.)
+* Regarding the transaction fee of the splitting: in this example, the fee will be `output_len * 4 + kernel_len - input_len = 1000 * 4 + 1 - 1000 = 3001` Milli-Grin  (i.e. about 3.0 Grin Coins). So the estimated fee rate is about `0.15%` in this example.  (Note: here we suppose the total inputs number is also `1,000`, it's a reasonable assumption since we most likely got one change output for one transaction.)
 * Before calling `issue_send_tx` API to execute this splitting, remember to use `retrieve_summary_info` API to retrieve the `amount_currently_spendable` and make sure the total spendable amount is enough for this splitting, including the fee.
-* The `499` split change output will have the same amount for each. That means we will get 499 UTXOs and each UTXO has an amount: `(origin_total_spendable - fee - 2) / 499`.
+* The `999` split change output will have the same amount for each. That means we will get `999` UTXOs and each UTXO has an amount: `(origin_total_spendable - fee - 2) / 999`, in this example, it's `(2004 - 3.001 - 2) / 999 = 2.001`.
 
 Then, for the remaining parts to finish this splitting transaction, we can follow the above guide: [Wallet Sending via API (Method: File)](#file-method).
 
+Remember to query the transaction / output status, and wait till 10 (for example) confirmations for this splitting transaction.
 
-2. Make 500 Transactions with Generated 500 UTXOs
+#### 2. Make `1,000` Transactions with Generated `1,000` UTXOs
+
+With the generated `1,000` UTXOs in step 1, we're ready to make `1,000` transactions to those `1,000` receivers. There's nothing special here compared to making a payment to one receiver, just follow those steps which has been introduced in [Wallet Sending via API](#wallet-sending-via-api) (and don't forget the [Transaction/Output Confirmation Query](#transactions--outputs-confirmation-query) and [How to Collaborate Send/Receive and Query/Cancel/Post](#collaborate-sendreceive-and-querycancelpost) ), and make these payments one by one.
+
+For wallet performance reason, depending on what kind of CPU your wallet's running, you could need sleep 1 or 2 seconds between each payment. Then, `1,000` payments could need 15 or 30 minutes to complete. If that can't reach your requirement, you can consider using multiple wallet instances for parallel calling, each wallet instance is a completely independent wallet with its own `wallet_data`, configuration file, and port.
+
 
 [To Be Completed]
 
