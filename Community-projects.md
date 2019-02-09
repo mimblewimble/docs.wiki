@@ -48,7 +48,8 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](http://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
-* [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin client, built using Electron
+* [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
+* [Superlinear](http://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Other services
