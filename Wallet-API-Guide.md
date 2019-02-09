@@ -664,11 +664,11 @@ But we have a workaround solution here, before we release the real `batch paymen
 
 The basic idea is to split our wallet balance before we do the batch payment.
 
-For example, if we have total 2,004 spendable Grin coins in the wallet, and we need do a 1,000 receivers batch payments, and suppose every payment is less than 2 Grin coins, then we can do it at the following steps:
+For example, if we have total `2,004` spendable Grin coins in the wallet, and we need do a `1,000` receivers batch payments, and suppose every payment is less than `2` Grin coins, then we can do it at the following steps:
 
 #### 1. Split Wallet Outputs
 
-We can use `issue_send_tx` API to generate 1,000 UTXOs for ourselves at one time.
+We can use `issue_send_tx` API to generate `1,000` UTXOs for ourselves at one time.
 
 Construct a JSON format parameters:
 ```Javascript
@@ -715,9 +715,7 @@ For example, the constructed JSON format parameters of a payment:
 
 For wallet performance reason, depending on what kind of CPU your wallet's running, you could need sleep 1 or 2 seconds between each payment. Then, `1,000` payments could need 15 or 30 minutes to complete. If that can't reach your requirement, you can consider using multiple wallet instances for parallel calling, each wallet instance is a completely independent wallet with its own `wallet_data`, configuration file, and port.
 
-
-[To Be Completed]
-
+## Messages and Signature
 
 [To Be Completed]
 
