@@ -21,7 +21,8 @@
 # Forums
 
 * [Grin Main Forum](https://www.grin-forum.org/)
-* [Mimblewimble at Reddit](https://www.reddit.com/r/mimblewimble)
+* [Mimblewimble subreddit](https://www.reddit.com/r/mimblewimble)
+* [Grin subreddit](https://www.reddit.com/r/grin)
 
 
 
