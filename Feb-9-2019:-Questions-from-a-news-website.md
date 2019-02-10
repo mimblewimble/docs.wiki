@@ -20,7 +20,7 @@ Not thus far.
 
 #### On how many exchanges (we counted 13) is Grin available now and on how many do you expect it to be, by the end of this year?
 
-We're not counting.
+We're not counting. We don't do applications, and we don't pay listing fees. We welcome integrations however (as well as contributions to the dev fund).
 
 #### Do you have any new partnerships (merchants, etc.) in the pipeline? Anything you can share with us?
 
@@ -60,7 +60,7 @@ Individual use cases or applications that are unique to a universally open and c
 
 #### What happens if you don't manage to bring Yeastplume on board?
 
-We'll have less dry Irish humour and vodka drinkers on the team.
+We'll have less dry Irish humour and vodka drinkers on the team. It seems however that we're going to have to do with him for quite a bit longer after all.
 
 #### Do you have a plan B?
 
