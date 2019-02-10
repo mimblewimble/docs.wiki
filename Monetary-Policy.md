@@ -28,7 +28,7 @@ Currencies with set supply are extremely experimental. Miners likely need incent
 
 ## Sound money has more to do with transparent emission than a capped supply
 
-One of the pitfalls of monetary inflation in fiat currencies is governments can inflate the monetary supply on a whim. This has been used to disastrous effect throughout history. A non-sovereign, open source, consensus based currency solves this issue by making the emission policy well known ahead of time, and makes it difficult if not impossible to change. Based on this definition of soundness, Grin is just as much "sound money" as Bitcoin. Removing central authorities with arbitrary control is much more what makes Bitcoin important than the arbitrary amount of its capped supply. 
+One of the pitfalls of monetary inflation in fiat currencies is governments can inflate the monetary supply on a whim. This has been used to disastrous effect throughout history. A non-sovereign, open source, consensus based currency solves this issue by making the emission policy well known ahead of time, and makes it difficult if not impossible to change. *Based on this definition of soundness, Grin is just as much "sound money" as Bitcoin.* Removing central authorities with arbitrary control is much more what makes Bitcoin important than the arbitrary amount of its capped supply. 
 
 Nick Szabo commented on Bitcoin's fixed supply that ["a wide variety of supply algos would have worked, as long as they are predictable. […] Security/trust min[imization] is responsible for more of the value"](https://twitter.com/NickSzabo4/status/1077317105148547072). 
 
