@@ -24,33 +24,44 @@ Multiple studies have shown that a considerable amount of coins get lost, burnt 
 
 ## Tail emission may be required for long term stability
 
-Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
+Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees. Note: [currency deflation is historically not a good thing.](https://en.wikipedia.org/wiki/Deflation#Historical_examples)
 
 ## Sound money has more to do with transparent emission than a capped supply
 
-One of the pitfalls of monetary inflation in fiat currencies is governments can inflate the monetary supply on a whim. This has been used to disastrous effect throughout history. A sovereign, open source, consensus based currency solves this issue by making the emission policy well known ahead of time, and makes it difficult if not impossible to change. Based on this definition of soundness, Grin is just as much "sound money" as Bitcoin. Removing central authorities with arbitrary control is much more what makes Bitcoin important than the arbitrary amount of its capped supply. Nick Szabo commented on Bitcoin's fixed supply that ["a wide variety of supply algos would have worked, as long as they are predictable. […] Security/trust min[imization] is responsible for more of the value"](https://twitter.com/NickSzabo4/status/1077317105148547072). There are plenty of cryptocurrencies identical to Bitcoin but with smaller capped supplies, can you name any of them?
+One of the pitfalls of monetary inflation in fiat currencies is governments can inflate the monetary supply on a whim. This has been used to disastrous effect throughout history. A non-sovereign, open source, consensus based currency solves this issue by making the emission policy well known ahead of time, and makes it difficult if not impossible to change. Based on this definition of soundness, Grin is just as much "sound money" as Bitcoin. Removing central authorities with arbitrary control is much more what makes Bitcoin important than the arbitrary amount of its capped supply. 
+
+Nick Szabo commented on Bitcoin's fixed supply that ["a wide variety of supply algos would have worked, as long as they are predictable. […] Security/trust min[imization] is responsible for more of the value"](https://twitter.com/NickSzabo4/status/1077317105148547072). 
+
+There are plenty of cryptocurrencies identical to Bitcoin but with smaller capped supplies, how many of them can you name?
 
 ## Inflation may make price more stable
 
-As an experimental hypothesis, Grin's inflation rate may discourage hoarding, improving its distribution. This disincentivizes "whales," who otherwise have an inordinate amount of control over the price of an asset, and downplays speculative bubbles and price swings.
-This argument is discussed at length in [Bitcoins are not digital greenbacks](https://www.lesswrong.com/posts/P9jggxRZTMJcjnaPw/bitcoins-are-not-digital-greenbacks), in which Wei Dai himself considers "Bitcoin to have failed with regard to its monetary policy".
- Constant emission could provide enhanced supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: Bitcoin becoming widely usable as a method of exchange versus a strict store of value depends on the concept of "[Keynesian beauty contests.](https://jpkoning.blogspot.com/2018/10/bitcoin-and-bubble-theory-of-money.html)" The experiment is ongoing.
+As an experimental hypothesis, Grin's inflation rate may discourage hoarding early on, improving its distribution. Inflation disincentivizes "whales," who have an inordinate amount of control over the price of an asset, and should act to downplay speculative bubbles and price swings. Early adopters get just as much out of grin as those who adopt later.
+This argument is discussed at length in [Bitcoins are not digital greenbacks](https://www.lesswrong.com/posts/P9jggxRZTMJcjnaPw/bitcoins-are-not-digital-greenbacks), in which Wei Dai himself considers "Bitcoin to have failed with regard to its monetary policy". Grin is aiming for as equal access and utility as possible for all users, now and in the future. 
+
+Constant emission could provide enhanced supply/demand certainty for all types of users, and allow transparent and natural pricing. Note: Bitcoin becoming widely usable as a method of exchange versus a strict store of value depends on the concept of "[Keynesian beauty contests.](https://jpkoning.blogspot.com/2018/10/bitcoin-and-bubble-theory-of-money.html)" The experiment is ongoing.
 
 ## There are already better store of values or "get rich quick" coins
 
-Grin is privacy and scalability focused. Its qualities are better utilized as a medium of exchange than as a store of value.
+Grin is focused on privacy, scalability and fairness. If groups or individuals "get rich quick," they will have power to influence the entire grin economy more than others. Grin is not for creating technocrats, but for providing private digital cash to as many people as possible. Hoarding is a huge centralization pressure, and grin emission policy hopes to mitigate this.
+
+The idea is to use grin like you use your bicycle, to get you around and make you more efficient, not to store in your garage hoping its value goes up.
 
 ## It will get forked into a "get rich quick" coin
 
-Fine. But the keyword in "get rich quick" is _quick_. Moderate yearly variations in supply are fairly slow in comparison. Grin isn't for getting rich quick.
+[Fine.](http://woke.mw) But the keyword in "get rich quick" is _quick_. Moderate yearly variations in supply are fairly slow in comparison. Grin isn't for getting rich quick.
 
 ## Confidential Assets allow parallel monetary policies to be soft-forked in later
 
-If the current monetary policy is keeping you from contributing to Grin, you should still stick around. [Confidential Assets](https://lists.launchpad.net/mimblewimble/msg00103.html), an invention by early Mimblewimble contributor Andrew Poelstra, allow alternative assets (with differing cryptography, emission rates, and more, including coins pegged to other assets/blockchains) to be added to Grin later on via soft fork. These assets add very little to the chain size, make all other assets (like the native grin token) more private, and can be embraced or ignored as one wishes without compromising any other asset (grin or otherwise) on the chain. Grin is a minimal Mimblewimble implementation, but it will grow and evolve. Mimblewimble is nimble.
+If the current monetary policy is keeping you from contributing to Grin, you should still stick around. [Confidential Assets](https://lists.launchpad.net/mimblewimble/msg00103.html), an invention by early Mimblewimble contributor Andrew Poelstra, allow alternative assets (with differing cryptography, emission rates, and more; including coins pegged to other assets/blockchains) to be added to Grin later on via soft fork. These assets add very little to the chain size, make all other assets (like the native grin token) more private, and can be embraced or ignored as one wishes without compromising any other asset (grin or otherwise) on the chain. Grin is a minimal Mimblewimble implementation, but it will grow and evolve. Mimblewimble is nimble.
 
 ## We are in the early days of cryptoeconomics
 
-Experiments in transparent, collaborative monetary policies are very immature. Bitcoin is only ten years old and the experiment is still going strong. The time is ripe not for copycat experiments, but novel variations. Only time will tell, but the sooner we start running alternative monetary policy experiments the sooner we get useful data. There are only ~28 million Bitcoin wallets today (many of them not in active use, or secondary wallets for single users). That means less than one-half of one percent of the global population has their own wallet. Because you are here means you care about the entire premise of cryptocurrencies, it is important to be open minded when things are so new and uncertain.
+Experiments in transparent, collaborative monetary policies are very immature. Bitcoin is only ten years old and the experiment is still going strong. The time is ripe not for copycat experiments, but novel variations. Only time will tell, but the sooner we start running alternative monetary policy experiments the sooner we get useful data. 
+
+There are only ~28 million Bitcoin wallets today (many of them not in active use, or secondary wallets for single users). That means less than one-half of one percent of the global population has their own wallet. Because you are here means you care about the entire premise of cryptocurrencies, it is important to be open minded when things are so new and uncertain.
+
+Onward.
 
 ## Further discussion
 There is a long discussion regarding Grin's monetary policy in the community [forum](https://www.grin-forum.org/t/emmission-rate-of-grin/171).
