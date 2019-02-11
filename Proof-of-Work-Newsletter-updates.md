@@ -6,8 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Feb 08 2019: PoW#58
+# Feb 15 2019: PoW#59
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Feb 08 2019: PoW#58
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [7 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-02..2019-02-08+) in the past week, by 7 unique contributors.
+* PR by @yeastplume was merged that makes [partial support for Grin on Windows 10 possible](https://github.com/mimblewimble/grin/pull/2535). Full support coming soon<sup>TM</sup>.  
+* Ironbelly, iOS and Android wallet, was [open sourced](https://github.com/cyclefortytwo/ironbelly).
+* The team behind Etherscan launched a [Grin Block Explorer](https://grin.blockscan.com).
+* Grin StackExchange was proposed. [Please follow](https://area51.stackexchange.com/proposals/121344/grin?referrer=F5O8prRlE2CsYB7yZ-ZZLw2) to help us to the next stage in the review process.
+* A [Max Coin Cap for Grin](https://tmgox.com/product/grin-max-coin-cap-bucket/) of the bucket variant has been introduced. Big impact on the cryptoeconomics. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # Feb 01 2019: PoW#57
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
