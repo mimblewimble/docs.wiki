@@ -17,6 +17,7 @@
 * [GrinCoin at Telegram](https://telegram.me/GrinCoin) Telegram chat for news, updates and discussions.
 * [Grinfans at Telegram](https://telegram.me/grinfans) with deep-dive articles of Mimblewimble and Grin.
 * [GrinHub](https://grin-hub.org/) Community hub for news, updates and discussions.
+* [Grin Community at Discord](https://discord.gg/wH6uj7z)
 
 # Forums
 
