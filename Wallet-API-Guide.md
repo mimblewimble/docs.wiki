@@ -338,7 +338,53 @@ Then, in normal case, a wallet sending (payment) is done. We will discuss how to
 
 ## Keybase Method
 
-[To Be Completed]
+Grin wallet support Keybase plugin method, using Keybase encrypted private communication channel as a safe transmitting tool. It's a better method that Http/s for those users whose grin wallet is under NAT and hard to open a port on router or firewall, and easy to use. And comparing to `File` method, this `Keybase` method is more efficient because it's a realtime processing.
+
+To use Keybase plugin, the receiver must have Keybase installed and running, and of course a Keybase account is needed and keep it login. Propose the receiver to use `keybase status` command to double check the following status of keybase, before sender start making a payment with keybase method:
+```Bash
+$ keybase status
+```
+The output should contains the following:
+```Bash
+...
+Logged in:     yes
+
+Device:
+    ...
+    status:    active
+
+Service:
+    status:    running
+```
+
+The steps of using this `keybase` method to make a payment are almost same as [HTTP/s method](#https-method), the difference is:
+1. The receiver must have grin wallet listening on keybase plugin.
+```Bash
+$ grin wallet listen -m keybase
+```
+2. The constructed JSON format parameters for the 1st step is a little bit different:
+
+For example:
+```javascript
+{
+  "amount": 150000000, 
+  "minimum_confirmations": 10,
+  "method": "keybase",
+  "dest": "gringod",
+  "max_outputs": 2,
+  "num_change_outputs": 1,
+  "selection_strategy_is_use_all": false
+}
+```
+**Note**:
+* `"method": "keybase"`
+* `dest` here must fill the receiver's keybase account name, for example `gringod` here in above example.
+
+then, for the 2nd step (call the `issue_send_tx` API with above parameters) and the 3rd step (call `post_tx` API to post the transaction to the chain) are same as [HTTP/s method](#https-method).
+
+**Important Notes for Keybase method**:
+* For saving the CPU load, the Keybase communication channel polling has a long interval (about 5 seconds) by default, and a long TTL (about 60 seconds), so it's not efficient if you need call a payment frequently especially in batch payment case.
+* But these timers can be adapted for much better performance in this special use case, please contact us if need further suggestions on this.
 
 # Wallet Query APIs
 
