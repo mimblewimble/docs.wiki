@@ -390,7 +390,7 @@ then, for the 2nd step (call the `issue_send_tx` API with above parameters) and 
 
 ## Transactions Query
 
-We can use `retrieve_txs` API for transactions query, normally this is the **1st step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction UUID). For detail info of this API, refers to [retrieve_txs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-txs).
+We can use `retrieve_txs` API for transactions query, normally this is the **1st step** in a query, if we start from the `Shared Transaction Id` (i.e. wallet transaction [UUID](https://crates.io/crates/uuid)). For detail info of this API, refers to [retrieve_txs API doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#get-retrieve-txs).
 
 Let's simulate this API call with `curl`:
 
