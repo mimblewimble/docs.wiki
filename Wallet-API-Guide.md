@@ -340,7 +340,7 @@ Then, in normal case, a wallet sending (payment) is done. We will discuss how to
 
 Grin wallet support Keybase plugin method, using Keybase encrypted private communication channel as a safe transmitting tool. It's a better method that Http/s for those users whose grin wallet is under NAT and hard to open a port on router or firewall, and easy to use. And comparing to `File` method, this `Keybase` method is more efficient because it's a realtime processing.
 
-To use Keybase plugin, the receiver must have Keybase installed and running, and of course a Keybase account is needed and keep it login. Propose the receiver to use `keybase status` command to double check the following status of keybase, before sender start making a payment with keybase method:
+To use Keybase plugin, both the sender and the receiver must have Keybase installed and running, and of course a Keybase account is needed and keep it login. Propose to use `keybase status` command to double check the following status of keybase, before sender start making a payment with keybase method:
 ```Bash
 $ keybase status
 ```
