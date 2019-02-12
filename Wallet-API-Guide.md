@@ -172,7 +172,7 @@ For example:
   "minimum_confirmations": 10,
   "method": "http",
   "dest": "https://demo.grin.icu:3415",
-  "max_outputs": 2,
+  "max_outputs": 500,
   "num_change_outputs": 1,
   "selection_strategy_is_use_all": true
 }
@@ -183,8 +183,9 @@ Some additional notes on above parameters:
 1. `amount` is using Nano Grin as unit, i.e. 10^-9 Grin. For example, the amount `110000000` here means `0.11` Grin coins.
 2. both https and https share the same `method` name: `http`.
 3. `"dest": "https://demo.grin.icu:3415"` here is using https. If you need use http, just modify the url as `http://...`.
-4. For a simple case, normally we have one change output for self and another output for payee, that's why in this example I set it as `"max_outputs": 2` and `"num_change_outputs": 1`.
+4. For a simple case, normally we have one change output for self and another output for payee, that's why in this example I set `"num_change_outputs": 1`.
 5. `"selection_strategy_is_use_all": true` is the proposed setting (to make the chain has the minimum UTXO sets). But if you have multiple payments need to be done quickly, you can set it as `false`. Because with `true`, we will get all the balance locked until current transaction is confirmed on the chain (that's 10 blocks or about 10 minutes). With `"selection_strategy_is_use_all": false`, only part of UTXOs (sum up to be able to pay the amount) will be used.
+6. `"max_outputs"` here means the maximum UTXOs can be used for this transaction. And it's a soft limit, when this is not enough to cover the whole output amount, the wallet will include more outputs. The proposed value here is `500`.
 
 ### 2nd Step
 Call the `issue_send_tx` API with above parameters.
@@ -292,7 +293,7 @@ For example:
   "minimum_confirmations": 10,
   "method": "file",
   "dest": "file1.json",
-  "max_outputs": 2,
+  "max_outputs": 500,
   "num_change_outputs": 1,
   "selection_strategy_is_use_all": true
 }
@@ -371,7 +372,7 @@ For example:
   "minimum_confirmations": 10,
   "method": "keybase",
   "dest": "gringod",
-  "max_outputs": 2,
+  "max_outputs": 1,
   "num_change_outputs": 1,
   "selection_strategy_is_use_all": false
 }
@@ -753,7 +754,7 @@ For example, the constructed JSON format parameters of a payment:
   "minimum_confirmations": 10,
   "method": "http",
   "dest": "https://{one-receiver's address and port}",
-  "max_outputs": 2,
+  "max_outputs": 1,
   "num_change_outputs": 1,
   "selection_strategy_is_use_all": false
 }
