@@ -689,13 +689,19 @@ To avoid the racing exception, either you're sure this transaction can't finish,
 
 ### Re-Posting a Transaction
 
-For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 2 minutes but the transaction status is still `Unconfirmed`), you can call `post_tx` API again to try re-posting it to the chain. The re-posting is a safe operation.
+For an `Unconfirmed` sending transaction, if you make sure the previous posting doesn't work (for example you already waited 2 minutes but the transaction status is still `Unconfirmed`), you can call `repost` API to try re-posting it to the chain. The re-posting is a safe operation.
 
-In case of this transaction is already included on the chain, the `post_tx` API will get `500 Internal Server Error`, with an error message `failed to validate tx`.
+In case of this transaction is already included on the chain, the `repost` API will get `500 Internal Server Error`, with an error message `failed to validate tx`.
 
-[To Be Completed]
+For detail of this `repost` API, refer to [Repost API Doc](https://github.com/mimblewimble/grin/blob/master/doc/api/wallet_owner_api.md#post-repost-tx).
 
-Or as an option solution, you can run `grin wallet repost` command for this purpose, refer to [repost usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
+To simulate this API call here with `curl`:
+```Bash
+$ curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/repost?id=2 2>/dev/null
+```
+And you can use UUID instead of the entry id. Also, the `fluff` parameter is feasible here.
+
+This API is identical to the command `grin wallet repost`, refer to [repost command usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
 
 ## Special Use Cases
 
