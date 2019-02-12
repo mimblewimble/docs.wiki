@@ -26,6 +26,9 @@
 ## Keybase
 * [Grin on Keybase](https://keybase.io/team/grincoin). End to end encrypted chat group on Keybase.
 
+## Discord
+* [Grin Community at Discord](https://discord.gg/wH6uj7z)
+
 ## Telegram
 * [GrinCoin at Telegram](https://telegram.me/GrinCoin) Telegram chat for news, updates and discussions.
 * [GrinFans at Telegram](https://telegram.me/grinfans) with deep-dive articles of Mimblewimble and Grin.
