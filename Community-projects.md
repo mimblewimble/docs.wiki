@@ -27,7 +27,8 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by [@0xb100d](https://twitter.com/0xb100d)
 
 # Miners
-* [bminer](https://www.bminer.me/) Added Grin support in 12.0.1. Use latest version. 
+* [bminer](https://www.bminer.me/) Added Grin support in 12.0.1. Use latest version.
+* [ePIC Boost Miner](https://github.com/EPICBOOST/ePIC-Boost-Miner), designed to give the best performance on Sapphire’s RX 570 16GB Graphics Card
 * [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
 * [GrinPro Miner](https://grinpro.io) (Windows & Linux)
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
