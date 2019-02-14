@@ -3,8 +3,9 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 # Exchanges
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
-* [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
+* [Bisq](https://bisq.network/), decentralized, p2p exchange
+* [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
 * [ChainRift](https://www.chainrift.com/)
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
@@ -12,7 +13,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
 * [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
-* [International Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
+* [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
