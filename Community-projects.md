@@ -12,6 +12,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
 * [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
+* [International Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
