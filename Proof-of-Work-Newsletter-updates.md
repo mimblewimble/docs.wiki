@@ -6,10 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Feb 15 2019: PoW#59
+# Feb 22 2019: PoW#57
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
-# Feb 08 2019: PoW#58
+# Feb 15 2019: PoW#56
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+* [24 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-09..2019-02-15+) in the past week, by 11 unique contributors.
+* A look at what's targeted for v.1.0.2. 
+* Libgrin, a [grin library written in Go](https://github.com/blockcypher/libgrin), was open sourced by Grimint.
+* Coinspect [was chosen for the security audit](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190212-meeting-governance.md#decision-security-audit-firm) of the core, keychain, wallet, and chain crate in the latest governance meeting.
+  
+* More Grin info [here](https://grinnews.substack.com).
+
+
+# Feb 08 2019: PoW#55
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [7 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-02..2019-02-08+) in the past week, by 7 unique contributors.
 * PR by @yeastplume was merged that makes [partial support for Grin on Windows 10 possible](https://github.com/mimblewimble/grin/pull/2535). Full support coming soon<sup>TM</sup>.  
@@ -19,7 +29,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * A [Max Coin Cap for Grin](https://tmgox.com/product/grin-max-coin-cap-bucket/) of the bucket variant has been introduced. Big impact on the cryptoeconomics. 
 * More Grin info [here](https://grinnews.substack.com).
 
-# Feb 01 2019: PoW#57
+# Feb 01 2019: PoW#
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [18 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-26..2019-02-01+) in the past week, by 10 unique contributors.
 * [Grin v1.0.1](https://www.grin-forum.org/t/grin-v1-0-1-released/3765) is out.
@@ -32,7 +42,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * [Berlin meetup this week](https://www.meetup.com/MimbleWimble-Grin-Berlin/events/258289958/) on Feb 7 - come say hi!
 * More Grin info [here](https://grinnews.substack.com).
 
-# Jan 25 2019: PoW#56
+# Jan 25 2019: PoW#
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [26 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-19..2019-01-25+) in the past week, by 13 unique contributors.
 * [Development meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190122-meeting-development.md): v.1.1.0 planning, pull request review process, release work processes, and mainnet retrospective.
@@ -42,7 +52,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * Grinbox is now [open sourced](https://medium.com/vault713/opening-up-grinbox-a40ba1090bcd) and has integration documentation.
 * More Grin info [here](https://grinnews.substack.com).
 
-# Jan 18 2019: PoW#55
+# Jan 18 2019: PoW#
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Mainnet was successfully released. [Retrospective by Igno](https://lists.launchpad.net/mimblewimble/msg00622.html) to the mailing list.
 * [22 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-01-12..2019-01-18+) in the past week, by 13 unique contributors.
