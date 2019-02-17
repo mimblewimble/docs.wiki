@@ -72,7 +72,7 @@ Copy this text into a `nightly-update.sh` in the same directory as the above:
 ```sh
 #!/bin/sh
 
-cd /home/ubuntu/mimblewimble/grin
+cd /home/alice/mimblewimble/grin
 git pull
 cargo build --release
 sudo systemctl restart grin
