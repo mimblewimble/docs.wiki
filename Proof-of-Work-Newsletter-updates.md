@@ -10,12 +10,12 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Feb 15 2019: PoW#56
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [24 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-09..2019-02-15+) in the past week, by 11 unique contributors.
-* A look at what's targeted for v.1.0.2. 
+* A look at what's [targeted for v.1.0.2](https://github.com/mimblewimble/grin/issues?utf8=✓&q=milestone%3A1.0.2).
+* @yeastplume begun effort to [split out wallet into its own repo](https://github.com/mimblewimble/grin-wallet). Will allow node and wallet individual roadmaps, and makes it easier to support third party development.
 * Libgrin, a [grin library written in Go](https://github.com/blockcypher/libgrin), was open sourced by Grimint.
 * Coinspect [was chosen for the security audit](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190212-meeting-governance.md#decision-security-audit-firm) of the core, keychain, wallet, and chain crate in the latest governance meeting.
-  
 * More Grin info [here](https://grinnews.substack.com).
 
 
