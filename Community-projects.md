@@ -15,6 +15,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
+* [TradeOgre](https://tradeogre.com/)
 
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
