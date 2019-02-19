@@ -54,7 +54,7 @@ _Note: Though we aim to only include legitimate links here, the Grin Developers/
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
 * [Superlinear](http://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
-* [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac and Windows.
+* [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac and Windows. Open Source.
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Other services
