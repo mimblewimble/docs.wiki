@@ -1,4 +1,5 @@
-_![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Note: Though we aim to only include legitimate links here, the Grin Developers/Council ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)**do not**![#f03c15](https://placehold.it/15/f03c15/000000?text=+) endorse any of the sites listed below, ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)**nor**![#f03c15](https://placehold.it/15/f03c15/000000?text=+) do we vouch for their accuracy, security or appropriateness. ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Use these services at your own risk![#f03c15](https://placehold.it/15/f03c15/000000?text=+)._ 
+![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20Though%20we%20aim%20to%20only%20include%20legitimate%20links%20here,%20the%20Grin%20Developers/Council%20DO%20NOT%20endorse%20any%20of%20the%20sites&bold)
+![Warning2](https://place-hold.it/850x30/f03c15/ffffff?text=listed%20below%20NOR%20do%20we%20vouch%20for%20their%20accuracy,%20security%20or%20appropriateness.%20Use%20these%20services%20at%20your%20own%20risk!&bold)
 
 # Exchanges
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
