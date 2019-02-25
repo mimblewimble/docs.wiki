@@ -6,8 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Feb 22 2019: PoW#57
+# Feb 29 2019: PoW#58
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Feb 22 2019: PoW#57
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [Grin v1.0.2](https://github.com/mimblewimble/grin/releases/tag/v1.0.2) has been released! Make sure you upgrade, anybody with a node running behind NAT should see more stable behavior in terms of number of outbound connections.
+* [7 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-16..2019-02-24+) in the past week, by 4 unique contributors.
+* The C++ implementation developed by @DavidBurkett [went live on windows](https://www.grin-forum.org/t/grin-is-live-on-windows/4136).
+* [SuperGrin, a GUI wallet for OSX](https://www.grin-forum.org/t/supergrin-gui-wallet-mainnet-v1-0-1/4125) was  open sourced by @rheza.
+* [WIP PR](https://github.com/mimblewimble/grin/pull/2615) by @JeremyRubin to switch to CuckooCache data structure.
+* [WIP PR](https://github.com/mimblewimble/grin/pull/2598) by @mcdallas to add webhooks for network and chain events.
+* [Development meeting notes](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190219-meeting-development.md) planning the v1.0.2 release, discussing v1.1.0 scope and error management. 
+* [Facebook live video](https://m.facebook.com/story.php?story_fbid=390348438365157&id=2159477687456920) from last week's Bangkok meetup where @garyyu presented. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # Feb 15 2019: PoW#56
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
