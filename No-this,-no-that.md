@@ -15,7 +15,9 @@ no instamine
 no airdrops
 no mining tax
 no masternodes
-no room for spam
 no middlemen
+no partnerships
+no room for spam
 no staking
+no drama
 `````
