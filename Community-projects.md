@@ -36,18 +36,23 @@
 * [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
 * [GrinPro Miner](https://grinpro.io) (Windows & Linux)
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
+* [MinerBabe](https://www.minerbabe.com/)
 
 # Mining Pools
-* [BTC.com](https://pool.btc.com)(1.5% Fee PPS)
+For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
+* [BTC.com](https://pool.btc.com) (1.5% Fee PPS)
 * [CuckooMine](https://cuckoomine.org)
 * [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
 * [GrinCoin](https://www.grincoin.pl/)
-* [GrinMint](http://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/)
+* [GrinMint](http://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/) ([Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876))
 * [GrinPool.co](https://grinpool.co)
 * [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi)
 * [LeafPool](https://grin.leafpool.com/)
+* [Luxor](https://grin.luxor.tech/)
 * [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
 * [Sparkpool](https://sparkpool.com)
+* [Uupool](https://uupool.cn/)
+* [666pool](http://www.666pool.cn/pool/)
 
 # Wallets
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
