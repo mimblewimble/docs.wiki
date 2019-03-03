@@ -10,6 +10,7 @@
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
 * [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
+* [BitForex](https://www.bitforex.com/)
 * [ChainRift](https://www.chainrift.com/)
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
