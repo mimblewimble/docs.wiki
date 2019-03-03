@@ -1,10 +1,13 @@
 ![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20Though%20we%20aim%20to%20only%20include%20legitimate%20links%20here,%20the%20Grin%20Developers/Council%20DO%20NOT%20endorse%20any%20of%20the%20sites&bold)
 ![Warning2](https://place-hold.it/850x30/f03c15/ffffff?text=listed%20below%20NOR%20do%20we%20vouch%20for%20their%20accuracy,%20security%20or%20appropriateness.%20Use%20these%20services%20at%20your%20own%20risk!&bold)
 
-# Exchanges
+# Exchanges (support deposit, withdraw, and trading)
+* [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
+* [BHex](https://www.bhex.com)
+
+# Exchanges (support deposit and trading)
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
-* [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
 * [ChainRift](https://www.chainrift.com/)
