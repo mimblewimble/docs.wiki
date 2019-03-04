@@ -6,6 +6,7 @@ Grin related events all around the world. Feel free to add your Meetup or confer
 # Past events
 
 ## 2019
+* Feb 27, Atlanta, GA: [Grin meetup](https://www.meetup.com/The-Atlanta-Blockchain/events/256086392/)
 * Feb 22, Bangkok, THA: [Grin Asia Meetup](https://www.meetup.com/grinasia/events/258729635/)
 * Jan 29, San Francisco, CA: [Bay Area Meetup](https://www.meetup.com/Grin-meetup/events/257148808/)
 * Jan 28, San Mateo, CA: [GrinconUS0](https://grincon.us/), [slides & videos](https://github.com/mimblewimble/grin-pm/blob/master/README.md#grinconus0-san-mateo-ca-jan-28-2019)
