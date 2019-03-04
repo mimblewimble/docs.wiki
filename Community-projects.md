@@ -15,7 +15,8 @@
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
-* [GrinSwap](https://grinswap.com/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
+* [GrinSwap](https://713.mw/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
+* [HitBTC](https://hitbtc.com/) ([_Announcement_])(https://blog.hitbtc.com/grin-launch-announcement/)
 * [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
@@ -25,7 +26,7 @@
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi) ([_floonet_](https://floonet.grinexplorer.net/))
-  * [GrinMint.com/explorer](http://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
+  * [GrinMint.com/explorer](https://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
   * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
 * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
 * [Blockscan](https://grin.blockscan.com/) by the same team behind *Etherscan*
@@ -48,7 +49,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [CuckooMine](https://cuckoomine.org)
 * [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
 * [GrinCoin](https://www.grincoin.pl/)
-* [GrinMint](http://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/) ([Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876))
+* [GrinMint](https://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/) ([Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876))
 * [GrinPool.co](https://grinpool.co)
 * [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi)
 * [LeafPool](https://grin.leafpool.com/)
@@ -60,15 +61,15 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 
 # Wallets
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
-* [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](http://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly. It also supports generating proofs that prove you sent a transaction or amount.
+* [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](https://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly. It also supports generating proofs that prove you sent a transaction or amount.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
-* [Superlinear](http://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
+* [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
 * there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Other services
-* [Grinbox](http://grinbox.io), a transaction building service for Grin (for "offline" txs), currently under development.
+* [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs), currently under development.
  * [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node implementation in C++ for Windows
  * [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C#
  * [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go
