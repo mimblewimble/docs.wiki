@@ -6,10 +6,19 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Feb 29 2019: PoW#58
+
+# Mar 8 2019: PoW#58
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
-# Feb 22 2019: PoW#57
+# Mar 1 2019: PoW#57
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [18 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-25..2019-03-03+) in the past week, by 9 unique contributors.
+* [Preview windows binaries available](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303) for both wallet and server now, courtesy of @yeastplume.
+* [A paper was published by GandalfThePink](https://github.com/mimblewimble/grin/issues/2504#issuecomment-467446197) proposing extensions of Mimblewimble to enable user-issued assets among other things.
+* [Funding income and spending logs](https://github.com/mimblewimble/grin-pm/pull/70) were added to grin-pm.
+* More Grin info [here](https://grinnews.substack.com).
+
+# Feb 22 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [Grin v1.0.2](https://github.com/mimblewimble/grin/releases/tag/v1.0.2) has been released! Make sure you upgrade, anybody with a node running behind NAT should see more stable behavior in terms of number of outbound connections.
 * [7 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-16..2019-02-24+) in the past week, by 4 unique contributors.
