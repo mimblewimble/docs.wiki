@@ -15,6 +15,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * [18 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-02-25..2019-03-03+) in the past week, by 9 unique contributors.
 * [Preview windows binaries available](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303) for both wallet and server now, courtesy of @yeastplume.
 * [A paper was published by GandalfThePink](https://github.com/mimblewimble/grin/issues/2504#issuecomment-467446197) proposing extensions of Mimblewimble to enable user-issued assets among other things.
+* Developer Antioch Peverell was [awarded a donation from the dev fund](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190226-meeting-governance.md) to enable full time work on Grin for the next three months.  
 * [Funding income and spending logs](https://github.com/mimblewimble/grin-pm/pull/70) were added to grin-pm.
 * More Grin info [here](https://grinnews.substack.com).
 
