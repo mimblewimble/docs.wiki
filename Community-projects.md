@@ -1,5 +1,5 @@
 ![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20Though%20we%20aim%20to%20only%20include%20legitimate%20links%20here,%20the%20Grin%20Developers/Council%20DO%20NOT%20endorse%20any%20of%20the%20sites&bold)
-![Warning2](https://place-hold.it/850x30/f03c15/ffffff?text=listed%20below%20NOR%20do%20we%20vouch%20for%20their%20accuracy,%20security%20or%20appropriateness.%20Use%20these%20services%20at%20your%20own%20risk!&bold)
+![Warning2](https://place-hold.it/850x30/f03c15/ffffff?text=listed%20below%20NOR%20do%20we%20vouch%20for%20their%20accuracy,%20security,%20or%20appropriateness.%20Use%20these%20services%20at%20your%20own%20risk!&bold)
 
 # Exchanges
 ## Support deposit, withdraw, and trading
