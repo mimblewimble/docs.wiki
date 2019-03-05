@@ -1,22 +1,22 @@
 ![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20Though%20we%20aim%20to%20only%20include%20legitimate%20links%20here,%20the%20Grin%20Developers/Council%20DO%20NOT%20endorse%20any%20of%20the%20sites&bold)
 ![Warning2](https://place-hold.it/850x30/f03c15/ffffff?text=listed%20below%20NOR%20do%20we%20vouch%20for%20their%20accuracy,%20security%20or%20appropriateness.%20Use%20these%20services%20at%20your%20own%20risk!&bold)
 
-# Exchanges (support deposit, withdraw, and trading)
+# Exchanges
+## Support deposit, withdraw, and trading
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [BHex](https://www.bhex.com)
-
-# Exchanges (support deposit and trading)
+* [ChainRift](https://www.chainrift.com/)
+## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
 * [Bisq](https://bisq.network/), decentralized, p2p exchange
 * [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
 * [BitForex](https://www.bitforex.com/)
-* [ChainRift](https://www.chainrift.com/)
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 * [GrinSwap](https://713.mw/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
-* [HitBTC](https://hitbtc.com/) ([_Announcement_])(https://blog.hitbtc.com/grin-launch-announcement/)
+* [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
 * [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
