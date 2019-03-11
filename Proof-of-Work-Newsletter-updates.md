@@ -6,9 +6,21 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Mar 15 2019: PoW#59
+![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Mar 8 2019: PoW#58
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [5 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-03-04..2019-03-10+) in the past week, by 4 unique contributors.
+* [Details of a critical security vulnerability](https://www.grin-forum.org/t/critical-vulnerability-in-grin-1-0-1-and-older-fixed-in-1-0-2/4343) affecting Grin nodes v1.0.1 or older was released. The issue was fixed as part of v1.0.2 that was released to the public a few weeks ago.
+* [Latest dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190305-meeting-development.md) planned for v1.1.0, discussed nightly builds, and a new release of rust-secp.
+* @yeastplume put together a proposed [wallet roadmap](https://github.com/mimblewimble/grin-wallet/issues/11).
+* Improvements to [wallet info and wallet check](https://github.com/mimblewimble/grin-wallet/pull/8).
+* Friends of Grin [Hall of Fame](https://grin-tech.org/friends) section is now live, where we pay tribute to our most epic supporters. Work in progress.  
+* [mimwim.net](https://www.mimwim.net) - a tool to help you accurately compare some privacy coins from a mining perspective.
+* [There's another Grin fork!](https://github.com/keplernetwork/kepler) (yay!) Sadly it doesn't actually refer to itself as a fork. (nay) ツ 
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Mar 1 2019: PoW#57
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
