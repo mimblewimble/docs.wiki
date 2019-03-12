@@ -32,6 +32,7 @@
 - [[Run a node on Google Cloud for free|How-to:-Run-a-Grin-node-on-Google-Cloud-for-free]]
     - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-Grin-node-in-~10min]]
 - [[Troubleshooting|Troubleshooting]]
+- [[Event Hooks| Event hooks]]
 
 **Exchange integrations**
 - [[General Exchange FAQ|Exchange-FAQ]]
