@@ -66,7 +66,8 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
 * [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
-* there are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
+
+There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Other services
 * [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs), currently under development.
