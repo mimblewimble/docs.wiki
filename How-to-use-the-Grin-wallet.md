@@ -14,7 +14,7 @@ grin wallet init
 You will then be prompted to enter a password. This password will be used to encrypt your master seed file, and you will need to provide this password every time you want to use your wallet.
 
 ```
-File /home/yeastplume/.grin/grin-wallet.toml configured and created
+File /home/yeastplume/.grin/main/grin-wallet.toml configured and created
 Please enter a password for your new wallet
 Password: 
 Confirm Password: 
@@ -49,8 +49,7 @@ or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
 
 To check your contents of your wallet, use the `info` command:
 ```
-# grin wallet info
-Password:
+grin wallet info
 
 ____ Wallet Summary Info - Account 'default' as of height 13833 ____
 
@@ -153,7 +152,6 @@ To view the transaction log:
 ```
 grin wallet txs
 
-
 Transaction Log - Account 'default' - Block Height: 13830
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
  Id  Type         Shared Transaction Id                 Creation Time        Confirmed?  Confirmation Time    Num.    Num.     Amount     Amount     Fee    Net         Tx                                                                    
@@ -239,5 +237,6 @@ Other important commands, as well as details on all of the commands on this page
 
 Some commands you should be particularly aware of are:
 
+* [check](wallet-user-guide#check) - Refresh your wallet outputs by keeping your transaction history log intact (always try this before `restore` when you are missing outputs in your wallet)
 * [recover](wallet-user-guide#recover) - Recovers your wallet seed from a seed phrase, or view your existing recovery phrase
 * [restore](wallet-user-guide#restore) - Restores an empty wallet from scratch from a seed file
