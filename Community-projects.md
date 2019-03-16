@@ -70,9 +70,9 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
 # Other services
-* [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs), currently under development.
- * [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node implementation in C++ for Windows
- * [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C#
- * [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go
- * [Installation Script](https://github.com/jackrack/vault712) by JackRack
- * [Knockturn Allee](https://cycle42.com/knockturn) Grin payment processor which supports integration with existing e-commerce platforms in a few clicks 
+* [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs)
+* [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node implementation in C++ for Windows
+* [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C#
+* [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go
+* [Installation Script](https://github.com/jackrack/vault712) by JackRack
+* [Knockturn Allee](https://cycle42.com/knockturn) Grin payment processor which supports integration with existing e-commerce platforms in a few clicks 
