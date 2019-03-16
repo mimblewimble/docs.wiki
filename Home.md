@@ -18,29 +18,27 @@ Here's an overview:
 
 To learn more, read our [introduction to MimbleWimble and Grin](https://github.com/mimblewimble/grin/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mimblewimble/docs/wiki/FAQ).
 
-## Status
-
-Check [the grin project website](https://grin-tech.org/) for the latest status.
-
 ## Contributing
 
 To get involved, read our [contributing docs](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md).
 
-Find us:
+To build and try out Grin, see the [Build Doc](https://github.com/mimblewimble/grin/blob/master/doc/build.md).
 
+## Find us
+
+Come by the gitter chat channels and talk to us!
 * [Dev chat](https://gitter.im/grin_community/dev)
 * [General discussion chat](https://gitter.im/grin_community/Lobby)
 * [Support chat](https://gitter.im/grin_community/support)
-* [Forum](https://www.grin-forum.org/)
+
+Check out our website, forum, and the mailing list:
 * [Website](https://grin-tech.org)
+* [Forum](https://www.grin-forum.org/)
 * [Mailing list](https://launchpad.net/~mimblewimble)
-* [Grin Council Twitter account](https://twitter.com/grincouncil)
 
-## Getting Started
-
-To learn more about the technology, read our [introduction](https://github.com/mimblewimble/grin/blob/master/doc/intro.md).
-
-To build and try out Grin, see the [Build Doc](https://github.com/mimblewimble/grin/blob/master/doc/build.md).
+Follow us on Twitter:
+* [Grin Council account](https://twitter.com/grincouncil)
+* [Retweeter bot](https://twitter.com/grinmw) collects headlines, mailing list posts, and reddit posts related to MimbleWimble/Grin.
 
 ## Philosophy
 
