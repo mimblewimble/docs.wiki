@@ -47,7 +47,7 @@ And that is it! The Grin TUI (Text-User-Interface) should appear and your node s
 
 # Configuring your Grin node
 
-By default, your Grin node keeps all of its configuration files and data in the `~/.grin` directory under your user home. The main server configuration file can be found in the file `~/.grin/grin-server.toml`. This file is fully documented, and contains many configuration options for your Grin server. Leaving these values at their defaults should work for most people who simply want to run a node.
+By default, your Grin node keeps all of its configuration files and data in the `~/.grin` directory under your user home. The main server configuration file can be found in the file `~/.grin/main/grin-server.toml` (`~/.grin/floo/grin-server.toml` for Floonet). This file is fully documented, and contains many configuration options for your Grin server. Leaving these values at their defaults should work for most people who simply want to run a node.
 
 ## Running from a Custom Directory
 
@@ -57,7 +57,7 @@ You can also keep Grin's data and configuration files in a custom directory. Fro
 grin server config
 ```
 
-This will create a `grin-server.toml` file in the current directory that is configured to place its data files in the same directory. The `grin` command will always check the current directory for a `grin-server.toml` file, and if one is found it will use it instead of `~/.grin/grin-server.toml`.
+This will create a `grin-server.toml` file in the current directory that is configured to place its data files in the same directory. The `grin` command will always check the current directory for a `grin-server.toml` file, and if one is found it will use it instead of `~/.grin/main/grin-server.toml`.
 
 # Further Help
 
