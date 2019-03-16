@@ -68,4 +68,4 @@
 - [[Glossary|Jargon-file-and-glossary]]
 - [[Resources|Resources]]
 - [[Release history|Release-history]]
-- [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents.md)
+- [Table Of Contents](https://github.com/mimblewimble/grin/blob/master/doc/table_of_contents_.md)
