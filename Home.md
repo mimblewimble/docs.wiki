@@ -28,12 +28,13 @@ To get involved, read our [contributing docs](https://github.com/mimblewimble/gr
 
 Find us:
 
-* Lobby Chat: [Gitter](https://gitter.im/grin_community/Lobby).
-* Support Chat: [Gitter](https://gitter.im/grin_community/support).
+* [Dev chat](https://gitter.im/grin_community/dev)
+* [General discussion chat](https://gitter.im/grin_community/Lobby)
+* [Support chat](https://gitter.im/grin_community/support)
 * [Forum](https://www.grin-forum.org/)
 * [Website](https://grin-tech.org)
-* Mailing list: join the [~MimbleWimble team](https://launchpad.net/~mimblewimble) and subscribe on Launchpad.
-* News: [Twitter retweeter bot](https://twitter.com/grinmw) collects headlines, mailing list posts, and reddit posts related to MimbleWimble/Grin.
+* [Mailing list](https://launchpad.net/~mimblewimble)
+* [Grin Council Twitter account](https://twitter.com/grincouncil)
 
 ## Getting Started
 
