@@ -22,10 +22,11 @@
 - [Code coverage and metrics](Code-coverage-and-metrics)
 
 **Mining**
+- [[Miners|Community-projects#miners]]
+- [[Pools|Community-projects#mining-pools]]
 - [Proof Of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 - [[Mining stats|GPU-Mining-Stats]]
-- [[Miner & Pool|Miner-and-Pool]]
 
 **Infrastructure**
 - [[Build & run automation|Build-and-run-automation]]
