@@ -6,8 +6,22 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Mar 15 2019: PoW#59
+# Mar 22 2019: PoW#60
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Mar 15 2019: PoW#59
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [11 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-03-11..2019-03-17+) in the past week, by 8 unique contributors.
+* @yeastplume has been busy [hammering away on grin-wallet](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/9). Slate versioning and conversions. API v2, and more.
+* @bddap has been making [Wallet API v2 contributions](https://github.com/mimblewimble/grin-wallet/pull/2).
+* The [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190312-meeting-governance.md) approved a 3 month donation for Ignotus Peverell to work full-time on the project. 
+* We're [evaluating our current security and vulnerability disclosure process](https://www.grin-forum.org/t/please-help-evaluate-grins-security-process/4537). 
+* [Knockturn Allee](https://cycle42.com/knockturn) - Open source WooCommerce/WordPress plugin to help businesses accept Grin payments, by Cycle42. 
+* [grin.report](https://grin.report) - New site for grin network performance stats, by @mcdallas.
+* [Grin Amsterdam event](https://www.grinamsterdam.com) is taking place on March 26th - come join us there!
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Mar 8 2019: PoW#58
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
