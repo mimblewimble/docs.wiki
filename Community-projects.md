@@ -7,7 +7,7 @@
 * [BHex](https://www.bhex.com)
 * [ChainRift](https://www.chainrift.com/)
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
-
+* [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
