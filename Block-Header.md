@@ -11,15 +11,13 @@ General format of a **Block Header** in a MimbleWimble/Grin:
 | output_root  | Merkle root of all the commitments in the TxHashSet | 32 bytes  |
 | range_proof_root | Merkle root of all range proofs in the TxHashSet | 32 bytes  |
 | kernel_root | Merkle root of all transaction kernels in the TxHashSet | 32 bytes  |
-| total_difficulty | Total accumulated difficulty since genesis block |  8 bytes |
-| scaling_difficulty | Difficulty scaling factor between the different proofs of work. | 8 bytes  |
 | total_kernel_offset | Total accumulated sum of kernel offsets since genesis block. | 32 bytes  |
 | output_mmr_size | Total size of the output MMR after applying this block. | 8 bytes  |
 | kernel_mmr_size | Total size of the kernel MMR after applying this block. | 8 bytes  |
-|   |   | Sub-Total: **242** bytes  |
+|   |   | Sub-Total: **1*2+4*8+6*32=226** bytes  |
 | - | - | - |
 | pow  | Proof of work data | For cuck(AR)oo 29: 174 bytes. <br>For cuck(AT)oo 31: 184 bytes. |
-|   |   | Total:<br> **416** bytes for C29<br>or **426** bytes for C31  |
+|   |   | Total:<br> **400** bytes for C29<br>or **410** bytes for C31  |
 
 ### PoW
 General format of a **Proof Of Work** in a MimbleWimble/Grin:
@@ -27,7 +25,7 @@ General format of a **Proof Of Work** in a MimbleWimble/Grin:
 | Field        | Description           | Size  |
 |:-------------|:-------------|:-----|
 | total_difficulty   | Total accumulated difficulty since genesis block | 8 bytes  |
-| secondary_scaling   | Variable difficulty scaling factor fo secondary proof of work  | 4 bytes  |
+| secondary_scaling   | Variable difficulty scaling factor for secondary proof of work  | 4 bytes  |
 | nonce | Nonce increment used to mine this block. | 8 bytes  |
 | proof   | Proof of work data | cuckoo_size: 1byte<br>cuckoo_solution of C29: 42*29bits=153bytes<br>cuckoo_solution of C31: 42*31bits=163bytes  |
 |   |   | Sub-Total: **174** bytes for C29 and **184** bytes for C31  |
