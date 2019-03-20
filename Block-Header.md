@@ -14,7 +14,7 @@ General format of a **Block Header** in a MimbleWimble/Grin:
 | total_kernel_offset | Total accumulated sum of kernel offsets since genesis block. | 32 bytes  |
 | output_mmr_size | Total size of the output MMR after applying this block. | 8 bytes  |
 | kernel_mmr_size | Total size of the kernel MMR after applying this block. | 8 bytes  |
-|   |   | Sub-Total: **1*2+4*8+6*32=226** bytes  |
+|   |   | Sub-Total: **226** bytes  |
 | - | - | - |
 | pow  | Proof of work data | For cuck(AR)oo 29: 174 bytes. <br>For cuck(AT)oo 31: 184 bytes. |
 |   |   | Total:<br> **400** bytes for C29<br>or **410** bytes for C31  |
