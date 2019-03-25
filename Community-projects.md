@@ -6,7 +6,7 @@
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [BHex](https://www.bhex.com)
 * [ChainRift](https://www.chainrift.com/)
-* [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Centralized exchange in EU, Vilnius, Lithuania.
+* [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Supported ([_trading pairs_](https://www.kaiserex.com/buy-grin/))
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
 ## Support deposit and trading
