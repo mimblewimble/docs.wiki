@@ -10,7 +10,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Mar 25 2019: PoW#60
-![status-submitted](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [13 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-03-18..2019-03-24+) in the past week, by 8 unique contributors.
 * [Dandelion++ rewrite](https://github.com/mimblewimble/grin/pull/2628) by @antiochp is in for v1.1.0.
 * v1.1.0 and v1.0.3 release timelines and scheduled hard fork process were among the things discussed in [the latest dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190319-meeting-development.md). 
