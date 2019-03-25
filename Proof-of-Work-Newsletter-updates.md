@@ -7,7 +7,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 # Apr 1 2019: PoW#61
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-submitted](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
 # Mar 25 2019: PoW#60
 ![status-submitted](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
