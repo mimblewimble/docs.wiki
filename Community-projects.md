@@ -6,6 +6,7 @@
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [BHex](https://www.bhex.com)
 * [ChainRift](https://www.chainrift.com/)
+* [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Centralized exchange in EU, Vilnius, Lithuania.
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
 ## Support deposit and trading
@@ -18,7 +19,6 @@
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 * [GrinSwap](https://713.mw/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
 * [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
-* [Kaiserex](https://www.kaiserex.com/) Trade GRIN for EUR, USD, GBP, JPY, PLN and BTC, centralized exchange in EU, Vilnius, Lithuania with working withdrawals.
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 * [TradeOgre](https://tradeogre.com/)
