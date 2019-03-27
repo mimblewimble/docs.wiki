@@ -62,10 +62,12 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 # Wallets
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](https://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly. It also supports generating proofs that prove you sent a transaction or amount.
+* [Grin Purse](https://bitmesh.com/#/grinpurse) Grin Purse is the first GRIN GUI wallet that redefines GRIN's transfer method and uses a bitcoin-like address for transfer, just as simple as using a Bitcoin wallet.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
 * [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
 * [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
+
 
 There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
