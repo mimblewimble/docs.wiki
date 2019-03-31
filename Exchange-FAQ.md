@@ -100,7 +100,7 @@ Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 
 ## What is the legal entity?
 
-There is no foundation or any kind of legal entity running this project. Grin is run by volunteers and is sustained by donations.
+There is [no foundation](https://github.com/mimblewimble/docs/wiki/Regarding-Foundations) or any kind of legal entity running this project. Grin is run by volunteers and is sustained by donations.
 
 ## Who is the project founder?
 
