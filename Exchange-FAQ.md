@@ -181,9 +181,14 @@ Not at the moment, but we may support [Confidential Assets](https://www.grin-for
 Only one.
 
 10. Any bonus, interest offered? if any, pls offer a **detailed** document
+
+No bonuses.
+
 11. How are tx fees calculated?
 12. Do you need to register an account?
+
 No accounts.
+
 13. What's the Block structure?
 
 Block Header structure documented [here](https://github.com/mimblewimble/docs/wiki/Block-Header)
