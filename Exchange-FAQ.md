@@ -64,7 +64,11 @@ This document provides general information to exchanges that are considering lis
 
 ### Mainnet release
 
+Done.
+
 ### Roadmap
+
+https://github.com/mimblewimble/grin/milestones
 
 ### Website
 
@@ -88,15 +92,19 @@ and many more in the [mimblewimble](https://github.com/mimblewimble) github org.
 
 ### Contact info
 
-https://gitter.im/grin_community/
+Chat: https://gitter.im/grin_community/
 
-https://www.grin-forum.org/
+Forum: https://www.grin-forum.org/
 
-TODO: Add Grin council contact info? Twitter? Emails?
+Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 
 ## What is the legal entity?
 
+There is no foundation or any kind of legal entity running this project. Grin is run by volunteers and is sustained by donations.
+
 ## Who is the project founder?
+
+The one and only [Ignotus Peverell](https://harrypotter.fandom.com/wiki/Ignotus_Peverell).
 
 ## How is the project funded?
 
@@ -132,25 +140,58 @@ No CEO.
 
 ## How many key contributors etc. What type of roles, show github links.
 
+On the development side, key contributors to the core project can be found in the [Github contribution graph](https://github.com/mimblewimble/grin/graphs/contributors).
+
 
 # Technical
 
 ## Protocol overview
 
 1. Basic Features: Transaction model: is it similar to UTXO in Bitcoin or Account in ETH?
-1. Block time?
+
+UTXO-based model, similar to Bitcoin, with the caveat that there are [no addresses](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md#wait-what-no-address) supported at the protocol level.
+
+1. Block time? 
+
+1 minute
+
 1. How is consensus achieved?
+
+Similar to Bitcoin, we use PoW mining and Nakamoto consensus.
+
 1. Is it possible to generate orphan blocks?
-1. Confirmation for a transaction
+
+Yes, no different to Bitcoin, inherent of PoW mining.
+
+1. Confirmation for a transaction?
+
+Block time is 1 minute, the main grin wallet waits for 10 block confirmations before it enables reusing a transaction output.
+
 1. Are failed txs included in block and the fee of tx be spent?
 1. Are smart contracts supported?
+
+No smart contracts but we can still support [some logic](https://github.com/mimblewimble/grin/blob/master/doc/contracts.md) on top of simple transaction.
+
 1. Support for mutiple kinds of coins on one blockchain? (waves for example)
+
+Not at the moment, but we may support [Confidential Assets](https://www.grin-forum.org/t/confidential-assets/1217) in the future.
+
 1. How many transaction types?
+
+Only one.
+
 1. Any bonus, interest offered? if any, pls offer a **detailed** document
-1. how are tx fees calculated?
+1. How are tx fees calculated?
 1. Do you need to register an account?
-1. What's the Block structure
-1. What's the transaction structure
+No accounts.
+1. What's the Block structure?
+
+Block Header structure documented [here](https://github.com/mimblewimble/docs/wiki/Block-Header)
+
+1. What's the transaction structure?
+
+See [Grin Transactions Explained, Step-by-Step](https://medium.com/@brandonarvanaghi/grin-transactions-explained-step-by-step-fdceb905a853) and [What’s inside a Grin Transaction File?](https://medium.com/@brandonarvanaghi/whats-inside-a-grin-transaction-file-f062a0dcbf99).
+
 1. What's the Coinbase Maturity
 1. Is Multi-sig supported?
 
@@ -160,7 +201,7 @@ Dual PoW based on Cuckoo Cycle.
 
 ## Block explorers
 
-https://grinscan.net/
+https://github.com/mimblewimble/docs/wiki/Community-projects#explorers
 
 ## Scheduled hard forks
 
@@ -169,6 +210,8 @@ Every six months for the first two years.
 ## Security audits
 
 The [crowdfunding campaign](https://grin-tech.org/sec_audit) for the security audit is finalized. A company has been found to carry out the audit and they are meant to start on it soon. More details to be added soon. At the same time, Jean-Philippe Aumasson volunteered to do an independent security audit (read his report [here](https://grin-tech.org/audits/jpa-audit-report.html)).
+
+Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 
 ## Practical integration details
 
@@ -225,7 +268,7 @@ We have no plans to increase the value of the token. We do however make continuo
 
 # Community
 
-List of community projects
+[List of community projects](https://github.com/mimblewimble/docs/wiki/Community-projects)
 
 
 # Exchange related integration
