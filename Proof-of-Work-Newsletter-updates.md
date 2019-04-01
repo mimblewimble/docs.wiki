@@ -6,8 +6,25 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 1 2019: PoW#61
+# Apr 8 2019: PoW#61
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Apr 1 2019: PoW#61
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [12 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-03-25..2019-03-31+) in the past week, by 8 unique contributors.
+* We passed 100k blocks height this week, @antiochp put together [some stats](https://gitter.im/grin_community/dev?at=5c9a0cc9a21ce51a20c3ac2a). 330k transactions resulting in 728k outputs, but only 48k UTXOs to keep track of... 
+* @ignopeverell showed progress well under way for I2P support. Work includes dusting off the abandoned /i2p-rs client to make it ready for integration in Grin. This, and more, in his new [monthly progress update](https://www.grin-forum.org/t/igno-progress-update-thread-mar-to-june-2019/4676).
+* @yeastplume is in the process of merging a [final version of the v2 API](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/15), and getting ready for an upcoming v1.1.0 release.
+* [Slean mining was announced](https://www.grin-forum.org/t/slean-mining-mining-cuckatoo3x-using-low-memory-gpus/4651) by @lolliedieb at the Grin Amsterdam event, making it possible for low memory GPUs to mine the Cuckatoo ASIC tuned algorithm efficiently.
+* And almost simultaneously, [there was another announcement](https://www.grin-forum.org/t/solving-cuckatoo-with-less-memory/4656) for another method that can be used to solve Cuckatoo with less memory.
+* In the [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190326-meeting-governance.md), ETH donations and potential changes to the phase out schedule was discussed. 
+* Some incorrect news reporting made me [clarify the proof of work discussion in that meeting](https://www.grin-forum.org/t/clarifications-on-proof-of-work-phase-out-following-tuesdays-governance-meeting/4691) according to my own understanding of it.
+* @tromp [submitted a proposal](https://www.grin-forum.org/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment/4653) for specifying our proof-of-work commitment to hold for 18 months into the future, and to put later phase outs on hold. To be discussed and possibly voted on in the next governance meeting. 
+* @garyyu worked with the community to [give Grin an official Chinese name](https://www.grin-forum.org/t/give-grin-a-chinese-name-grin/4376/102): 古灵币
+* [2Miners](https://www.grin-forum.org/t/2miners-grin-mining-pool-is-online-pplns-solo/4655) announced support for Grin in their mining pool for SOLO and PPLNS. 
+* Grin++ node and wallet is [now on mainnet](https://github.com/GrinPlusPlus/GrinPlusPlus/releases/tag/v0.2.0).
+* [GrinPurse](https://www.grin-forum.org/t/the-first-gui-wallet-of-grin-released-awesome/4643): A closed source grin GUI wallet for macOS and Windows, made by Bitmesh exchange. To be open sourced in the next week according to the developers.
+* More Grin info [in this weekly newsletter](https://grinnews.substack.com).
 
 # Mar 25 2019: PoW#60
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
