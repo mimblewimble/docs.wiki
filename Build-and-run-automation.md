@@ -1,12 +1,12 @@
 _NOTE: If you want to run Grin in a container, try the [Grin Docker image](https://github.com/mimblewimble/grin/blob/master/doc/build.md#docker) instead._
 
-# How to build and run grin manually
-To get an automated build of grin and run the server, pull changes from github, compile and restart, then run grin as a service. Tested on both Ubuntu 16.04 and Fedora 28.
+# How to build and run Grin manually
+To get an automated build of Grin and run the server, pull changes from Github, compile and restart, then run Grin as a service. Tested on both Ubuntu 16.04 and Fedora 28.
 
 ## Make sure it works: build and run manually the first time
-Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that [you have the server running properly](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). You should end up with a .grin directory in your home folder.
+Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) to build a binary or download a Grin [release binary](https://github.com/mimblewimble/grin/releases). Then, ensure that you can run the node properly by following the [simple instructions on how to run a Grin node](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). You should end up with a `.grin` directory in your home folder.
 
-## Set up grin as a service
+## Set up Grin as a service
 Disable the TUI before setting up Grin as a service by updating the following line in `~/.grin/main/grin-server.toml`:
 ```toml
 run_tui = true
@@ -15,13 +15,13 @@ to
 ```toml
 run_tui = false
 ```
-Create a service file for grin:
+Create a service file for Grin:
 ```
 sudo nano /etc/systemd/system/grin.service
 ```
 Paste the following content into the file. Ensure you update it with
 your own user, group, working directory, and path where you placed the
-grin binary.
+Grin binary.
 ```
 [Unit]
 Description=Grin node
@@ -49,7 +49,7 @@ Every time you edit this file, you need to tell systemd to reload:
 ```
 systemctl daemon-reload
 ```
-Now try to start the server:
+Now try to start the node:
 ```
 sudo systemctl start grin
 ```
@@ -64,7 +64,7 @@ alice   27481  0.0  0.0  12944  1028 pts/0    S+   18:11   0:00 grep --color=aut
 ```
 
 ### SELinux
-If you use SELinux in Enforcing mode, the first time you are going to run grin via systemd is going to fail with permission errors. You can grab a profile of those permission errors using `audit2allow`, create a SELinux policy module for grin, and add that module in SELinux's policies.
+If you use SELinux in Enforcing mode, the first time you are going to run Grin via systemd is going to fail with permission errors. You can grab a profile of those permission errors using `audit2allow`, create a SELinux policy module for Grin, and add that module in SELinux's policies.
 ```sh
 # capture grin AVC denials in a file
 (sudo audit2allow -w -a | ausearch -c grin) > denials.log
@@ -74,6 +74,7 @@ cat denials.log | audit2allow -M grin
 # set the module in SELinux's policies
 sudo semodule -i grin.pp
 ```
+There is an additional thread in Grin named `peer_connect` that also gets denied certain access so it's more likely that you will need to repeat the above process for it as well.
 
 ## Create an update script
 Copy this text into a `nightly-update.sh` in the same directory as the above:
