@@ -7,6 +7,14 @@ To get an automated build of grin and run the server, pull changes from github, 
 Follow the instructions in the [build docs](https://github.com/mimblewimble/grin/blob/master/doc/build.md) and ensure that [you have the server running properly](https://github.com/mimblewimble/docs/wiki/How-to-run-a-Grin-node). You should end up with a .grin directory in your home folder.
 
 ## Set up grin as a service
+Disable the TUI before setting up Grin as a service by updating the following line in `~/.grin/main/grin-server.toml`:
+```toml
+run_tui = true
+```
+to
+```toml
+run_tui = false
+```
 Create a service file for grin:
 ```
 sudo nano /etc/systemd/system/grin.service
