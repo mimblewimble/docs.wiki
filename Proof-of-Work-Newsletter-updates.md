@@ -6,8 +6,23 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 8 2019: PoW#61
+# Apr 15 2019: PoW#62
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Apr 8 2019: PoW#61
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [v1.0.3 was released](https://github.com/mimblewimble/grin/releases/tag/v1.0.3). Please upgrade your nodes, many fixes and minor improvements across board.
+* [v1.1.0 betas of wallet and node were released](https://www.grin-forum.org/t/grin-grin-wallet-1-1-0-beta-release/4725), which adds windows support among many other things. Help us test!
+* [Wallet API v2](https://docs.rs/grin_wallet_api/1.1.0-beta.1/grin_wallet_api/) full Rustdoc documentation.
+* It's soak time! [2 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-01..2019-04-07+) in the past week, by 2 unique contributors.
+* Last [dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190402-meeting-development.md) discussed testing Gitlab's CI as an alternative to Travis, and the testing of v1.1.0.
+* Discussion around how/whether to improve [how Grin decides to drop peer connections](https://github.com/mimblewimble/grin/issues/2726).
+* Recent donations made Bminer and BlockCypher enter the [Friends of Grin Hall of Fame](https://grin-tech.org/friends). Thanks and congratulations!
+* [Request for funding, @lehnberg](https://www.grin-forum.org/t/request-for-funding-lehnberg/4715). To be voted on the next governance meeting.
+* [Niffler](https://github.com/grinfans/niffler): An open source GUI Wallet for Grin in Electron/Vue, currently macOS only.
+* [MyGrin](https://www.grin-forum.org/t/grin-web-wallet-confidentially-safely-conveniently/4693): Custodial Grin Web Wallet. Use at your own risk.
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Apr 1 2019: PoW#61
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
