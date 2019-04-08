@@ -6,10 +6,10 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 15 2019: PoW#62
+# Apr 15 2019: PoW#63
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
-# Apr 8 2019: PoW#61
+# Apr 8 2019: PoW#62
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [v1.0.3 was released](https://github.com/mimblewimble/grin/releases/tag/v1.0.3). Please upgrade your nodes, many fixes and minor improvements across board.
 * [v1.1.0 betas of wallet and node were released](https://www.grin-forum.org/t/grin-grin-wallet-1-1-0-beta-release/4725), which adds windows support among many other things. Help us test!
