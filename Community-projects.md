@@ -69,7 +69,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
 * [Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin
-
+* [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet.
 
 There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
