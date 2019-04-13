@@ -1,0 +1,45 @@
+# Release testing
+
+## Summary
+
+Document a set of missing tests that would be nice to have as part of the existing automated test suite.
+
+## Motivation
+
+Increase confidence in a release by enhancing the automated test suite to cover as many of the scenarios
+end users are going to end up running into as possible. Ideally, all of these tests would run in every
+commit or in a regular cadence to preempt issues cropping up just before a release is cut but for now
+even getting them in shape for release testing would be beneficial.
+
+### Regression testing
+
+#### node
+
+* update the node on old data, run all node tests and expect them to pass(*)
+* new version with stale data and join a network of older versions and catch up (can be done in isolation, floonet, or mainnet)
+
+#### stratum
+
+* verify grin-miner is able to connect as a worker and mine a block after a node upgrade
+
+#### wallet
+
+* update the wallet on old data, run all wallet tests and expect them to pass(*)
+* send transactions between wallet versions (test with all supported methods: file, http, keybase)
+
+(*) A question rising from the above is how flexible are the current grin and grin-wallet tests? 
+Is it possible to run any of the integration/e2e tests against a running node / wallet?
+
+### Stress testing
+
+The following questions are meant to result in a suite of stress tests that reach Grin to its limits.
+Stress-testing is useful for identifying bottlenecks in the current system and performance monitoring
+across releases. 
+
+* how many transactions per second can the network handle?
+* how many connections can a grin node handle?
+* how many workers can the stratum server handle?
+* ...
+
+In order to run such tests, an investement needs to be made in infrastructure (probably cannot do
+stress-testing in any of the hosted CI services for free or at all).
