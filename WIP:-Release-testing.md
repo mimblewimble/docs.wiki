@@ -16,16 +16,17 @@ even getting them in shape for release testing would be beneficial.
 #### node
 
 * update the node on old data, run all node tests and expect them to pass(*)
-* new version with stale data and join a network of older versions and catch up (can be done in isolation, floonet, or mainnet)
+* new version with stale data joins a network of older versions, can catch up syncing (can be done in isolation, floonet, or mainnet)
 
 #### stratum
 
-* verify grin-miner is able to connect as a worker and mine a block after a node upgrade
+* latest node version X can run with latest grin-miner versions Y and Y-1 and vice versa, ie. Y can run with X and X-1 (need to define how support between node and grin-miner versions is going to look like)
 
 #### wallet
 
 * update the wallet on old data, run all wallet tests and expect them to pass(*)
 * send transactions between wallet versions (test with all supported methods: file, http, keybase)
+* latest node version X can run with latest wallet versions Y and Y-1 and vice versa, ie. Y can run with X and X-1 (need to define how support between node and wallets versions is going to look like)
 
 (*) A question rising from the above is how flexible are the current grin and grin-wallet tests? 
 Is it possible to run any of the integration/e2e tests against a running node / wallet?
