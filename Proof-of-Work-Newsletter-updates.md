@@ -6,8 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 15 2019: PoW#63
+# Apr 22 2019: PoW#63
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Apr 15 2019: PoW#63
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [9 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-08..2019-04-14+) in the past week, by 6 unique contributors.
+* Variable size MMR support by @antiochp [merged for 1.1.0](https://github.com/mimblewimble/grin/pull/2734)
+* @quentinlesceller in progress work on [setting up Azure Pipelines](https://github.com/mimblewimble/grin/pull/2744) as a replacement for TravisCI.
+* @yeastplume outlined his [action plan](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/17) post Wallet API v2 in his weekly update.
+* The last [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190409-meeting-governance.md) discussed a Grin Improvement Proposal processes (not right now), Proof of work phaseout changes (wait and see), Funding for lehnberg part-time work (granted), and whether to allow donation for specific purposes (not via main dev fund).  
+* Ironbelly mobile Grin wallet received [fellowship grant from Binance Labs](https://www.binance.com/en/blog/323308217272557568/Binance-Labs-Grants-First-Fellowship-Round-Supporting-OpenSource-Blockchain-Development).
+* Our favourite swag shop TMGOX [started accepting Grin payments via Knockturn Allee](https://twitter.com/hashmap/status/1117160465170350080?s=12).
+* [Vite mobile Grin wallet](https://www.grin-forum.org/t/a-user-friendly-mobile-wallet-for-grin-is-going-to-be-released-vite-wallet/4767) announced.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Apr 8 2019: PoW#62
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
