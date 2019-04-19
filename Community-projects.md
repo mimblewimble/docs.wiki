@@ -59,6 +59,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Uupool](https://uupool.cn/)
 * [666pool](http://www.666pool.cn/pool/)
 * [2Miners](https://2miners.com) PPLNS 1% fee, SOLO 1.5% fee
+* [MinerGate](https://minergate.com/grin-mining-pool) (0% Fee PPS)
 
 # Wallets
 * [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
