@@ -30,6 +30,7 @@
   * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
 * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
 * [Blockscan](https://grin.blockscan.com/) by the same team behind *Etherscan*
+* [MinerGate](https://minergate.com/blockchain/grin/blocks)
 
 # Marketplaces
 * [bitcointalk.org](https://bitcointalk.org/index.php?topic=5098450.0) accepts Grin for forum payments
