@@ -15,8 +15,10 @@ even getting them in shape for release testing would be beneficial.
 
 #### node
 
-* update the node on old data, run all node tests and expect them to pass(*)
+* update the node on old data, run all node tests and expect them to pass
 * new version with stale data joins a network of older versions, can catch up syncing (can be done in isolation, floonet, or mainnet)
+
+Enhancing the node tests to enable testing various upgrade scenarios is tracked at the grin issue tracker [here](https://github.com/mimblewimble/grin/issues/2768).
 
 #### stratum
 
@@ -24,12 +26,11 @@ even getting them in shape for release testing would be beneficial.
 
 #### wallet
 
-* update the wallet on old data, run all wallet tests and expect them to pass(*)
+* update the wallet on old data, run all wallet tests and expect them to pass
 * send transactions between wallet versions (test with all supported methods: file, http, keybase)
 * latest node version X can run with latest wallet versions Y and Y-1 and vice versa, ie. Y can run with X and X-1 (need to define how support between node and wallets versions is going to look like)
 
-(*) A question rising from the above is how flexible are the current grin and grin-wallet tests? 
-Is it possible to run any of the integration/e2e tests against a running node / wallet?
+Enhancing the wallet tests to enable testing various upgrade scenarios is tracked at the grin-wallet issue tracker [here](https://github.com/mimblewimble/grin-wallet/issues/86).
 
 ### Stress testing
 
