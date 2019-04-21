@@ -64,6 +64,6 @@ This will create a `grin-server.toml` file in the current directory that is conf
 You can view further details on the various commmand-line options available from grin using the help command:
 ```
 grin help
+grin client help
 grin server help
-grin wallet help
 ```
