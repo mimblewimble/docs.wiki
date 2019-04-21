@@ -59,7 +59,7 @@ enable_stratum_server = true
 In one terminal window, run the wallet listener (entering your wallet password when prompted)
 
 ```
-grin wallet listen
+grin-wallet listen
 ```
 
 In another, run your Grin node:
