@@ -1,6 +1,8 @@
 # Prerequisites
 
-This instructions assume you've downloaded and installed the Grin software, and are running a synced node. Instructions on how to do this can be found on the [How to Run a Grin Node page](How-to-run-a-Grin-node). 
+This instructions assume you've downloaded and installed the Grin software, and are running a synced node. Instructions on how to do this can be found on the [How to Run a Grin Node page](How-to-run-a-Grin-node).
+
+From 1.1.0 and onwards, the Grin wallet is split out into [its own repository](https://github.com/mimblewimble/grin-wallet), so you'll have to [download](https://github.com/mimblewimble/grin-wallet/releases) it separately from the Grin node.
 
 # Initialize the Wallet
 
@@ -9,7 +11,7 @@ Before you can use the Grin wallet, it must be initialized. This process will in
 To do this, run:
 
 ```
-grin wallet init
+grin-wallet init
 ```
 You will then be prompted to enter a password. This password will be used to encrypt your master seed file, and you will need to provide this password every time you want to use your wallet.
 
@@ -40,7 +42,7 @@ We currently recommend that you run your own node. Instructions on how to do thi
 By default, the wallet attempts to communicate with a node running on your local machine. To communicate with another node, you can either specify the `--api_server_address` (or `-r` for short) on the command line, e.g.:
 
 ```
-grin wallet -r http://some_public_node.org:3413 info
+grin-wallet -r http://some_public_node.org:3413 info
 ```
 
 or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
@@ -49,7 +51,7 @@ or you can edit the value of `check_node_api_http_addr` in `grin-wallet.toml`
 
 To check your contents of your wallet, use the `info` command:
 ```
-grin wallet info
+grin-wallet info
 
 ____ Wallet Summary Info - Account 'default' as of height 13833 ____
 
@@ -78,7 +80,7 @@ Sending Grins via file is currently recommended for beginners. The process is as
 ### Create a transaction file:
 
 ```
-grin wallet send -m file -d my_grin_transaction.tx 10.25
+grin-wallet send -m file -d my_grin_transaction.tx 10.25
 ```
 This will create a transaction file called `my_grin_transaction.tx` in the current directory. 
 
@@ -91,7 +93,7 @@ Send this file though whatever means you like (email, ftp) to the intended recip
 The recipient will send a transaction response file back to you. After confirming with the recipient that they processed your send file, you can then finalize and post the transaction to the chain:
 
 ```
-grin wallet finalize -i my_grin_transaction.tx.response
+grin-wallet finalize -i my_grin_transaction.tx.response
 ```
 
 This will post the transaction to the listening grin node, and the balances should confirm in both your wallet and the recipient's wallet after a few blocks have been found.
@@ -101,7 +103,7 @@ This will post the transaction to the listening grin node, and the balances shou
 If the recipient is running an HTTP listener, you can send an amount from your wallet to theirs and post the transaction to the chain in a single step:
 
 ```
-grin wallet send -d http://10.20.20.1:3415 10.25
+grin-wallet send -d http://10.20.20.1:3415 10.25
 ```
 
 If successful, the amounts will be confirmed in both wallets after a few blocks have been found.
@@ -112,7 +114,7 @@ If successful, the amounts will be confirmed in both wallets after a few blocks 
 
 The sender will send you a transaction file (as outlined in [Create a transaction file](#create-a-transaction-file)), which you must import into your wallet via the `receive` command:
 ```
-grin wallet receive -i my_grin_transaction.tx
+grin-wallet receive -i my_grin_transaction.tx
 ```
 This will create a response file called `my_grin_transaction.tx.response` which you must then send back to the sender to complete and post to the chain.
 
@@ -133,15 +135,15 @@ api_listen_interface = "0.0.0.0"
 
 Or any particular IP address you wish to bind to. You can then run an external wallet listener with
 ```
-grin wallet listen
+grin-wallet listen
 ```
 Alternatively, you can pass in the `-e` (external) wallet argument to listen on 0.0.0.0:
 
 ```
-grin wallet -e listen
+grin-wallet -e listen
 ```
 
-You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
+You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin-wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
 
 # The Transaction Log
 
@@ -150,7 +152,7 @@ The Grin wallet maintains a log of all transaction operations. It keeps track of
 To view the transaction log:
 
 ```
-grin wallet txs
+grin-wallet txs
 
 Transaction Log - Account 'default' - Block Height: 13830
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------                          
@@ -169,7 +171,7 @@ Transaction Log - Account 'default' - Block Height: 13830
 To see the full details of a transaction, as well as which outputs are associated with it, use the `-i` parameter:
 
 ```
-grin wallet txs -i 3
+grin-wallet txs -i 3
 
 Transaction Log - Account 'default' - Block Height: 13830
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -195,7 +197,7 @@ It is very possible when using Grin to create transactions that will never be co
 If you have an unconfirmed transaction in your log that you don't believe will be completed, you can cancel a transaction with:
 
 ```
-grin wallet cancel -i 3
+grin-wallet cancel -i 3
 ```
 
 This will set the transaction's status to 'Cancelled', remove any unconfirmed change outputs and unlock any outputs that were previously locked by the transaction, making them available to spend again. Note that if you or someone else completes the transaction after you've cancelled it, your outputs can still end up spent and unavailable for use by your wallet. Alternatively, if you spend the same outputs in a new transaction and someone tries to complete the cancelled one, the posted transaction will fail.
@@ -209,7 +211,7 @@ It's important to remember that your wallet's state can always be reconstructed 
 To perform a check on your wallet and ensure its content matches the version on the chain, ensure you have no outstanding transactions, ensure your node is up to date then:
 
 ```
-grin wallet check
+grin-wallet check
 ```
 
 This scan the chain and cancel all pending transactions, unlock any locked outputs, restore any missing outputs, and ensure your wallet's content is consistent with the chain's version. You can run this command as often as you like to check and update your wallet's contents.
@@ -225,9 +227,9 @@ mv ~/.grin/wallet_data ~/.grin/wallet_data_bak
 Then:
 
 ```
-grin wallet init -r
+grin-wallet init -r
 [... follow onscreen instructions...]
-grin wallet restore
+grin-wallet restore
 ```
 See [restore](wallet-user-guide#restore) in the user guide for further information.
 
