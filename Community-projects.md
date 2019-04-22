@@ -62,8 +62,12 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [2Miners](https://2miners.com) PPLNS 1% fee, SOLO 1.5% fee
 * [MinerGate](https://minergate.com/grin-mining-pool) (0% Fee PPS)
 
+# Nodes
+* [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows
+* [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C# (Inactive)
+* [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go (Inactive)
+
 # Wallets
-* [`grin wallet`](https://github.com/mimblewimble/docs/wiki/How-to-use-the-Grin-wallet) is how you access grin's built-in wallet. It is a command line wallet.
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](https://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly. It also supports generating proofs that prove you sent a transaction or amount.
 * [Grin Purse](https://bitmesh.com/#/grinpurse) Grin Purse is the first GRIN GUI wallet that redefines GRIN's transfer method and uses a bitcoin-like address for transfer, just as simple as using a Bitcoin wallet.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
@@ -77,8 +81,5 @@ There are more wallets being worked on, including native mobile apps. To check o
 
 # Other services
 * [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs)
-* [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node implementation in C++ for Windows
-* [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C#
-* [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go
-* [Installation Script](https://github.com/jackrack/vault712) by JackRack
+* [Installation Script](https://github.com/jackrack/vault712) by JackRack (Inactive)
 * [Knockturn Allee](https://cycle42.com/knockturn) Grin payment processor which supports integration with existing e-commerce platforms in a few clicks 
