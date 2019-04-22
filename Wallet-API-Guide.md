@@ -24,7 +24,7 @@ This doc is for the Grin wallet API practical usage guide, not the wallet API do
 
 ## Wallet Configuration
 
-By default, the wallet configuration file `~/.grin/main/grin-wallet.toml` will be automatically generated on the 1st run of `grin wallet`. And `main` will be replaced as `floo` if you're running in Grin Floonet.
+By default, the wallet configuration file `~/.grin/main/grin-wallet.toml` will be automatically generated on the 1st run of `grin-wallet`. Floonet configuration is stored in a separate directory (`~/.grin/floo`).
 
 **Note**: On all following introductions, I will only write `main` for mainnet. If you're runing Floonet, please remember to replace `main` as `floo`.
 
@@ -154,11 +154,11 @@ file_log_level = "Debug"
 
 Before we can call the following wallet API, we need run a grin wallet listening on owner api:
 ```Bash
-$ grin wallet owner_api
+$ grin-wallet owner_api
 
 ```
 
-**Note**: please run this `grin wallet owner_api` command from a designed folder and which folder will also be used to store some possible temporary files (when using `file` method).
+**Note**: please run this `grin-wallet owner_api` command from a designed folder and which folder will also be used to store some possible temporary files (when using `file` method).
 
 ## Http/s Method
 
@@ -299,7 +299,7 @@ For example:
 }
 ```
 
-**Note**: the generated file `file1.json` will be in the same folder as you run the `grin wallet owner_api`.
+**Note**: the generated file `file1.json` will be in the same folder as you run the `grin-wallet owner_api`.
 
 ### 2nd Step
 This should be executed by the payment receiver! Remember that the Grin transaction is an **interactive procedure**.
@@ -307,7 +307,7 @@ This should be executed by the payment receiver! Remember that the Grin transact
 Suppose the payee already downloaded the file `file1.json`, and ask him/her to run following command on his local wallet:
 
 ```Bash
-$ grin wallet receive -i file1.json
+$ grin-wallet receive -i file1.json
 ```
 and this command will generate file `file1.json.response`, in the same folder as `file1.json`.
 
@@ -361,7 +361,7 @@ Service:
 The steps of using this `keybase` method to make a payment are almost same as [HTTP/s method](#https-method), the difference is:
 1. The receiver must have grin wallet listening on keybase plugin.
 ```Bash
-$ grin wallet listen -m keybase
+$ grin-wallet listen -m keybase
 ```
 2. The constructed JSON format parameters for the 1st step is a little bit different:
 
@@ -545,7 +545,7 @@ In this example, we query the transaction with `tx_log_entry = 1`, and with `ref
 2. You can find this transaction in [block 17609](https://grinscan.net/block/17609).
 3. In this example, the input is `1.0` Grin coin, and the output (it's the change output here) is `0.892` Grin coin, where's another leg? :) the  answer is the `retrieve_outputs` wallet API is used to retrieve your own outputs! and the status (confirmed / unconfirmed) of another leg (or other outputs) is same as your own change output, because all outputs in one transaction share same transaction kernel, i.e. they're in same transaction.
 4. Then, how to query the outputs you sent to receiver? the answer is: `retrieve_stored_tx` API, we will show the usage in next section.
-5. Please note that, for your own outputs, there're two types: one is spent output, another is unspent output (i.e. UTXO). To avoid showing a long history, the `grin wallet outputs` command will only show the `Locked | Unspent | Unconfirmed` outputs by default. We can use `-s` option to show also the `spent` outputs, i.e. `grin wallet -s outputs`, to get same result as in this example.
+5. Please note that, for your own outputs, there're two types: one is spent output, another is unspent output (i.e. UTXO). To avoid showing a long history, the `grin-wallet outputs` command will only show the `Locked | Unspent | Unconfirmed` outputs by default. We can use `-s` option to show also the `spent` outputs, i.e. `grin-wallet -s outputs`, to get same result as in this example.
 6. For spent outputs, another note is: it will be bound to same `tx_log_entry` as the spent transaction. In this example, you can see the `tx_log_entry=1` and it include both your spent output/s (i.e. Input/s) and your change output/s.
 7. The first element `true` is the validated status. With `refresh` parameter in this API call, this `true` means the output status is validated on the chain, via node API.
 8. The returned value looks like not in a pure JSON format, this could deserve an improvement in the future, will submit an issue on this (if not having). And the `[...(33 bytes commit data)...]` part is the duplication of `"commit"`.
@@ -629,7 +629,7 @@ When `node_height - output_height > minimum_confirmations` is true, the query lo
 
 ## Wallet Summary Query
 
-To get the same info as the `grin wallet info` command, we can use `retrieve_summary_info` API.
+To get the same info as the `grin-wallet info` command, we can use `retrieve_summary_info` API.
 
 ```Bash
 $ curl -0 -XGET http://127.0.0.1:3420/v1/wallet/owner/retrieve_summary_info?refresh\&minimum_confirmations=10 2>/dev/null | jq
@@ -650,9 +650,9 @@ An example output:
 ]
 ```
 
-And compare it with the command `grin wallet info`:
+And compare it with the command `grin-wallet info`:
 ```Bash
-$ grin wallet info --min_conf=10
+$ grin-wallet info --min_conf=10
 Password: 
 
 ____ Wallet Summary Info - Account 'default' as of height 32427 ____
@@ -701,7 +701,7 @@ $ curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/repost?id=2 2>/dev/null
 ```
 And you can use UUID instead of the entry id. Also, the `fluff` parameter is feasible here.
 
-This API is identical to the command `grin wallet repost`, refer to [repost command usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
+This API is identical to the command `grin-wallet repost`, refer to [repost command usage](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#repost).
 
 ## Special Use Cases
 
