@@ -6,10 +6,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 22 2019: PoW#63
+# Apr 29 2019: PoW#64
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
-# Apr 15 2019: PoW#63
+# Apr 22 2019: PoW#63
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* [7 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-15..2019-04-21+) into the grin node repo in the past week, by 5 unique contributors.
+* Last [dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190416-meeting-development.md) discussed CI tools, tests, protocol versioning, beta status ahead of release of 1.1.0, and how we handle branches.
+* CryptoUnlocked [announced a prediction market betting on Grin's network hashrate](https://cryptounlocked.wetrust.io/will-grin-s-estimated-hashrate-surpass-2-5-million-gps-ar29-anytime-before-july-1-2019-ba1lH1zLla), where proceeds go to Grin's dev fund if it succeeds.
+* More Grin info [here](https://grinnews.substack.com).
+
+# Apr 15 2019: PoW#62
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [9 Pull Requests were merged](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-08..2019-04-14+) in the past week, by 6 unique contributors.
 * Variable size MMR support by @antiochp [merged for 1.1.0](https://github.com/mimblewimble/grin/pull/2734)
@@ -21,7 +28,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * [Vite mobile Grin wallet](https://www.grin-forum.org/t/a-user-friendly-mobile-wallet-for-grin-is-going-to-be-released-vite-wallet/4767) announced.
 * More Grin info [here](https://grinnews.substack.com).
 
-# Apr 8 2019: PoW#62
+# Apr 8 2019: PoW#6X
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * [v1.0.3 was released](https://github.com/mimblewimble/grin/releases/tag/v1.0.3). Please upgrade your nodes, many fixes and minor improvements across board.
 * [v1.1.0 betas of wallet and node were released](https://www.grin-forum.org/t/grin-grin-wallet-1-1-0-beta-release/4725), which adds windows support among many other things. Help us test!
