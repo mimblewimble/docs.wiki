@@ -195,7 +195,7 @@ Let's use `curl` for a demo here on calling this API, if we save above JSON para
 $ data=`cat issue_send_tx-1.json`; curl -0 -XPOST http://127.0.0.1:3420/v1/wallet/owner/issue_send_tx  -d "$data" 2>/dev/null  | jq
 ```
 
-**Note**: In production environment with API secret, the above `curl` would be `curl -0 -XGET -u grin:"$api_secret" http://... `, i.e. add `-u grin:password`.
+**Note**: In production environment with API secret, the above `curl` would be `curl -0 -XPOST -u grin:"$api_secret" http://... `, i.e. add `-u grin:password`.
 
 <details>
   <summary>The output example: (Click to expand)</summary>
