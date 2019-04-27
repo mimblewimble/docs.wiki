@@ -24,7 +24,7 @@ Multiple studies have shown that a considerable amount of coins get lost, burnt 
 
 ## Tail emission may be required for long term stability
 
-Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees. Note: [currency deflation is historically not a good thing.](https://en.wikipedia.org/wiki/Deflation#Historical_examples)
+Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
 ## Sound money has more to do with transparent emission than a capped supply
 
