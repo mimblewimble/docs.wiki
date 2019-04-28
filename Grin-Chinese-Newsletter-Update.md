@@ -1,0 +1,28 @@
+# Grin中文版周报
+Weekly updates for Grin Chinese newsletter which is published by [头等仓](https://first.vip/).
+
+Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
+***
+## （2019年4月22日）第45期
+
+### 新闻
+
+* 
+* 
+* 
+
+### 开发
+
+* grin代码库中，102个待解决问题。grin-wallet代码库中，31个待解决问题。
+* 过去一周，grin代码库合并了7个改进代码请求，grin-wallet代码库合并了2个。
+* 上期开发会议讨论了CI工具、测试、协议版本、v1.1.0版本发布前的beta状态，以及branch分叉如何处理。
+* 下一次双周开发会议将于4月30日北京时间23:00，在[Gitter上Dev频道](https://gitter.im/grin_community/dev)召开，欢迎在议程中添加议题。
+
+### 治理
+
+* 下一次双周治理会议将定于4月23日北京时间22:00，在Gitter上Lobby频道召开，欢迎在议程中添加话题。
+
+### 研究
+
+* TariLabs发布了一个[交易协议RFC](https://rfc.tari.com/RFC-0151_TransactionProtocol.html)，用于应对多方交易和潜在的攻击形式。
+* 用Rust语言开发实现的[Cryptographic Accumulators](https://github.com/cambrian/accumulator)。
