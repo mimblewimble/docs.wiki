@@ -49,6 +49,7 @@
 - [[News, Channels, Communities|News-and-Channels]]
 - [[Events|Events]]
 - [[Newsletter Updates|Proof-of-Work-Newsletter-updates]]
+- [[Chinese Newsletter Updates|Grin-Chinese-Newsletter-Update]]
 
 **Grin Governance**
 - [[Monetary Policy|Monetary-Policy]]
