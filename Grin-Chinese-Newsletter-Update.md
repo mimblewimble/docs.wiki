@@ -7,9 +7,10 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 
 ### 新闻
 
-* 
-* 
-* 
+* [GrinSwap开源项目构建原子交换](https://medium.com/vault713/support-open-source-grin-atomic-swaps-with-bitcoin-and-ethereum-eb2a4d779489)，Daniel Lehnberg在Medium上发文介绍GrinSwap项目，这个是开源项目，用Rust编写，旨在实现Grin和BTC之间，以及Grin和ETH ERC-20之间的原子交换。这个项目的创始人是Jasper，计划建立一个原子交换代码库，供钱包使用，将其集成到wallet713中，支持grinbox和文件传输的交易。同时，Jasper也是Wallet713的联合创始人。
+* [芯动科技Innosilicon G32矿机预售](https://www.innosilicon.com/html/grin-miner/index.html)，芯动科技Innosilicon G32 Grin矿机预售，这款矿机可完全兼容C31+和C32+算法，预计交货日期是2019年8月。并且对于预购客户，芯动科技将额外提供一个ROI feature。矿机有三种型号：G32 Mini、G32 500和G32 1800。
+* @undersearcher为刚刚开始了解Grin的新手推荐了[一系列关于Grin的好文](https://twitter.com/undersearcher/status/1118882885543579648?s=12)。
+* CryptoUnlocked在[Augur预测市场发起一个智能合约](https://cryptounlocked.wetrust.io/will-grin-s-estimated-hashrate-surpass-2-5-million-gps-ar29-anytime-before-july-1-2019-ba1lH1zLla#THE_CHALLENGE)：在2019年7月1日前，Grin的AR29算力将超过2.5M GPS吗？如果超过，则智能合约中的捐款将给Grin开发基金。
 
 ### 开发
 
