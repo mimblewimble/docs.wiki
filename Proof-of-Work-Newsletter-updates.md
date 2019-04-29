@@ -6,8 +6,23 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Apr 29 2019: PoW#64
+# May 6 2019: PoW#65
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Apr 29 2019: PoW#64
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [10 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-22..2019-04-28+) | [4 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-22..2019-04-28+) | 7 unique contributors
+* For those wondering what this Mimblewimble thing is good for: Grin's UTXO set [shrank by 15% over the past week](https://grin.report/d/xoo9N43iz/chain?orgId=1&fullscreen&panelId=2&from=1554066000000&to=1556398800000). 
+* @yeastplume started [work on invoice transaction flow via API](https://github.com/mimblewimble/grin-wallet/pull/90).
+* [Slate compatibility fixes ahead of v1.1.0](https://github.com/mimblewimble/grin-wallet/pull/85), by @bddap and @yeastplume. 
+* Peer max count [was increased significantly](https://github.com/mimblewimble/grin/pull/2754) by @ignopeverell.
+* [Income and spending logs were updated](https://github.com/mimblewimble/grin-pm/pull/117) by @lehnberg ahead of the Q1 transparency report.
+* @kargakis [provided a script for easy checking of unaccounted for income](https://github.com/mimblewimble/grin-pm/pull/120) in the income log.
+* [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190423-meeting-governance.md) discussed reporting, financial logging, supporting 3rd party projects and improving Grin evangelism.
+* @i1skn [gave a Grin intro](https://youtu.be/eUKw-NULpxM) at Crypto Monday in Berlin
+* [1st Grin meetup in Moscow announced](https://www.meetup.com/MimbleWimble-Grin-Moscow/events/260942761/) for May 16
+* More Grin info [here](https://grinnews.substack.com).
 
 # Apr 22 2019: PoW#63
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
