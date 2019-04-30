@@ -252,3 +252,24 @@ The response to a TxHashSetRequest. Includes a zip stream of the archive after t
 | Size | Name      | Data Type        | Description/Comments    |
 |------|-----------|------------------|-------------------------|
 | 4    | BanReason | ReasonForBanEnum | The reason for the ban. |
+
+
+## Protocol Versions and Capabilities
+
+### Capabilities
+
+Any feature that users will have the ability to disable should be implemented as a new capability (See CapabilitiesMask above). This includes things like archive mode/full history.
+
+### Protocol Version
+
+Any change to the p2p protocol that is not toggled by the addition of a new capability should result in an increase in protocol version (See Hand & Shake messages above). This includes any addition or removal of a field or entire message, or any backward-incompatible behavior change to an existing field or message. When interacting with peers on an older protocol version, backward compatibility must be maintained, so the newer node should follow the rules of the older protocol version.
+
+##### Phasing out old peers
+
+To reduce the long-term complexity of the code, we can periodically bump the "major" protocol version. Although the protocol version is just a uint32, we can consider every increase by 1000 a new "major" protocol version. We can then gracefully phase out stubborn peers that refuse to upgrade by only supporting 1 major protocol version in the past. Here's what this would look like in practice:
+
+* Peers with a protocol version in the range [0-999] should be able to interact with any peer in the range [0-1999].
+* Peers with a protocol version in the range [1000-1999] should be able to interact with any peer in the range [0-2999].
+* Peers with a protocol version in the range [2000-2999] should be able to interact with any peer in the range [1000-3999].
+
+Determining when to increase the "major" version is left up to the discretion of the developers. Care must be taken to ensure we are not increasing too quickly however, as any major bump could result in the inability to connect to certain older peers.
