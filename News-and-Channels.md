@@ -37,3 +37,6 @@
 * [GrinMining](https://t.me/GrinMining)
 * [GrinPool](https://t.me/grinpool), from grin-pool.org
 
+## Facebook 
+
+*[Grin - Mimble Wimble protocol](https://www.facebook.com/GRIN.MimbleWimble) the largest grin FB page in the world. ( more than 30,000 subscribers ) 
