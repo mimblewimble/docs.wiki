@@ -3,6 +3,48 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年4月30日）第46期
+
+### 新闻
+
+* 过去一周，[Grin的UTXO数据库缩减了15%](https://grin.report/d/xoo9N43iz/chain?orgId=1&fullscreen&panelId=2&from=1554066000000&to=1556398800000)，因为产出数据整合，旧数据被仍进垃圾箱。这受益于Mimblewimble协议，自动执行，此过程不会损伤硬盘。
+* 电商网站TMGOX上，通过Knockturn Allee支付系统，处理[第一笔Grin支付，购买实物商品。](https://twitter.com/hashmap/status/1120445771386707969?s=12)。
+* GrinMint矿池发布了[Grin矿池盈利情况的数据](https://blog.blockcypher.com/grin-mining-pool-profitability-9d59cc30c2d8)。
+* Smith+Crown发表了一篇关于[Grin的深度报告](https://www.smithandcrown.com/grin-mimblewimble-deep-dive-report/)，提出对1亿美元挖矿的质疑，对Grin开发方式的合理性也提出了质疑。大家普遍关注的似乎是价格是否上涨。
+* @i1skn提供了在德国柏林CryptoMonday会议上Grin的[视频](https://www.youtube.com/watch?v=eUKw-NULpxM&feature=youtu.be)和[幻灯片](https://slides.sorokin.io/grin/#/)。
+* 5月16日莫斯科，[Grin第一次见面会](https://www.meetup.com/MimbleWimble-Grin-Moscow/events/260942761/)。
+* [Udi Wertheimer在Twitter上发怒](https://twitter.com/udiWertheimer/status/1120028187159822337)，如果你是痴迷哈利波特的垃圾币风投VC，请注意，Crypto Twitter应该知道你对他们隐瞒的真相。
+
+## 开发
+* grin代码库中，103个待解决问题。grin-wallet代码库中，32个待解决问题。
+* 过去一周由7个独立贡献者参与，grin代码库合并了10个改进代码请求，grin-wallet代码库合并了4个。
+* 针对P2P网络中连接的讨论，对比了比特币和Grin所采用的方法。
+* @yeastplume开始着手处理通过API的发票交易流程。
+* @bddap和@yeastplume在v1.1.0版本发布前，修复了Slate兼容性的问题。
+* 官方论坛上，关于v1.1.0之后的兼容性如何运作，得到了澄清。
+* @ignopeverell大大增加了Peer max计数。
+* @yeastplume的每周更新，主要是4件事：针对v1.1.0版本，对主分支进行大规模繁杂的合并更新；参与了V2 slate兼容性修复；在foreign_api中添加check_version函数；着手实现发票交易功能。
+* 讨论了git分支模型。
+* Rust 2019路线图发布。
+* 下一次双周开发会议将定于4月30日北京时间23:00，[Gitter上Dev频道](https://gitter.im/grin_community/dev)，欢迎在议程中添加话题。
+
+## 治理
+
+* 第一季度财务报表披露前，@ lehnberg更新了收入和支出日志。
+* @kargakis提供了一个脚本，在收入日志中可轻松核实未计入收入。
+* 治理会议讨论了报告、财务记录、支持第三方项目和改进Grin布道。
+* 下一次双周治理会议将定于5月7日北京时间22:00，[Gitter上Lobby频道](https://gitter.im/grin_community/Lobby)召开，欢迎在议程中添加话题。
+
+## 研究
+
+* Cao等人发表论文，探讨[门罗点对点网络](https://eprint.iacr.org/2019/411)。
+* [Utreexo和Accumulators的讨论](https://www.grin-forum.org/t/benedikt-bunzs-utxo-commitments-rsa-accumulators/1045/26)，在论坛上发表。
+
+## 接下去的活动
+
+* 5月16日俄罗斯莫斯科，Grin第一次见面会。
+
+***
 ## （2019年4月22日）第45期
 
 ### 新闻
