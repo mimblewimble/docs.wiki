@@ -26,7 +26,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * @yeastplume的每周更新，主要是4件事：针对v1.1.0版本，对主分支进行大规模繁杂的合并更新；参与了V2 slate兼容性修复；在foreign_api中添加check_version函数；着手实现发票交易功能。
 * 讨论了git分支模型。
 * Rust 2019路线图发布。
-* 下一次双周开发会议将定于4月30日北京时间23:00，[Gitter上Dev频道](https://gitter.im/grin_community/dev)，欢迎在议程中添加话题。
+* 下一次双周开发会议将定于4月30日北京时间23:00，[Gitter上Dev频道](https://gitter.im/grin_community/dev)召开，欢迎在议程中添加话题。
 
 ## 治理
 
