@@ -6,9 +6,19 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# May 6 2019: PoW#65
+# May 13 2019: PoW#65
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+# May 6 2019: PoW#65
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [11 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-29..2019-05-05+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-04-29..2019-05-05+) | 5 unique contributors
+* The UTXO set [keeps shrinking](https://grin.report/d/xoo9N43iz/chain?orgId=1&fullscreen&panelId=2&from=1554073200000&to=1557147331887). It has been reduced by ~35% over the past 10 days.
+* The [last dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190430-meeting-development.md) covered planning for v1.1.0, future I2P support, git branching models, and tx slate versioning.
+* Forum discussion on [optimising Merkle Proofs by aggregation](https://www.grin-forum.org/t/aggregate-merkle-proofs/4948).
+* @yeastplume been keeping busy [working on invoicing support for wallet and a rust implementation of wallet seed sharding using Samir's Secret Sharing](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/19).
+* @quentinlesceller has been hard at work [getting Azure Pipelines properly set up](https://github.com/mimblewimble/grin/pull/2744) as we move away from Travis.
+* [Niffler wallet v0.3 is out](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/6), incorporating v1 of the Hedwig relay service.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Apr 29 2019: PoW#64
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
