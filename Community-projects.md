@@ -9,6 +9,7 @@
 * [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Supported [_trading pairs_](https://www.kaiserex.com/buy-grin/)
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
+* [TradeOgre](https://tradeogre.com/)
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
@@ -21,7 +22,6 @@
 * [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
-* [TradeOgre](https://tradeogre.com/)
 
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
