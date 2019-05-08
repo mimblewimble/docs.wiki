@@ -3,6 +3,31 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年5月7日）第47期
+### 资讯
+* 过去10天，Grin的UTXO数据库继续缩减，[减少了35%](https://grin.report/d/xoo9N43iz/chain?orgId=1&fullscreen&panelId=2&from=1554066000000&to=1556398800000)，如同魔法施展一般。
+* [Grin阿姆斯特丹会议的现场视频](https://www.youtube.com/playlist?list=PLvgCPbagiHgpJXhrKAJu0Q-mbCVhpqgu7)上传至Youtube，感谢Bitonic的现场实录。
+* Nathaniel Whittemore叙述了[2019年春季的加密货币行业事件](https://medium.com/@nlw/narrative-watch-spring-2019-edition-56d8eeadaa42)，他在文中写到，“公平发行的光环在Grin发布之后褪去了些许。”合理断言？也许，我不知道。然而有个问题回避了，那就是Grin在主网发布后的三个月发生了什么，大家可能还想知道，这些方式如何有助于其他项目合理地强制征收开发税。ツ
+
+### 开发
+* grin代码库中，110个待解决问题。grin-wallet代码库中，32个待解决问题。
+* 5个独立贡献者参与，grin代码库合并11个改进代码请求，grin-wallet代码库合并1个。
+* 最近的开发会议上，讨论了v1.1.0版本的计划，以及之后的I2P支持、git分支和tx slate版本
+* @yeastplume正在开发对钱包的凭证支持，并用Rust语言实现通过Samir’s Secret Sharing创建钱包种子。这是个很酷炫的功能。
+* 我们离开Travis之后，@quentinlesceller还在努力地合理设置Azure管线。
+* @antiochp提议聚合优化Merkle Proofs输入。
+* 下一次双周开发会议将定于5月14日北京时间23:00，[Gitter上Dev频道](https://gitter.im/grin_community/dev)召开，欢迎在议程中添加话题。
+
+### 治理
+* [第一季度财务报表](https://first.vip/shareNews?id=1567&uid=50346)披露前，@ lehnberg更新了收入和支出日志。
+* 下一次双周治理会议将定于5月7日北京时间22:00，[Gitter上Lobby频道](https://gitter.im/grin_community/Lobby)召开，欢迎在议程中添加话题。
+
+### 研究
+* Majumder等人发表论文，[为什么软件世界需要大咖](https://arxiv.org/abs/1904.09954)（1100+个项目的经验教训）。
+
+### 接下去的活动
+* 5月16日俄罗斯莫斯科，Grin第一次见面会。
+***
 ## （2019年4月30日）第46期
 
 ### 新闻
