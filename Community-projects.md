@@ -44,6 +44,13 @@
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
 * [MinerBabe](https://www.minerbabe.com/)
 
+# Mining Calculators
+
+* [whattomine](https://whattomine.com/coins/293-grin-cuckaroo29)  cuckaroo29 
+* [whattomine](https://whattomine.com/coins/299-grin-cuckatoo31)  cuckaroo31 
+* [2cryptocalc](https://2cryptocalc.com/calculator/GRIN29)  cuckaroo29 PPLNS & SOLO calculator
+* [2cryptocalc](https://2cryptocalc.com/calculator/GRIN31)  cuckaroo31 PPLNS & SOLO calculator
+
 # Mining Pools
 For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
 * [BTC.com](https://pool.btc.com) (1.5% Fee PPS)
