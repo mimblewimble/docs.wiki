@@ -89,7 +89,7 @@ tls_certificate_key =  "/etc/letsencrypt/live/demo.grin.icu/privkey.pem"
 ```
 Please replace these files with your own TLS certificate files.
 
-If you want to use `letsencrypt` like me, you can refer to the [Wallet TLS Setup Guide](https://github.com/mimblewimble/grin/blob/master/doc/wallet/tls-setup.md).
+If you want to use `letsencrypt` like me, you can refer to the [Wallet TLS Setup Guide](https://github.com/mimblewimble/grin-wallet/blob/master/doc/tls-setup.md).
 
 BTW, we will do some enhancement on this in the future, refer to [#2523](https://github.com/mimblewimble/grin/issues/2523) for the detail.
 
