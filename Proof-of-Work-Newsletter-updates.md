@@ -6,8 +6,22 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# May 13 2019: PoW#65
+# May 20 2019: PoW#65
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# May 13 2019: PoW#65
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [4 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-06..2019-05-12+) | [4 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-06..2019-05-12+) | 3 unique contributors
+* Thanks to the person or entity [donating the 50 BTC coinbase reward from 2010](https://blockchair.com/bitcoin/transaction/491ee02543c25d729616de43685d837aa8461b453fd63da8eed88487db4176b7). If you're reading this, we're humbled by the vote of confidence and will do our utmost to spend it wisely.
+* @yeastplume open sourced his [Samir's Secret Sharing skunkworks project](https://github.com/yeastplume/rust-sssmc39), an entry point into further research for adding multi-sig support into the official grin wallet.
+* [v1.1.0-beta2 was released](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.2), now with Azure Pipelines CI courtesy of @quentinlesceller.
+* [Invoice transactions support](https://github.com/mimblewimble/grin-wallet/pull/96) now merged by @yeastplume.
+* Draft proposal for a [2019 Grin budget](https://github.com/mimblewimble/grin-pm/issues/130).
+* The [last governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190507-meeting-governance.md) discussed funding and financial transparency report, and a simplified onboarding flow.
+* [Slides from @lehnberg's talk about Atomic Swaps in Grin](https://713.mw/slides_20190509_grinswap_berlin
+) at last week's Binance Labs meetup in Berlin.
+* Vite wallet [added transaction status](https://www.grin-forum.org/t/we-plan-to-add-the-transaction-status-tracking-function-on-the-next-version-of-grin-mobile-wallet/4979) support.
+* More Grin info [here](https://grinnews.substack.com).
 
 # May 6 2019: PoW#65
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
