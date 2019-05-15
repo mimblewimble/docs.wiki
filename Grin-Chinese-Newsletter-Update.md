@@ -3,6 +3,26 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年5月14日）第48期
+### 资讯
+* Grin上周得到了一位匿名捐赠者的大力支持，他向开发基金捐赠了50比特币，谢谢你！
+* Grin第四次伦敦见面会将于7月16日举行。
+* 点击此处获取Daniel Lehnberg参加在上周位于柏林的Binance Labs见面会时发表的演讲《Grin原子互换》时使用的[幻灯片](https://713.mw/slides_20190509_grinswap_berlin)。
+### 开发
+* 在grin代码库中，有110个待解决问题。在grin-wallet代码库中，有34个待解决问题。
+* 3个独立贡献者参与，grin代码库合并4个改进代码请求，grin-wallet代码库合并4个。
+* @yeastplume开源了他的Samir's Secret Sharing skunkworks项目，该项目是进一步研究将多签功能添加到官方grin钱包的开端。
+* v1.1.0-beta2发布，添加了Azure Pipelines CI，感谢@quentinlesceller。
+* @yeastplume合并了发票交易功能。
+* @timolson对在PoW中使用Siphash表示担忧，@tromp对此提出了质疑。
+* 下一次双周开发者会议将于明天，也就是UTC时间5月14日下午15:00在[Gitter上Dev频道](https://gitter.im/grin_community/dev)召开，敬请关注。
+### 治理
+* 2019年[Grin预算草案发布](https://github.com/mimblewimble/grin-pm/issues/130)，点击此处获取。
+* 上次的治理会议讨论了资金和财务透明度报告，以及简化入职流程。
+### 近期活动
+* 5月16日将在莫斯科举办第一次Grin见面会。
+* 7月将在伦敦举办第四次Grin见面会。
+***
 ## （2019年5月7日）第47期
 ### 资讯
 * 过去10天，Grin的UTXO数据库继续缩减，[减少了35%](https://grin.report/d/xoo9N43iz/chain?orgId=1&fullscreen&panelId=2&from=1554066000000&to=1556398800000)，如同魔法施展一般。
