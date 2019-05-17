@@ -17,7 +17,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * @timolson对在PoW中使用Siphash表示担忧，@tromp对此提出了质疑。
 * 下一次双周开发者会议将于明天，也就是UTC时间5月14日下午15:00在[Gitter上Dev频道](https://gitter.im/grin_community/dev)召开，敬请关注。
 ### 治理
-* 2019年[Grin预算草案发布](https://github.com/mimblewimble/grin-pm/issues/130)，点击此处获取。
+* Grin起草[2019年预算支出](https://github.com/mimblewimble/grin-pm/issues/130)，lehnberg在谷歌创建了可编辑的表格，社区成员可以进行修改，并提供相应反馈。
 * 上次的治理会议讨论了资金和财务透明度报告，以及简化入职流程。
 ### 近期活动
 * 5月16日将在莫斯科举办第一次Grin见面会。
