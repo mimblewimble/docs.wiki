@@ -6,8 +6,21 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# May 20 2019: PoW#65
+# May 27 2019: PoW#66
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# May 20 2019: PoW#65
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [10 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-13..2019-05-19+) | [4 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-13..2019-05-19+) | 8 unique contributors
+* grin wallet [1.1.0-beta3](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.3) released, along side beta2 of the node.
+* @yeastplume has been working on the [samir's secret sharing library](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/24) and will be integrating it into wallet.
+* [The latest dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190514-meeting-development.md) covered the timeline for 1.1.0 release, scheduled hard fork planning, and deprecation of http transfer support.
+* Proposal by @jaspervdm for [improved bulletproof rewinds](https://github.com/mimblewimble/grin-wallet/issues/105).
+* Proposal by @antiochp for optimising [relative kernel lock heights](https://github.com/mimblewimble/grin/issues/2829). 
+* New gitter channel for grin-related [cryptography](https://gitter.im/grin_community/crypto).
+* [Slides from @lehnberg's project overview](https://github.com/mimblewimble/grin-pm/blob/master/presentations/meetups/20190516-GrinMoscow-overview-Lehnberg.pdf) for the first Grin Moscow Meetup are now up. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # May 13 2019: PoW#65
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
