@@ -3,6 +3,21 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年5月22日）第49期
+### 新闻
+* Daniel Lehnberg发布在莫斯科演讲所用的[ppt](https://grinnews.substack.com/p/49-looking-ahead-)。
+* 评级机构TokenInsight发布[“Grin矿机投资可行性分析报告”](https://mp.weixin.qq.com/s/8mcr5Rfj18-x7a5JBTo8zQ)，分别从Grin挖矿现状、矿机简介及静态回本周期、难度增长风险-以DCR为例、Grin与DCR挖矿不同之处、难度增长预测、挖矿动态收益预测六大角度，分析在Grin ASIC矿机出产后，矿机收益和不同难度下的投资回报等内容。
+### 开发
+* 在grin代码库中，有104个待解决问题。在grin-wallet代码库中，有37个待解决问题。
+* grin代码库合并10个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有8名贡献者。
+* Grin钱包[1.1.0-beta3](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.3)发布。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/23)。
+* 开发会议讨论了1.1.0版本的发布时间、硬分叉计划以及弃用http传输。
+* 6）@jaspervdm提出[改进防弹倒带（improved bulletproof rewinds）](https://github.com/mimblewimble/grin-wallet/issues/105)方案。
+* @antiochp发表[优化相对内核锁定高度（relative kernel lock heights）](https://github.com/mimblewimble/grin/issues/2829)的提案。
+* 在Gitter上创建了名为[“grin/crypto”](https://gitter.im/grin_community/crypto)的新频道。
+* 下一次开发人员双周会议将于5月28日（星期二）下午15:00在Gitter的grin/Dev上举行。
+***
 ## （2019年5月14日）第48期
 ### 资讯
 * Grin上周得到了一位匿名捐赠者的大力支持，他向开发基金捐赠了50比特币，谢谢你！
