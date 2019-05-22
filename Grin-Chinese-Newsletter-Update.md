@@ -6,7 +6,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ## （2019年5月22日）第49期
 ### 新闻
 * Daniel Lehnberg发布在莫斯科演讲所用的[ppt](https://grinnews.substack.com/p/49-looking-ahead-)。
-* 评级机构TokenInsight发布[“Grin矿机投资可行性分析报告”](https://mp.weixin.qq.com/s/8mcr5Rfj18-x7a5JBTo8zQ)，分别从Grin挖矿现状、矿机简介及静态回本周期、难度增长风险-以DCR为例、Grin与DCR挖矿不同之处、难度增长预测、挖矿动态收益预测六大角度，分析在Grin ASIC矿机出产后，矿机收益和不同难度下的投资回报等内容。
+* 评级机构TokenInsight发布[《Grin矿机投资可行性分析报告》](https://mp.weixin.qq.com/s/8mcr5Rfj18-x7a5JBTo8zQ)，分别从Grin挖矿现状、矿机简介及静态回本周期、难度增长风险-以DCR为例、Grin与DCR挖矿不同之处、难度增长预测、挖矿动态收益预测六大角度，分析在Grin ASIC矿机出产后，矿机收益和不同难度下的投资回报等内容。
 ### 开发
 * 在grin代码库中，有104个待解决问题。在grin-wallet代码库中，有37个待解决问题。
 * grin代码库合并10个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有8名贡献者。
