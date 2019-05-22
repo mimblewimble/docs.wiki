@@ -13,7 +13,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * Grin钱包[1.1.0-beta3](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.3)发布。
 * @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/23)。
 * 开发会议讨论了1.1.0版本的发布时间、硬分叉计划以及弃用http传输。
-* 6）@jaspervdm提出[改进防弹倒带（improved bulletproof rewinds）](https://github.com/mimblewimble/grin-wallet/issues/105)方案。
+* @jaspervdm提出[改进防弹倒带（improved bulletproof rewinds）](https://github.com/mimblewimble/grin-wallet/issues/105)方案。
 * @antiochp发表[优化相对内核锁定高度（relative kernel lock heights）](https://github.com/mimblewimble/grin/issues/2829)的提案。
 * 在Gitter上创建了名为[“grin/crypto”](https://gitter.im/grin_community/crypto)的新频道。
 * 下一次开发人员双周会议将于5月28日（星期二）下午15:00在Gitter的grin/Dev上举行。
