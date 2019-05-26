@@ -128,7 +128,7 @@ Command 'init' completed successfully
 
 Note this will just recreate your wallet seed, not restore your wallet's contents from the chain's UTXO set. If you wish to restore your wallet outputs, you then need to run [`grin-wallet restore`](#restore)
 
-It is highly recommended that you back up the `~/.grin/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
+It is highly recommended that you back up the `~/.grin/main/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
 
 ## recover
 
