@@ -14,7 +14,8 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [6 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-20..2019-05-26+) | [5 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-20..2019-05-26+) | 5 unique contributors
 * The [last governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190521-meeting-governance.md) covered payment to Coinspect for audit, project budget feedback, and wiki access control.
-* @yeastplume [has begun to target improvements for the v2.0.0 hard fork](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/25) coming up in a few months. 
+* @yeastplume [has begun to target improvements for the v2.0.0 hard fork](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/25) coming up in a few months.
+* @antiochp proposed Elder channels, a lightning-style layer 2 protocol for Grin. Over the week, we saw not [one](https://gist.github.com/antiochp/dfb1cb0273421584a1fcf2341da9d683), not [two](https://gist.github.com/antiochp/d490280fa0b87e0cd84f961b0911119f), but [three](https://gist.github.com/antiochp/e54fece52dc408d738bf434a14680988) iterations of the mechanism.
 * @jaspervdm [open-sourced his multi-party bulletproof builder](https://github.com/vault713/grinswap/blob/master/src/swap/multisig/types.rs#L15) ahead of the full GrinSwap crate.
 * The third brother Peverell, Cadmus, made an appearance recently. Here's a [proposal to optimise (larger) syncs through parallelisation](https://github.com/mimblewimble/grin/issues/2837).
 * Slides from @hashmap's [Mimblewimle introduction (in Russian)](https://hashmap.dev/slides/mw-intro-rus.html) are now online.
