@@ -6,6 +6,7 @@ The document is sorted by node version number, and broken down into node release
 ## July 2019: First hard fork
 
 ### Node (v2.0.0)
+* Cuckaroo29 PoW replaced by Cuckarood29
 
 ### Wallet (v2.0.0)
 * New outputs will use the [improved bullet proof rewind scheme](https://github.com/mimblewimble/grin-wallet/issues/105)?
