@@ -68,6 +68,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [666pool](http://www.666pool.cn/pool/)
 * [2Miners](https://2miners.com) PPLNS 1% fee, SOLO 1.5% fee
 * [MinerGate](https://minergate.com/grin-mining-pool) (0% Fee PPS)
+* [TheGrinPool](http://thegrinpool.com/) Low Fees, Auto-Conversion to BTC & ETH 
 
 # Nodes
 * [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows
