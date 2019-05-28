@@ -21,6 +21,9 @@
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
 - [Code coverage and metrics](Code-coverage-and-metrics)
 
+**Development**
+- [Release planning](Release-planning)
+
 **Mining**
 - [[Miners|Community-projects#miners]]
 - [[Pools|Community-projects#mining-pools]]
