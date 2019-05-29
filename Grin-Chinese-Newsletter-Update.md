@@ -3,6 +3,29 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年5月29日）第50期
+### 新闻
+* @quentinlesceller写了一篇关于[GrinMint如何在矿池中发现攻击者](https://grinnews.substack.com/p/50-elder-channels-)的文章,详细概述了细枝末节。
+* WeTrust的Patrick Long写了一篇名为[《开源治理实验：以Grin为例》](https://blog.wetrust.io/experiments-in-open-source-governance-vol-1-grin-b87005a9b639)。
+* Tim Ruffing在发表了一些[误导性言论](https://twitter.com/real_or_random/status/1131527024500236288?s=12)后，最终对之前的推文进行了澄清。
+### 开发
+* 在grin代码库中，有108个待解决问题。在grin-wallet代码库中，有36个待解决问题。
+* grin代码库合并6个改进代码请求，grin-wallet代码库合并5个改进代码请求，共有5个贡献者。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/25)。
+* @antiochp提交了Elder channels提案，这是一个用于Grin的闪电网络模式的第二层解决方案，在过去的一周中，我看到了不止[一个](https://gist.github.com/antiochp/dfb1cb0273421584a1fcf2341da9d683)、两个[https://gist.github.com/antiochp/d490280fa0b87e0cd84f961b0911119f]，而是[三个](https://gist.github.com/antiochp/e54fece52dc408d738bf434a14680988)迭代的机制，很有前景。
+* @jaspervdm在完整的GrinSwap创建之前开源了他的[multi-party bulletproof builder](https://github.com/vault713/grinswap/blob/master/src/swap/multisig/types.rs#L15)
+* Cadmus Peverell最近露面了，他发表了[《通过并行化优化（更大范围的）同步》](https://github.com/mimblewimble/grin/issues/2837)的提案。
+7） @hashmap发布了在俄罗斯演讲时使用的《MimbleWimle的介绍》的[幻灯片](https://hashmap.dev/slides/mw-intro-rus.html#/)。
+### 治理
+* 上周的治理会议讨论了委托 Coinspect 进行安全审计、项目预算反馈和wiki访问控制的问题。
+* 下次的双周治理会议将于6月4日，UTC时间15:00在Gitter的 grin/Lobby举行。
+### 生态
+* [Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet)，Grin的安卓钱包，发布了公测版本。（目前尚未开源）
+* 新的[Niffler钱包](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/8)发布。
+### 未来活动
+* 6月5日，Grin将在美国旧金山举办Grin见面会；
+* 6月16日，Grin将在伦敦举办第四次Grin见面会。
+***
 ## （2019年5月22日）第49期
 ### 新闻
 * Daniel Lehnberg发布在莫斯科演讲所用的[ppt](https://grinnews.substack.com/p/49-looking-ahead-)。
