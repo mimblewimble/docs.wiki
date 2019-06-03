@@ -6,9 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jun 03 2019: PoW#67
+# Jun 10 2019: PoW#68
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+# Jun 03 2019: PoW#67
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [11 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-27..2019-06-02+) | [6 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-05-27..2019-06-02+) | 9 unique contributors
+* @tromp proposed [Cuckarood](https://www.grin-forum.org/t/mid-july-pow-hardfork-cuckaroo29-cuckarood29/5082), the tweaked version of the ASIC Resistant POW that is due to go live as part of the mid-jury hard fork.
+* [New beta](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.4) for v1.1.0 version of grin-wallet.
+* [Last week's dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190528-meeting-development.md) was split out over two days and covered the v1.1.0 and v2.0.0 releases and migration paths in detail. 
+* We're [tracking Erlay](https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081), a recently proposed transaction propagation protocol for Bitcoin, and thinking about its usefulness in Grin.
+* @quentinlesceller pushed an update to the [libgrin](https://github.com/blockcypher/libgrin/tree/devel) Go libary. It can now use slate versions 0/1/2, and supports the new Cuckarood cycle verification. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # May 27 2019: PoW#66
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
