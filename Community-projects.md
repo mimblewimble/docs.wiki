@@ -85,6 +85,8 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin
 * [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English and 简体中文.
 * [Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet) Android Wallet. Currently open beta with support only for Floonet.
+* [Vite Grin Mobile Wallet](https://app.vite.net/?utm_source=grin)) A multi-coin HD mobile wallet. GRIN transaction file, HTTP address (receiver's online status not required) and VITE address (receiver's online status not required) are supported. IOS wallet is available to download. Open sourced at https://github.com/vitelabs/vite-app-ios.
+
 
 There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
 
