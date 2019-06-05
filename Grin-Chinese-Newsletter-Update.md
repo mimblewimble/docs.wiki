@@ -3,6 +3,23 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年6月5日）第51期
+### 开发
+* 在grin代码库中，有113个待解决问题。在grin-wallet代码库中，有38个待解决问题。
+* grin代码库合并11个改进代码请求，grin-wallet代码库合并6个改进代码请求，共有9名贡献者。
+* @tromp在论坛中探讨了[Cuckarood](https://www.grin-forum.org/t/mid-july-pow-hardfork-cuckaroo29-cuckarood29/5082)，这是POW抗ASIC的改进版本，将在7月中旬作为硬分叉的一部分上线。
+* Grin钱包[beta 1.1.0](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.4)版本上线。
+* 上周的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190528-meeting-development.md)举行了两天，详细讨论了v1.1.0和v2.0.0版本和迁移路径。
+* @quentinlesceller在[libgrin](https://github.com/blockcypher/libgrin/tree/devel)发布了一个更新，它现在可以支持使用slate0/1/2版本，并支持新的Cuckarood循环验证。
+* 下次的双周开发会议将于6月11日，UTC时间15:00在Gitter的grin/Dev频道举行。
+### 治理
+* 下周的双周治理会议于6月4日，UTC时间15:00在Gitter的grin/Lobby举行。
+### 研究
+* Grin团队正在研究[Erlay](https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081)，一个最新被提出的用于比特币的交易传播协议，并在考虑它在Grin中的用途。
+* Tadge Dryja的[Utreexo](https://www.grin-forum.org/t/utreexo-a-dynamic-accumulator-for-bitcoin-state-by-tadge-dryja/4392/6)论文已发布。
+### 未来活动
+* 6月5日，美国旧金山：Grin见面会：为什么选择Grin？
+***
 ## （2019年5月29日）第50期
 ### 新闻
 * @quentinlesceller写了一篇关于[GrinMint如何在矿池中发现攻击者](https://grinnews.substack.com/p/50-elder-channels-)的文章,详细概述了细枝末节。
