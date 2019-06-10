@@ -6,8 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jun 10 2019: PoW#68
+# Jun 17 2019: PoW#69
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Jun 10 2019: PoW#68
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [3 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-03..2019-06-10+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-03..2019-06-10+) | 4 unique contributors
+* Grin v1.1.0 has been released, see detailed upgrade information [here](https://www.grin-forum.org/t/upgrade-information-grin-v1-1-0/5147). 
+* We have published [tentative timelines and info](https://www.grin-forum.org/t/grin-first-hard-fork-mid-july/5148) on the v2.0.0 hard-fork that is happening in mid-July. Affected parties take note and plan accordingly.
+* The [last governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190604-meeting-governance.md) covered the hard fork schedule, Grin budget, a Governance working group, and a contact group for Pools & Exchanges.
+* Following the 1.1.0 release, @yeastplume is [moving forward with 2.0.0 work](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/26).
+* @antiochp took a pass at [improving the Dandelion++ implementation](https://github.com/mimblewimble/grin/pull/2876), and also expanded on ideas for a [simplified timer design](https://github.com/mimblewimble/grin/issues/2880).
+* [MMR Storage Optimization](https://github.com/mimblewimble/grin/issues/2873) proposal by @antiochp.
+* Vite announced an [update to their wallet](https://www.grin-forum.org/t/grin-transaction-status-update-on-vite-grin-mobile-wallet/5167?u=lehnberg).
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jun 03 2019: PoW#67
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
