@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年6月10日）第52期
+### 新闻
+* Grin v1.1.0发布，点击[此处](https://www.grin-forum.org/t/upgrade-information-grin-v1-1-0/5147)获取更多信息。
+* 我们发布了将于7月中旬进行[硬分叉](https://first.vip/shareNews?id=1726&uid=5134)的具体信息，请各方做好准备并制定相应计划。
+* 核心开发人员@hashmap将参加八月份在柏林举办的web3峰会，并发表演讲。
+### 开发
+* 在grin代码库中，有124个待解决问题。在grin-wallet代码库中，有40个待解决问题。
+* grin代码库合并3个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有4名贡献者。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/26)。
+* @antiochp改进了[Dandelion++](https://github.com/mimblewimble/grin/pull/2876)，并扩展了[简化计时器设计](https://github.com/mimblewimble/grin/issues/2880)的想法。
+* @antiochp发表了[MMR内存优化](https://github.com/mimblewimble/grin/issues/2873)提案。
+### 治理
+* 上次的治理会议讨论的话题有：硬分叉计划表、Grin预算、治理工作小组、与矿池、交易所进行交涉的联系小组。
+* 下一次治理会议将暂停讨论POW，将邀请代币持有者和其他相关方参与。
+### 生态系统
+* 最新的[社区项目纪要](https://github.com/mimblewimble/grin-pm/blob/master/ecosystem/06042019-community-project-day.md)现已发布。
+* [Vite钱包](https://www.grin-forum.org/t/grin-transaction-status-update-on-vite-grin-mobile-wallet/5167?u=lehnberg)更新。
+* 用于PoW的“[Forest Kitten](https://www.grin-forum.org/t/forest-kitten-fpga-card-for-memory-hard-pows/5125)（单芯片VU33P HBM2主板，售价3000美元。）”FPGA。
+***
 ## （2019年6月5日）第51期
 ### 开发
 * 在grin代码库中，有113个待解决问题。在grin-wallet代码库中，有38个待解决问题。
