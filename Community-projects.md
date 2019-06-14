@@ -83,7 +83,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
 * [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
 * [Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin
-* [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English and 简体中文.
+* [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
 * [Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet) Android Wallet. Currently open beta with support only for Floonet.
 * [Vite Grin Mobile Wallet](https://app.vite.net/?utm_source=grin) A open-sourced multi-crypto HD mobile wallet supporting GRIN! In addition to all native GRIN transactions (transaction file, HTTP address), Vite Grin Mobile Wallet supports a unique way of transferring through VITE address where the receiver is not required online at all. At the time being, Vite Grin Mobile Wallet iOS version is formally released while Android will come soon. Source code can be found at [here](https://github.com/vitelabs/vite-app-ios). Telegram support link [click me](https://t.me/vite_en)
 
