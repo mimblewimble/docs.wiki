@@ -6,8 +6,19 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jun 17 2019: PoW#69
+# Jun 24 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Jun 17 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [5 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-11..2019-06-16+) | [3 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-11..2019-06-16+) | 3 unique contributors
+* An [iteration of Grin's governance process was proposed](https://www.grin-forum.org/t/proposal-grin-governance-iteration/5191). To be discussed in this week's governance meeting, it's arguably one of the most significant proposals thus far.
+* With less than 30 days left for the scheduled hard fork, v2.0.0 milestones for [node](https://github.com/mimblewimble/grin/milestone/12) and [wallet](https://github.com/mimblewimble/grin-wallet/milestone/2) are almost complete. Beta binaries are due to be released and we are on track to run a private testnet this week.
+* @yeastplume has been [focusing on testing and prep work ahead of the hard fork](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/26). 
+* [New bulletproof rewind scheme](https://github.com/mimblewimble/grin-wallet/pull/122) by @jaspervdm merged.
+* Paper: [Revelio](https://eprint.iacr.org/2019/684.pdf), a new privacy-preserving proof of reserves protocol for Grin exchanges.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jun 10 2019: PoW#68
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
