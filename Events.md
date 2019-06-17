@@ -1,11 +1,14 @@
 Grin related events all around the world. Feel free to add your Meetup or conference here.
 
 # Upcoming events
-* May 16, Moscow, RU: [Grin Meetup #1](https://www.meetup.com/MimbleWimble-Grin-Moscow/events/260942761/)
+* Jul 23, Seoul, KR: [Grin meetup in Seoul](https://www.meetup.com/Grin-Seoul/events/262377214/)
+* Jul 16, London, UK: [4th London meetup](https://www.meetup.com/grinlondon/events/261345626/)
 
 # Past events
 
 ## 2019
+* June 5, San Francisco, CA: [Bay Area Grin Meetup - Why grin?](https://www.meetup.com/Bay-Area-Grin-Meetup/events/261750509/)
+* May 16, Moscow, RU: [Grin Meetup #1](https://www.meetup.com/MimbleWimble-Grin-Moscow/events/260942761/)
 * Apr 25, Berlin, DE: [CryptoMonday.de: Grin & MimbleWimble](https://www.meetup.com/CryptoMondayBerlin/events/259761152/), [video](https://www.youtube.com/watch?v=eUKw-NULpxM), [slides](https://slides.sorokin.io/grin/#/)
 * Apr 11, Berlin, DE: [Binance Labs Europe: Ironbelly - a Grin Mobile Wallet](https://www.meetup.com/binancelabs/events/260461954/), [slides](https://slides.sorokin.io/ironbelly/#/)
 * Mar 26, Amsterdam, NL: [Grin Amsterdam Meetup](https://www.meetup.com/Grin-Amsterdam/events/258141382/)
