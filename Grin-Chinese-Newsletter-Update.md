@@ -3,6 +3,24 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年6月17日）第53期
+### 治理
+* 上周的重大新闻是，有人提议对[Grin的治理模式](https://www.grin-forum.org/t/proposal-grin-governance-iteration/5191)进行迭代。这是一个涉及的内容十分广泛的提案，它提出了一个RFC流程和新的子团队。我们将在周二的治理会议上进行讨论。
+* 治理会议还将讨论推迟[POW的淘汰时间](https://www.grin-forum.org/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)，这将对ASIC矿机厂商产生重大影响。我们邀请利益相关者和其他相关方参与本次会议。
+### 新闻
+* Binance实验室采访了@hashmap，谈论了关于Grin支付处理器[Knockturn Allee](https://www.binance.com/en/blog/345540707021938688/Binance-Labs-Fellow-Hashmap-a-Grin-Core-Dev-with-Knockturn-Allee-a-Payment-Processor)的问题。
+* Coingecko为Grin即将到来的硬分叉创建了[倒计时计时器](https://www.coingecko.com/en/explain/grin_hard_fork)。
+### 开发
+* 在grin代码库中，有120个待解决问题。在grin-wallet代码库中，有42个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有3名贡献者。
+* 距离预定的硬分叉还有不到30天，服务于[节点](https://github.com/mimblewimble/grin/milestone/12)和[钱包](https://github.com/mimblewimble/grin-wallet/milestone/2)的2.0.0版本即将竣工。Beta二进制文件即将发布，我们将在本周运行一个私有的测试网。
+* 上次开发会议讨论了v1.1.0的评估、v2.0.0的规划和项目分支模型。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/27)。
+* @jaspervdm合并了新的[防弹倒带](https://github.com/mimblewimble/grin-wallet/pull/122)方案。
+* @tromp介绍了[首次PoW模式调整](https://github.com/mimblewimble/grin/pull/2866)的相关问题。
+### 研究
+* [Revelio](https://eprint.iacr.org/2019/684.pdf)，一个新的、适用于Grin交易所、保护隐私的储存证明协议。
+***
 ## （2019年6月10日）第52期
 ### 新闻
 * Grin v1.1.0发布，点击[此处](https://www.grin-forum.org/t/upgrade-information-grin-v1-1-0/5147)获取更多信息。
