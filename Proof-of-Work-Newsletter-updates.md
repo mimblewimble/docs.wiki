@@ -6,9 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jun 24 2019
+# Jul 01 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+
+# Jun 24 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [1 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-17..2019-06-23+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-17..2019-06-23+) | 3 unique contributors
+* @yeastplume [submitted the final wallet pr](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/28) ahead of the hard fork.
+* v2.0.0 beta binaries were released for [node](https://github.com/mimblewimble/grin/releases/tag/v2.0.0-beta.1) and [wallet](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.0.0-beta.1).
+* A [hard fork practice round](https://www.grin-forum.org/t/join-us-to-test-grin-hard-fork/5281) was conducted successfully on a private testnet.
+* Igno has [taken some leave](https://www.grin-forum.org/t/on-ignos-absence/5301) for an indefinite period.
+* In the [last governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190618-meeting-governance.md), we covered bug bounties, @hashmap was added as contact person in our security vulnerability disclosure process, and discussed the new governance process proposal. 
+* On the back of that, we begun [iterating on an RFC process](https://github.com/mimblewimble/grin-rfcs), improvements welcomed as PRs directly to the repo.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jun 17 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
