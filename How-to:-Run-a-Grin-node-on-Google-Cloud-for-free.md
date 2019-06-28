@@ -4,8 +4,8 @@
 - [Provisioning an instance](#provisioning-an-instance)
 - [Building](#building)
 - [Syncing a floonet (testnet) Grin node](#syncing-a-floonet-testnet-grin-node)
-- [Receiving some floonet grins](#receiving-some-floonet-grins)
 - [Syncing a mainnet Grin node](#syncing-a-mainnet-grin-node)
+- [Connection to Google Grin node from local wallet](#connecting-to-google-grin-node-from-local-wallet)
 - [Future work](#future-work)
 ------
 
@@ -85,64 +85,57 @@ The node should automatically connect to peers and begin syncing. This might als
 
 Once completed, the node should be at the same block height as https://floonet.grinscan.net/. We can now detach from the tmux session running the node by pressing `ctrl+b`, then `d`. This will allow us to continue interfacing with the gcloud instance command line, with the node running in the background. If you want to check in on the node at a later time, you can attach back into it's tmux session with `tmux a -t floo`
 
-## Receiving some floonet grins
-Have a fully synced node up and running? Congrats, you're a Grin user! Time to receive some grins.
-
-On your physical machine, open a [Cloud Shell](https://cloud.google.com/shell/) console window, and set up a firewall rule to allow ingress tcp connections on port 13415 to `grin-node1` so you can receive communication from other grin wallets:
-```
-gcloud compute firewall-rules create floo-wallet-port --direction=INGRESS --action=ALLOW --rules=tcp:13415 --target-tags=grin-node
-```
-Also obtain the internal and external IPs of your instance and write them down:
-```
-gcloud compute instances list
-```
-
-Now ssh back into `grin-node1`. Initialize a wallet configuration, then edit `grin-wallet.toml` to set `api_listen_interface = "INTERNAL_IP"` where `INTERNAL_IP` is the internal IP assigned to your instance by Google, which you obtained in the previous step.
-```
-cd ~/grin/target/release
-./grin --floonet wallet init
-cd ~/.grin/floo/
-nano grin-wallet.toml
-```
-
-Edit, save, and exit `grin-wallet.toml`, and then launch a grin wallet listener in a new tmux session:
-```
-cd ~/grin/target/release
-tmux new -s floo-wl
-./grin --floonet wallet listen
-```
-
-Detach from the wallet listener, and you're now ready to receive floonet grins. Try asking the GrinGod faucet for some. In a new terminal window on `grin-node1` whilst your node and wallet listener are still running:
-```
-curl gringod.info
-```
-To check on the balance of your wallet, run:
-```
-./grin --floonet wallet info
-```
-And to view the transaction log:
-```
-./grin --floonet wallet txs
-```
-Now you can receive floonet grins from any other wallet on the network, simply give them your `http://EXTERNAL_IP:13415` where EXTERNAL_IP is the external IP assigned to your instance by Google, which you obtained at the beginning of this section.
-
-_Note: Your external IP is [ephemeral](https://cloud.google.com/compute/docs/ip-addresses/#ephemeraladdress) by default, so the moment you shut down or delete your instance, it will be released and you may not get the same assigned to you the next time you take an instance live. You can optionally choose to [assign a static IP](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address) if you want to avoid, but that's beyond the scope of this document._
-
 # Syncing a mainnet Grin node
-To sync and use a mainnet grin node and wallet, perform the above steps with the following modifications:
+To sync and use a mainnet grin node, perform the above steps with the following modifications:
 - omit the `--floonet` flag when running `./grin`
 - substitute `floo` with `main` when navigating directories and managing tmux sessions
-- create a different firewall rule for the mainnet wallet port:
-```
-gcloud compute firewall-rules create main-wallet-port --direction=INGRESS --action=ALLOW --rules=tcp:3415 --target-tags=grin-node
-```
 - open up your node's p2p port so it can receive inbound connections
 ```
 gcloud compute firewall-rules create main-p2p-port --direction=INGRESS --action=ALLOW --rules=tcp:3414 --target-tags=grin-node
 ```
 
+# Connecting to Google Grin node from local wallet
+This will allow you to use your wallet quickly and easily without the need to wait for your local node to sync! 
+Follow instructions for setting up a Grin node as above. Once built and synched continue below.
+
+To enable external api calls to your Grin node, edit your `~/.grin/main/grin-server.toml` configuration file on your Google instance:
+- set api_http_addr to `0.0.0.0:3413` and host to `0.0.0.0`:
+```
+api_http_addr = "0.0.0.0:3413"
+```
+```
+host = "0.0.0.0"
+```
+- open up your node's api port so it can receive inbound connections
+```
+gcloud compute firewall-rules create main-api-port --direction=INGRESS --action=ALLOW --rules=tcp:3413 --target-tags=grin-node
+```
+- your `~/.grin/main/grin-server.toml` file on your Google instance will have an api_secret_path field (ex: `~/.grin/main/.api_secret` unless changed.) Copy the value in the file and save this for later as you will need to provide this to your local wallet.
+- on your local machine, create a new file for storing the api secret from the previous step (ex: `~/.grin/main/.remote_api_secret`, but can be any location). Save file with key value copied in previous step.
+- now update your local wallet configuration file: set node_api_secret_path to the path of the file created in the previous step (ex: `~/.grin/main/.remote_api_secret`) and update check_node_api_http_addr with IP address of your Google instance:
+```
+api_secret_path = "~/.grin/main/.remote_api_secret"
+```
+```
+check_node_api_http_addr = "http://{YourGoogleCloudIP}:3413"
+```
+- Restart your node to update configuration changes. Once started, you can run wallet commands which will use your new external node. No need to start your local node and wait for synchronization on each start!
+```
+./grin-wallet info
+Password:
+
+____ Wallet Summary Info - Account 'default' as of height 235438 ____
+
+ Confirmed Total                  | 0.000000000
+ Awaiting Confirmation (< 10)     | 0.000000000
+ Awaiting Finalization            | 0.000000000
+ Locked by previous transaction   | 0.000000000
+ -------------------------------- | -------------
+ Currently Spendable              | 0.000000000
+
+Command 'info' completed successfully
+```
 
 # Future work
 * Updating your node
-* Mining from your local set up to your Google Cloud node wallet
 * Connecting to [Grin-Pool](https://github.com/grin-pool/grin-pool)
