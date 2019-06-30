@@ -6,11 +6,24 @@ RECENT CHANGES:
 - [General Information](#general-information)
 - [Wallet Query via API](#wallet-query-apis)
     - [Wallet Summary Query](#wallet-summary-query)
-    - [Transaction Query](#transactions-query)
-    - [Outputs Query](#outputs-query)
-- [Wallet Sending via API](#wallet-sending-via-api)
-    - [HTTP/s](#https-method)
-    - [File](#file-method)
+    - [`retrieve_txs`](#transaction-query)
+      - [Transactions Query](#transactions-query)
+      - [Single Transaction Query](#single-transaction-query)
+    - [`retrieve_outputs`](#outputs-query)
+      - [UTXOs Query](#utxos-query)
+      - [Query All Outputs](#query-all-outputs)
+      - [Query Outputs of a Single Transaction](#query-outputs-of-a-single-transaction)
+- [Wallet Sending](#wallet-sending-via-api)
+    - [Send by HTTP/s](#https-method)
+    - [Send by File](#file-method)
+      - [`init_send_tx`](#1st-step)
+      - [`tx_lock_outputs`](#2nd-step)
+      - [`receive_tx`](#3rd-step)
+        - [`verify_slate_messages`](#verify-slate-messages)
+        - [`receive_tx`](#receive-tx)
+      - [`finalize_tx`](#4th-step)
+      - [`post_tx`](#the-last-step)
+- [Cancel a Transaction](#cancel-a-transaction)
 
 # General Information
 
@@ -185,7 +198,9 @@ An example output:
 ```
 
 
-## Transactions Query
+## Transaction Query
+
+### Transactions Query
 
 We can use `retrieve_txs` API for transactions query.
 
@@ -317,6 +332,8 @@ $ curl -0 -XPOST -u grin:`cat ~/.grin/floo/.api_secret` --data '{ "jsonrpc": "2.
 1. The `tx_slate_id` here is the `Shared Transaction Id` for wallet, it's a local generated random UUID, and this UUID is not stored in the blockchain (please don't mix it with Bitcoin/Ethereum TxId concept).
 2. When using wallet API for payment, it's important to cache this UUID, so as to query the transaction status with this UUID, for example using it here.
 
+### Single Transaction Query
+
 Let's take another example here for a single transaction query, with its `tx_slate_id`:
 
 ```Bash
@@ -376,8 +393,9 @@ $ curl -0 -XPOST -u grin:`cat ~/.grin/floo/.api_secret` --data '{ "jsonrpc": "2.
 
 </P></details>
 
+## Outputs Query
 
-## Unspent Outputs (UTXOs) Query
+### UTXOs Query
 
 We can use `retrieve_outputs` API for outputs query.
 
@@ -443,7 +461,7 @@ In this example, we query the all UTXOs.
 </P></details>
 
 
-## Query All Outputs
+### Query All Outputs
 
 We can query all outputs (spent included) with same API, but remember, only those spent outputs stored in THIS wallet instance included. MimbleWimble / Grin doesn't always keep the spent outputs on chain (thanks to the cut-through feature).
 
@@ -545,7 +563,7 @@ part of the query result:
 </P></details>
 
 
-## Query Outputs of a Single Transaction
+### Query Outputs of a Single Transaction
 
 We can query all outputs in a one single transaction, but only transaction `Input/s` and `Change Output/s`.
 
@@ -828,7 +846,7 @@ Then the payee need upload this `slate.init.json.response` file to the payer.
 
 In case the receiver (payee) is also using the owner API, the following will introduce the API usage to do the same thing.
 
-#### `verify_slate_messages` API
+#### Verify Slate Messages
 
 Firstly, as an optional step, the receiver can call a `verify_slate_messages` API to verify the slate message signature (if have):
 
@@ -849,7 +867,7 @@ The wallet log and the returned result of above call looks like:
 }
 ```
 
-#### `receive_tx` API
+#### Receive Tx
 
 And then, the receiver can call the `receive_tx` API:
 
@@ -1046,7 +1064,7 @@ The return of above example:
 
 </P></details>
 
-### The last Step: `post_tx`
+### The last Step
 The sender need call the `post_tx` API with the `finalize_tx` API outputs from above step.
 
 Suppose we save the final slate as a file `slate.final.json`, then, let's still use `curl` to simulate this API call:
@@ -1066,3 +1084,19 @@ The example output of above call:
 }
 ```
 
+# Cancel a Transaction
+
+When a transaction is not posted yet, we can cancel it via `cancel_tx` API.
+
+For example, with the known transaction `slate id`, we can call it with:
+```Bash
+$ curl -0 -XPOST -u grin:`cat ~/.grin/floo/.api_secret` --data '{ "jsonrpc": "2.0", "method": "cancel_tx", "params": [null, "8ca6ffeb-3210-41db-86d8-ea206acf3263"], "id": 1}' http://127.0.0.1:13420/v2/owner
+
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "Ok": null
+  }
+}
+```
