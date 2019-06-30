@@ -6,7 +6,8 @@
     - [[How to mine Grin|How-to-mine-Grin]]
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
-    - [[Wallet API Guide|Wallet-API-Guide]]
+    - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
+    - [[Wallet REST API Guide|Wallet-API-Guide]]
     - [Building Grin](https://github.com/mimblewimble/grin/blob/master/doc/build.md)
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
