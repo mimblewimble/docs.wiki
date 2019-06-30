@@ -152,6 +152,8 @@ file_log_level = "Info"
 
 # Wallet Query APIs
 
+**Note**:  ***For easiness of demo these APIs usage, I use `curl` to simulate JSON-RPC API calls, for all the following demo examples.***
+
 ## Wallet Summary Query
 
 To get the same info as the `grin-wallet --floonet info` command, we can use `retrieve_summary_info` API.
