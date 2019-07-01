@@ -6,9 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jul 01 2019
+# Jul 08 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
 
+# Jul 01 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [10 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-24..2019-06-30+) | [4 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-06-24..2019-06-30+) | 6 unique contributors
+* [2.0.0 binaries for node and wallet have just been released](https://www.grin-forum.org/t/grin-v2-0-0-node-wallet-released). These are the only versions that will be working past the hard fork in mid-July. Update ASAP and give it a go.
+* [Last week's dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190625-meeting-development.md) decided in favour of halting proof-of-work phaseouts and to define an 18 month moratorium on changes to the ASIC targeted proof of work. 
+* [WIP pull request](https://github.com/mimblewimble/grin/pull/2932) by @chisa0a to add initial I2P support, see the [Grin over I2P user guide](https://github.com/mimblewimble/docs/wiki/Grin-over-I2P-User-Guide) for instructions.
+* @yeastplume [commented on the recent transaction building difficulties](https://www.grin-forum.org/t/addressing-recent-transaction-difficulties/5339) we've seen as part of the upgrade to 1.1.0.
+* @yeastplume also shared [thoughts on the proposed RFC process](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/29) and some of the first attempts to use the process.
+* Speaking of which, there's been a lot of activity in the [RFC repo](https://github.com/mimblewimble/grin-rfcs) where we try to hash out the details of how RFCs and sub-teams will work. Feel free to participate.
+* [Teaser](https://twitter.com/ironbellywallet/status/1145040935966973952?s=12) for Ironbelly mobile wallet coming to Android soon.
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jun 24 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
