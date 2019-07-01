@@ -3,6 +3,27 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年6月23日）第54期
+### 新闻
+* Grin创始人[Ignotus Peverell](https://www.grin-forum.org/t/on-ignos-absence/5301)由于个人原因，暂别Grin。
+* 2）Twitter用户@ArminVanBitcoin就本周的热门话题Libra发表了令人深思的观点：
+Libra是全新的Grin？今天它议论蜂起，明日便无人问津。
+![](https://twitter.com/arminvanbitcoin/status/1141174388378800128)
+### 开发
+* 在grin代码库中，有126个待解决问题。在grin-wallet代码库中，有44个待解决问题。
+* grin代码库合并1个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有3名贡献者。
+* 用于[节点](https://github.com/mimblewimble/grin/releases/tag/v2.0.0-beta.1)和[钱包](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.0.0-beta.1)的v2.0.0 beta二进制文件已发布。
+* 测试网硬分叉成功完成。
+* @yeastplume发布每周更新。
+### 治理
+* 在上次治理会议中，我们讨论了漏洞赏金计划，@hashmap将作为安全漏洞披露程序的联系人。
+* 此外，我们开始迭代[RFC流程](https://github.com/mimblewimble/grin-rfcs)，将直接把改进意见提交到新创建的资源库中。
+* 讨论[推迟C32算法的弃用时间](https://www.grin-forum.org/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)的提案上周被搁置了，将在周二的开发会议上讨论。邀请利益相关者和其他相关方参与。
+### 生态
+* Grin++的开发人员DavidBurkett，正在为一个安全审计筹集资金。
+* [GrinJoin](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296)也是DavidBurkett提出的，这是一个聚合交易的服务。
+* [Grinbox](https://www.grin-forum.org/t/grinbox-deserves-more-love-it-makes-transactions-so-much-easier/5243)获社区好评。
+***
 ## （2019年6月17日）第53期
 ### 治理
 * 上周的重大新闻是，有人提议对[Grin的治理模式](https://www.grin-forum.org/t/proposal-grin-governance-iteration/5191)进行迭代。这是一个涉及的内容十分广泛的提案，它提出了一个RFC流程和新的子团队。我们将在周二的治理会议上进行讨论。
