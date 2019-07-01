@@ -6,9 +6,8 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ## （2019年6月23日）第54期
 ### 新闻
 * Grin创始人[Ignotus Peverell](https://www.grin-forum.org/t/on-ignos-absence/5301)由于个人原因，暂别Grin。
-* 2）Twitter用户@ArminVanBitcoin就本周的热门话题Libra发表了令人深思的观点：
-Libra是全新的Grin？今天它议论蜂起，明日便无人问津。
-![](https://twitter.com/arminvanbitcoin/status/1141174388378800128)
+* Twitter用户@ArminVanBitcoin就本周的热门话题Libra发表了令人深思的观点：
+[Libra是全新的Grin？今天它议论蜂起，明日便无人问津](https://twitter.com/arminvanbitcoin/status/1141174388378800128)。
 ### 开发
 * 在grin代码库中，有126个待解决问题。在grin-wallet代码库中，有44个待解决问题。
 * grin代码库合并1个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有3名贡献者。
