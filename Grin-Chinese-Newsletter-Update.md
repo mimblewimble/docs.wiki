@@ -3,6 +3,26 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年7月1日）第55期
+Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视频中出现了Grin的贴纸，引发了很多关于该公司未来可能上线Grin的猜测。对我来说，这只是他在选择笔记本的贴纸时很有品味，仅此而已。
+### 新闻
+* [Grin 2.0.0](https://www.grin-forum.org/t/grin-v2-0-0-node-wallet-released)已发布。请尽快升级节点和钱包的二进制文件，这是7月中旬的硬分叉之后唯一使用的版本。
+* Edward Snowden在[比特币会议](https://youtu.be/UDydB3z-6Y0)上简单地提了一下Grin（第26分钟开始）。
+* Bitcoin.com对[Ignotus和中本聪](https://news.bitcoin.com/satoshi-comparisons-surface-after-grin-founder-exits-in-similar-circumstances/)两个人的身份进行了比较。
+### 开发
+* 在grin代码库中，有130个待解决问题。在grin-wallet代码库中，有23个待解决问题。
+* grin代码库合并10个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有6名贡献者。
+* 上周的开发会议决定支持@tromp的提案，即停止C32算法的淘汰计划。
+* chisa0a提出了[WIP](https://github.com/mimblewimble/grin/pull/2932)改进请求，以添加I2P支持，点击[此处](https://github.com/mimblewimble/docs/wiki/Grin-over-I2P-User-Guide)查看I2P用户指南。
+* @yeastplum论述了最近[创建交易遇到困难](https://www.grin-forum.org/t/addressing-recent-transaction-difficulties/5339)的问题，我们将其归结于升级到1.1.0导致版本不兼容而产生的问题。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/29)。
+### 治理
+* 在[RFC资源库](https://github.com/mimblewimble/grin-rfcs)中有很多内容，我们试图弄清楚RFC和子团队工作的具体工作方式。欢迎加入我们：
+· [更新RFC流程](https://github.com/mimblewimble/grin-rfcs/pull/9)
+· [更新治理RFC](https://github.com/mimblewimble/grin-rfcs/pull/8)
+### 生态
+* 下一次的月度生态会议于7月2日，UTC时间17:00在Gitter的grin/Ecosystem频道举行。
+***
 ## （2019年6月23日）第54期
 ### 新闻
 * Grin创始人[Ignotus Peverell](https://www.grin-forum.org/t/on-ignos-absence/5301)由于个人原因，暂别Grin。
