@@ -6,8 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jul 08 2019
+# Jul 15 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Jul 08 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [5 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-01..2019-07-07+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-01..2019-07-07+) | 3 unique contributors
+* In the last [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190618-meeting-governance.md) we decided to move forward trialing the RFC and sub team proposals until the next meeting. We also discussed security audits and disclosure contact persons, and @j01tz was added as a point of contact.  
+* The last iteration of the RFC process can be found [here](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0001-rfc-process.md).
+* The [wallet development sub team](https://www.grin-forum.org/t/announcing-the-grin-wallet-subteam/5430) was announced by @yeastplume, join the bootstrapping process on Keybase.
+* The [node development sub team](https://www.grin-forum.org/t/announcing-the-grin-node-subteam/5466) was announced by @antiochp, join the bootstrapping process on Keybase.
+* @yeastplume has in addition [begun work on several wallet-related RFCs](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/30).
+* As we get ready for the hard fork, ecosystem developers have been busy adding compatibility for v2.0.0, including Niffler, Grinmint, Grin++, and wallet713.  
+* [The GRINOIRE is almost ready](https://twitter.com/tmgox/status/1146303051621445632?s=12), a 1200+ page cypherpunk anthology coffee-table book printed on bible paper, sold exclusively at TMGOX. Roughly 20 copies left, get your collectible and support Grin development. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jul 01 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
