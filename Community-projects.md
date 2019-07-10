@@ -71,26 +71,26 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [TheGrinPool](http://thegrinpool.com/) PPLNS 0.5% Fee, Auto-Conversion to BTC & ETH 
 
 # Nodes
-* [GrinPlusPlus](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows
-* [grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C# (Inactive)
-* [gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go (Inactive)
+* [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows & MacOS
+* ~~[grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C# (Inactive)~~
+* ~~[gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go (Inactive)~~
 
 # Wallets
 * [Wallet 713](https://github.com/vault713/wallet713) is a command line wallet that integrates with [Grinbox](https://grinbox.io/) and Keybase for easily sending transactions if you can't or don't want to expose your IP-address publicly. It also supports generating proofs that prove you sent a transaction or amount.
-* [Grin Purse](https://bitmesh.com/#/grinpurse) Grin Purse is the first GRIN GUI wallet that redefines GRIN's transfer method and uses a bitcoin-like address for transfer, just as simple as using a Bitcoin wallet.
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
-* [smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.
-* [Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.
-* [SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.
-* [Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin
 * [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
-* [Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet) Android Wallet. Currently open beta with support only for Floonet.
 * [Vite Grin Mobile Wallet](https://app.vite.net/?utm_source=grin) A open-sourced multi-crypto HD mobile wallet supporting GRIN! In addition to all native GRIN transactions (transaction file, HTTP address), Vite Grin Mobile Wallet supports a unique way of transferring through VITE address where the receiver is not required online at all. At the time being, Vite Grin Mobile Wallet iOS version is formally released while Android will come soon. Source code can be found at [here](https://github.com/vitelabs/vite-app-ios). Telegram support link [click me](https://t.me/vite_en)
+* [Grin++](https://grinplusplus.github.io), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Windows 7/8/10 & MacOS Mojave only, for now.
 
-
-There are more wallets being worked on, including native mobile apps. To check on the status, feel free to ask at the [design chat](https://gitter.im/grin_community/design)
+#### Obsolete
+* ~~[Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet) Android Wallet. Currently open beta with support only for Floonet.~~
+* ~~[Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin~~
+* ~~[Grin Purse](https://bitmesh.com/#/grinpurse) Grin Purse is the first GRIN GUI wallet that redefines GRIN's transfer method and uses a bitcoin-like address for transfer, just as simple as using a Bitcoin wallet.~~
+* ~~[SuperGrin](https://github.com/rheza/SuperGrin) is a GUI Grin wallet for Mac. Open Source.~~
+* ~~[smirk](https://github.com/IDEO-coLAB/smirk) is a user-friendly Grin wallet, built using Electron.~~
+* ~~[Superlinear](https://www.superlinear.io/) is a native Grin wallet for Mac, Windows, and Linux.~~
 
 # Other services
 * [Grinbox](https://grinbox.io), a transaction building service for Grin (for "offline" txs)
-* [Installation Script](https://github.com/jackrack/vault712) by JackRack (Inactive)
 * [Knockturn Allee](https://cycle42.com/knockturn) Grin payment processor which supports integration with existing e-commerce platforms in a few clicks 
+* ~~[Installation Script](https://github.com/jackrack/vault712) by JackRack (Inactive)~~
