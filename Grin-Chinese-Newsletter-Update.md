@@ -3,6 +3,24 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年7月9日）第56期
+### 新闻
+* [GRINOIRE](https://twitter.com/tmgox/status/1146303051621445632?s=12)现已开放购买，这是一本一共有1200多页的密码朋克选集，金色浮雕，用皮革装订，在TMGOX上独家销售。截至7月10日，还剩14本。
+### 治理
+* 在最近的治理会议上，我们决定在下一次会议之前，继续进行RFC和子团队的试验。我们还讨论了安全性审计和公开的联系人，并添加了@j01tz作为联系人。
+* 点击[此处](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0001-rfc-process.md)查看RFC流程的最新迭代版本。
+开发：
+* 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有27个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有3名贡献者。
+* @yeastplume公布了[钱包开发子团队](https://www.grin-forum.org/t/announcing-the-grin-wallet-subteam/5430)，请加入Keybase进行讨论。
+* @antiochp公布了[节点开发子团队](https://www.grin-forum.org/t/announcing-the-grin-node-subteam/5466)，请加入Keybase进行讨论。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/30)。
+### 生态系统：
+* Grin的钱包开发人员一直忙于准备兼容2.0.0硬分叉版本的钱包：
+· [Niffler](https://github.com/grinfans/Niffler/releases/tag/v0.4.0)
+· [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus/releases/tag/v0.6.1)
+· [wallet713](https://github.com/vault713/wallet713/releases/tag/v2.0.0-beta.1)
+***
 ## （2019年7月1日）第55期
 Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视频中出现了Grin的贴纸，引发了很多关于该公司未来可能上线Grin的猜测。对我来说，这只是他在选择笔记本的贴纸时很有品味，仅此而已。
 ### 新闻
