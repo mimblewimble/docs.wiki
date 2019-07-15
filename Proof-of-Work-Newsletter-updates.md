@@ -6,8 +6,23 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jul 15 2019
+# Jul 22 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+# Jul 15 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [5 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-08..2019-07-14+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-08..2019-07-14+) | 6 unique contributors
+* Hard fork is [imminent](https://www.coingecko.com/en/explain/grin_hard_fork)! If you have not yet upgraded to 2.0.0 node and wallet, you're advised to do so immediately to avoid interruption of usage.
+* Last week's [development meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190709-meeting-development.md) covered the creation of the wallet and node sub teams, an update on the work following our security audit work from @jo1tz, and planning for Grin v2.0.1 and v2.1.0.  
+* The [wallet development sub team](https://www.grin-forum.org/t/announcing-the-grin-wallet-subteam/5430) has been discussing how to self-organise, you can join the discussion in the Keybase team.
+* @antiochp [simplified handling of the txhashset zip](https://github.com/mimblewimble/grin/pull/2908).
+* @hashmap [had a CPU performance improvement merged](https://github.com/mimblewimble/grin/pull/2855) that uses blocking IO.
+* @yeastplume is working on a [wallet rework/refactoring and RFC](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/31).
+* @nijynot has been working on a [redesign of the grin website](https://www.grin-forum.org/t/grin-website-redesign/5533) and a new visual language for Grin. _(Daniel: And it's looking pretty sick imo!)_
+* For those using Grin Gold Miner, there's been some [hard fork information](https://www.grin-forum.org/t/gringoldminer-3-fork-info/5513) announced.
+* Alas, there's been a [new Grin fork announced](https://bitcointalk.org/index.php?topic=5163970). Or well, technically "Epic Cash" was announced, but not that it's a grin fork... ツ
+* More Grin info [here](https://grinnews.substack.com).
+
 
 # Jul 08 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
