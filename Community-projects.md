@@ -71,7 +71,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [TheGrinPool](http://thegrinpool.com/) PPLNS 0.5% Fee, Auto-Conversion to BTC & ETH 
 
 # Nodes
-* [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows & MacOS
+* [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows, MacOS & Linux
 * ~~[grin-dotnet](https://github.com/dandcg/grin-dotnet), Grin node implementation in C# (Inactive)~~
 * ~~[gringo](https://github.com/dblokhin/gringo), Grin node implementation in Go (Inactive)~~
 
@@ -80,7 +80,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Ironbelly](https://cycle42.com/ironbelly) iOS/Android wallet for Grin. Open sourced at [cyclefortytwo/ironbelly](https://github.com/cyclefortytwo/ironbelly)
 * [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
 * [Vite Grin Mobile Wallet](https://app.vite.net/?utm_source=grin) A open-sourced multi-crypto HD mobile wallet supporting GRIN! In addition to all native GRIN transactions (transaction file, HTTP address), Vite Grin Mobile Wallet supports a unique way of transferring through VITE address where the receiver is not required online at all. At the time being, Vite Grin Mobile Wallet iOS version is formally released while Android will come soon. Source code can be found at [here](https://github.com/vitelabs/vite-app-ios). Telegram support link [click me](https://t.me/vite_en)
-* [Grin++](https://grinplusplus.github.io), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Windows 7/8/10 & MacOS Mojave only, for now.
+* [Grin++](https://grinplusplus.github.io), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Supports Windows, MacOS, and Linux.
 
 #### Obsolete
 * ~~[Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet) Android Wallet. Currently open beta with support only for Floonet.~~
