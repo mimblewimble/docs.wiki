@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年7月15日）第57期
+### 新闻
+* Grin硬分叉即将到来，点击[此处](https://www.coingecko.com/en/explain/grin_hard_fork)获取CoinGecko的工作人员为Grin提供的倒计时器。2.0.0版本与之前的版本不兼容，将有大量的修复和改进，并为将来的升级提供了更稳定的基础。如果你还没有将节点或钱包升级到v2.0.0，请尽快升级。
+* 今日，Grin团队在伦敦举行第四次[见面会](https://www.meetup.com/grinlondon/events/261345626/)，@yeastplume、@jaspervdm以及86名Grin爱好者参加了本次活动。
+* @nijynot目前在负责Grin网站的[翻新](https://www.grin-forum.org/t/grin-website-redesign/5533)工作，以及新的视觉语言。
+* 如果本次计划中的硬叉对你来说还不够，还有另一个Grin fork / Grin clone项目发布了。它叫做Epic Cash，它实际上fork了Grin的代码库。
+### 开发
+* 在grin代码库中，有113个待解决问题。在grin-wallet代码库中，有29个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有6名贡献者。
+* 上周的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190709-meeting-development.md)讨论了钱包和节点子团队的创建、@jo1tz安全审计工作之后的工作更新以及Grin v2.0.1和v2.1.0的计划。
+* @antiochp简化了[txhashset zip](https://github.com/mimblewimble/grin/pull/2908)。
+* @hashmap使用blocking IO，添加了[CPU性能提升](https://github.com/mimblewimble/grin/pull/2855)的功能。
+* @yeastplume正在研究钱包重做/重构和RFC，请阅读他的[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/31)。
+### 治理
+* 钱包开发子团队在进行如何自治的讨论，你可以加入Keybase与他们进行讨论。
+### 生态
+* 使用Grin Gold Miner的用户，请阅读他们发布的[硬分叉通知](https://www.grin-forum.org/t/gringoldminer-3-fork-info/5513)公告。
+* Vite钱包已经做好了2.0.0的分叉准备。
+***
 ## （2019年7月9日）第56期
 ### 新闻
 * [GRINOIRE](https://twitter.com/tmgox/status/1146303051621445632?s=12)现已开放购买，这是一本一共有1200多页的密码朋克选集，金色浮雕，用皮革装订，在TMGOX上独家销售。截至7月10日，还剩14本。
