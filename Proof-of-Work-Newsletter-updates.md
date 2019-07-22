@@ -6,8 +6,21 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
-# Jul 22 2019
+# Jul 29 2019
 ![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+
+
+# Jul 22 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [3 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-15..2019-07-21+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-07-15..2019-07-21+) | 4 unique contributors
+* Grin hard forked to v2.0.0 [unremarkably](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/32), which was in other words a great success.
+* Last week's [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190716-meeting-governance.md) adopted the RFC process, the sub-teams proposal, and had updates on website redesign and security audit.
+* [Slides from last week's London Meetup](https://github.com/mimblewimble/grin-pm/blob/master/presentations/meetups/20190716-GrinLondon-Meetup4-Lehnberg.pdf) are up, covering a general update of Grin, six months after mainnet launch, and the new governance process.
+* David Vorick announced that Obelisk [has cancelled their GRN1 ASIC miner](https://www.grin-forum.org/t/grn1-cancellation-announcement/5624). 
+* @nijynot announced the first release of his [Wimble wallet](https://github.com/nijynot/wimble) for Grin.
+* Grin was on [Token Talks podcast](https://podcasts.apple.com/us/podcast/grin-global-digital-cash/id1362129613?i=1000444595544).
+* First Grin [iOS <-> Android transaction](https://twitter.com/i1skn/status/1152986124937302016?s=12) using the Ironbelly wallet. 
+* More Grin info [here](https://grinnews.substack.com).
 
 # Jul 15 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
