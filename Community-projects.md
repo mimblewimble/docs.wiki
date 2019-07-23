@@ -3,6 +3,7 @@
 
 # Exchanges
 ## Support deposit, withdraw, and trading
+* [Hotbit](https://hotbit.io)
 * [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
 * [BHex](https://www.bhex.com)
 * [ChainRift](https://www.chainrift.com/)
