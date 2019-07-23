@@ -40,7 +40,6 @@
 * [bminer](https://www.bminer.me/) Added Grin support in 12.0.1. Use latest version.
 * [ePIC Boost Miner](https://github.com/EPICBOOST/ePIC-Boost-Miner), designed to give the best performance on Sapphire’s RX 570 16GB Graphics Card
 * [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
-* [GrinPro Miner](https://grinpro.io) (Windows & Linux)
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
 * [MinerBabe](https://www.minerbabe.com/)
 
