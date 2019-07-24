@@ -5,6 +5,30 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ***
 ## （2019年7月15日）第57期
 ### 新闻
+* 在区块高度为262,080的地方，Grin成功完成了首次硬分叉。
+* 硬分叉的前一天，也就是7月16日，是Grin主网上线半年的纪念日。我（Lehnberg）在上周的伦敦见面会中总结了过去所取得的成绩（点击此处查看幻灯片），我在里面还介绍了最近治理模式的更改和RFC流程。
+* Token Talks播放了我在几个月前介绍Grin的访谈；
+* Paradigm Daily（不要和Paradigm.xyz混淆了）在Telegram发布了Grin双周更新；
+* David Vorick（Sia兼方尖碑创始人）宣布了[方尖碑取消GRN1 ASIC矿机](https://www.grin-forum.org/t/grn1-cancellation-announcement/5624)的消息。
+* 与行业的其他项目相比，Grin的github活跃度似乎非常健康。
+### 开发
+* 在grin代码库中，有114个待解决问题。在grin-wallet代码库中，有32个待解决问题。
+* grin代码库合并3个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有4名贡献者。
+* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/32)。
+### 治理
+* 上周的治理会议通过了RFC流程和子团队的提案，并对网站翻新和安全审计进行了更新；
+* 已通过的RFC：
+· [RFC-0001：RFC流程](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0001-rfc-process.md)（核心团队）
+· [RFC-0002：Grin治理](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0002-grin-governance.md)（核心团队）
+* 提出的RFC：
+· [安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
+· [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发）
+### 生态
+* @i1skn使用Ironbelly钱包，完成了将Grin代币从安卓钱包转到iOS钱包的操作；
+* @nijynot发布了Wimble（Grin钱包）的第一个版本。
+***
+## （2019年7月15日）第57期
+### 新闻
 * Grin硬分叉即将到来，点击[此处](https://www.coingecko.com/en/explain/grin_hard_fork)获取CoinGecko的工作人员为Grin提供的倒计时器。2.0.0版本与之前的版本不兼容，将有大量的修复和改进，并为将来的升级提供了更稳定的基础。如果你还没有将节点或钱包升级到v2.0.0，请尽快升级。
 * 今日，Grin团队在伦敦举行第四次[见面会](https://www.meetup.com/grinlondon/events/261345626/)，@yeastplume、@jaspervdm以及86名Grin爱好者参加了本次活动。
 * @nijynot目前在负责Grin网站的[翻新](https://www.grin-forum.org/t/grin-website-redesign/5533)工作，以及新的视觉语言。
