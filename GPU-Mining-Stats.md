@@ -26,7 +26,7 @@ Table for all to contribute their mining stats as they become available.
 | P106-100 | 8 | floo | grin-miner 0.5.1 | 15.16 | 822 | nvidia-smi | | |
 |1070ti | 1 | floo | grin-gold-miner 2.2 | 3.4 | 140 | total rig power/6, from wall | | |
 | GTX 1080 | 1 | floo | grin-miner 0.5.2 | 3.0 | 164 | nvidia-smi | | |
-| RX 570 8GB | 1 | floo | grin-miner 0.5.3 | 1.42 | n/a | | | |
+| RX 570 8GB | 1 | Mainnet | GrinGoldMiner | 1.92 | n/a | | | |
 | RX 580 8GB | 1 | floo | grin-miner 0.5.3 | 1.52 | n/a | | | |
 | RX 580 8GB | 1 | Mainnet | GrinGoldMiner 2.8 | 1.52 | 105 | wall | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
 | RX 580 8GB | 1 | Mainnet | GrinPro 1.1 | 1.99 | | | 1250/2100 @ 850mv | i7 2700k, 16GB, Win 10, Adrenaline 18.12.x |
