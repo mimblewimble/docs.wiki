@@ -7,7 +7,9 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 # Jul 29 2019
-![status-draft](https://img.shields.io/badge/status-draft%20mode-yellow.svg)
+![status-cancelled](https://img.shields.io/badge/status-cancelled-red.svg)
+
+`@lehnberg:` Given that there's been no proof of work newsletters published since [Jun 27](https://proofofwork.news/p/proof-of-work-72), I'm now putting these updates **on hold until further notice**. Those interested in news about Grin should subscribe to the [dedicated weekly newsletter](https://grinnews.substack.com).  
 
 
 # Jul 22 2019
