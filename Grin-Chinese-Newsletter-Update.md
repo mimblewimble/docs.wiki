@@ -3,6 +3,28 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年7月30日）第58期
+### 新闻
+* 人权基金会（Human Rights Foundation）在研究匿名币的一篇[文章](https://medium.com/human-rights-foundation-hrf/privacy-and-cryptocurrency-part-iii-should-you-use-a-privacy-coin-22dc71732a2f)中对Grin进行了专门的介绍。
+* [微软研究院认定Rust语言是安全的系统程序设计](https://msrc-blog.microsoft.com/2019/07/22/why-rust-for-safe-systems-programming/)。他们发现，如果出现问题的软件是用Rust编写的，那么70%的属于CVE（通用漏洞披露）的安全问题“很可能已经被消除了”。
+* @hashmap在首尔举行的[BUIDL Asia 2019](http://m.mk.co.kr/news/economy/2019/553984/#mkmain)会议上发表了讲话，此前他参加了在首尔举办的[Grin见面会](https://www.meetup.com/Grin-Seoul/events/262377214/)。
+### 开发
+* 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有36个待解决问题。
+* grin代码库合并14个改进代码请求，共有8名贡献者。
+* [上周的开发人员会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190723-meeting-development.md)对硬叉进行了回顾，并决定了版本规划和分支模型的的发展方向。
+* 感谢e-max / Cycle42编写的Grin [P2P网络数据统计](http://grin-map.cycle42.com/)。
+### RFC
+* 提出的RFC：
+· [安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
+· [多个命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发子团队）
+* 处于最终评议阶段的RFC：
+· [完整的钱包周期](https://github.com/mimblewimble/grin-rfcs/pull/18)（钱包开发子团队）
+* 被关闭的RFC：
+· [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发子团队）
+生态
+* [Niffler钱包0.4.2版本](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/87)发布，现支持本地全节点；
+* [Grin Fast](https://www.grin-forum.org/t/grin-fast-send-grins-to-phone-email-keybase-etc-etc/5685)：可以通过sms、电子邮件、keybase来收发Grin的工具。
+*** 
 ## （2019年7月15日）第57期
 ### 新闻
 * 在区块高度为262,080的地方，Grin成功完成了首次硬分叉。
