@@ -21,7 +21,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 · [完整的钱包周期](https://github.com/mimblewimble/grin-rfcs/pull/18)（钱包开发子团队）
 * 被关闭的RFC：
 · [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发子团队）
-生态
+### 生态
 * [Niffler钱包0.4.2版本](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/87)发布，现支持本地全节点；
 * [Grin Fast](https://www.grin-forum.org/t/grin-fast-send-grins-to-phone-email-keybase-etc-etc/5685)：可以通过sms、电子邮件、keybase来收发Grin的工具。
 *** 
