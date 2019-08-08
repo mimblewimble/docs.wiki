@@ -3,7 +3,26 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
-## （2019年7月30日）第58期
+## （2019年8月36日）第60期
+### 新闻
+* 项目创始人Ignotus Peverell在[论坛](https://www.grin-forum.org/t/i-am-ignotus-in-dedication-to-ignotus-peverell/5676/18)上露了个面，告诉社区他依然还在。Igno提到了一幅[法国超现实主义油画](https://en.wikipedia.org/wiki/The_Treachery_of_Images)。
+* Grin被添加到[“Shitcoin Futures Index（垃圾币期货指数）”](https://www.coindesk.com/crypto-exchange-launches-shitcoin-futures-index-offering-new-way-to-short-alts)中，它似乎是将市值总供给（以美元计价）作为评判标准。似乎是合法的。
+* [Grin Talk](https://www.youtube.com/channel/UCy_NymkwTWsPMhHKdZcoOjg)，一个致力于Grin的YouTube频道。
+### 开发
+* 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有35个待解决问题。
+* grin代码库合并6个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有4名贡献者。
+* @yeastplume发布每周更新。
+### 治理
+* 上周的治理会议讨论了ETH和Grin的捐赠地址、Ledger开发、币安应用程序、安全更新和子团队。
+* Grin成立moderation team（中立团队），想要加入的成员请联系@lehnberg。
+### RFC
+* 提出的RFC：
+· [安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
+· [多个命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发子团队）
+* 处于最终评议阶段的RFC：
+· [完整的钱包周期](https://github.com/mimblewimble/grin-rfcs/pull/18)（钱包开发子团队）
+***
+## （2019年7月30日）第59期
 ### 新闻
 * 人权基金会（Human Rights Foundation）在研究匿名币的一篇[文章](https://medium.com/human-rights-foundation-hrf/privacy-and-cryptocurrency-part-iii-should-you-use-a-privacy-coin-22dc71732a2f)中对Grin进行了专门的介绍。
 * [微软研究院认定Rust语言是安全的系统程序设计](https://msrc-blog.microsoft.com/2019/07/22/why-rust-for-safe-systems-programming/)。他们发现，如果出现问题的软件是用Rust编写的，那么70%的属于CVE（通用漏洞披露）的安全问题“很可能已经被消除了”。
@@ -25,7 +44,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * [Niffler钱包0.4.2版本](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/87)发布，现支持本地全节点；
 * [Grin Fast](https://www.grin-forum.org/t/grin-fast-send-grins-to-phone-email-keybase-etc-etc/5685)：可以通过sms、电子邮件、keybase来收发Grin的工具。
 *** 
-## （2019年7月15日）第57期
+## （2019年7月15日）第58期
 ### 新闻
 * 在区块高度为262,080的地方，Grin成功完成了首次硬分叉。
 * 硬分叉的前一天，也就是7月16日，是Grin主网上线半年的纪念日。我（Lehnberg）在上周的伦敦见面会中总结了过去所取得的成绩（点击此处查看幻灯片），我在里面还介绍了最近治理模式的更改和RFC流程。
