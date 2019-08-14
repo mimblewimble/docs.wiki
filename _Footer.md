@@ -1,1 +1,1 @@
-To copy this wiki for offline access, do `git clone https://github.com/mimblewimble/docs.wiki`
+git clone https://github.com/mimblewimble/docs.wiki`
