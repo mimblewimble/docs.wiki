@@ -36,7 +36,7 @@
 * [GrinItalia](https://t.me/grinitalia) (Italian)
 * [GrinMining](https://t.me/GrinMining)
 * [GrinPool](https://t.me/grinpool), from grin-pool.org
-* [GrinFrance](https://telegram.me/GrinFrance) Telegram chat for french community 
+* [GrinFrance](https://telegram.me/GrinFrance) (French) 
 
 
 ## Facebook 
