@@ -3,7 +3,30 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
-## （2019年8月36日）第60期
+## （2019年8月27日）第61期
+### 新闻
+* Ironbelly钱包在[iOS商店](https://ironbelly.app/2019/08/25/appstore-release.html)发布。
+* DavidBurkett（Grin++开发人员）正在[帮助莱特币设计Mimblewimble扩展区块](https://medium.com/@davidburkett38/not-leaving-grin-94e78a481fa2)。
+### 开发
+* 在grin代码库中，有116个待解决问题。在grin-wallet代码库中，有34个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有4名贡献者。
+* 上次的开发会议讨论了2.1.0和3.0.0的计划，并回顾了安全和钱包RFC的相关问题。
+* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/36)。
+### 治理
+* Grin2019年第二季度财务透明报告公布；
+* 上次的开发会议讨论了网站重设、yeastplume提交的资金申请和安全审计更新。
+* yeastplume提交了[资金申请](https://www.grin-forum.org/t/request-for-funding-yeastplume/5944)，将在下一次的治理会议中讨论。
+### RFC
+* 草案
+· [Relative Kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发子团队）
+* 开放的RFC
+· 多重命名钱包（钱包开发子团队）
+· [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（ 节点开发子团队）
+* 已通过的RFC
+· [#0003安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
+· [#0004全钱包周期](https://github.com/mimblewimble/grin-rfcs/pull/18)（钱包开发子团队）
+***
+## （2019年8月6日）第60期
 ### 新闻
 * 项目创始人Ignotus Peverell在[论坛](https://www.grin-forum.org/t/i-am-ignotus-in-dedication-to-ignotus-peverell/5676/18)上露了个面，告诉社区他依然还在。Igno提到了一幅[法国超现实主义油画](https://en.wikipedia.org/wiki/The_Treachery_of_Images)。
 * Grin被添加到[“Shitcoin Futures Index（垃圾币期货指数）”](https://www.coindesk.com/crypto-exchange-launches-shitcoin-futures-index-offering-new-way-to-short-alts)中，它似乎是将市值总供给（以美元计价）作为评判标准。似乎是合法的。
