@@ -1,1 +1,1 @@
-git clone https://github.com/mimblewimble/docs.wiki`
+git clone https://github.com/mimblewimble/docs.wiki
