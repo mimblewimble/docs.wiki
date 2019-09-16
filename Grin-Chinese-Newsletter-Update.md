@@ -16,11 +16,11 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/38)。
 ### RFC
 * 草案：
-· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
 * 开放的RFC：
-· [通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
 * 进入最终评议期的RFC：
-· [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
+[Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
 ***
 ## （2019年9月2日）第62期
 ### 新闻
@@ -36,9 +36,9 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * 上次的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190827-meeting-governance.md)通过了yeastplume的工资申请，并讨论了资金管理。
 ### RFC
 * 草案：
-· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
 * 进入最终评议期的RFC：
-· [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
+[Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
 ### 生态
 * [Binance X正式发布](https://www.binance.com/en/blog/372982400902205440/Introducing-Binance-X)，支持开源开发人员和项目。Ironbelly、Knockturn Allee、wallet 713、Grinbox和Grin Swap都是值得骄傲的伙伴。
 ***
