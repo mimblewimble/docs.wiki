@@ -3,6 +3,29 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年9月2日）第62期
+### 新闻
+* 币安学术对Mimblewimble做了一个很好的[介绍](https://www.binance.vision/blockchain/what-is-mimblewimble)。
+* Cryptonomist对Grin发布财报的新闻做了一次[播报](https://en.cryptonomist.ch/2019/08/26/grin-financial-report-project/)。
+* 9月2日，Lehnberg在伦敦Coinscrummer发表[关于Grin的演讲](https://www.coinscrum.com/event/coinscrum-presents-grin-daniel-lehnberg/)。
+### 开发
+* 在grin代码库中，有118个待解决问题。在grin-wallet代码库中，有34个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有4名贡献者。
+* 开发会议确定[v2.1.0的发布日期](https://github.com/mimblewimble/grin-pm/issues/179)。
+* 2.1.0的开发进程已被加入Github的里程碑中。
+### 治理
+* 上次的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190827-meeting-governance.md)通过了yeastplume的工资申请，并讨论了资金管理。
+### RFC
+* 草案：
+· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）
+· [通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）
+· [通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+· [多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 进入最终评议期的RFC：
+· [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
+### 生态
+* [Binance X正式发布](https://www.binance.com/en/blog/372982400902205440/Introducing-Binance-X)，支持开源开发人员和项目。Ironbelly、Knockturn Allee、wallet 713、Grinbox和Grin Swap都是值得骄傲的伙伴。
+***
 ## （2019年8月27日）第61期
 ### 新闻
 * Ironbelly钱包在[iOS商店](https://ironbelly.app/2019/08/25/appstore-release.html)发布。
