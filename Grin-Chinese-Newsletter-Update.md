@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年9月9日）第63期
+### 新闻
+* 点击此处查看[Grin v3.0.0硬分叉](https://www.grin-forum.org/t/grin-v3-0-0-upgrade-jan-2020/6036)的初步信息。
+* 点击此处查看hashmap在Web 3峰会上发表的[关于Grin的演讲](https://youtu.be/kB7RLFt2CY0)。
+* kargakis将在[布拉格的黑客大会](https://opt-out.hcpp.cz/)中发表关于Grin的演讲。
+* 芯动矿机发布了关于[Grin矿机](https://www.grin-forum.org/t/update-from-innosilicon-regarding-grin-asics/6002)的信息。
+### 开发
+* 在grin代码库中，有99个待解决问题。在grin-wallet代码库中，有36个待解决问题。
+* grin代码库合并7个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有5名贡献者。
+* 上次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190903-meeting-development.md)确定了v2.1.0的发布日期，讨论了审计报告的进展和RFC。
+* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/38)。
+### RFC
+* 草案：
+· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+· [通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+* 进入最终评议期的RFC：
+· [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
+***
 ## （2019年9月2日）第62期
 ### 新闻
 * 币安学术对Mimblewimble做了一个很好的[介绍](https://www.binance.vision/blockchain/what-is-mimblewimble)。
@@ -17,10 +36,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * 上次的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190827-meeting-governance.md)通过了yeastplume的工资申请，并讨论了资金管理。
 ### RFC
 * 草案：
-· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）
-· [通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）
-· [通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
-· [多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+· [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
 * 进入最终评议期的RFC：
 · [Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
 ### 生态
