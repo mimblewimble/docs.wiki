@@ -6,6 +6,19 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+
+# Sep 23 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [5 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-16..2019-09-22+) | [0 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-16..2019-09-22+) | 3 unique contributors
+* In the [last dev meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190917-meeting-development.md) it was established that we're on track for v2.1.0 release for mid-october, audit findings have been fixed, security canaries were agreed and as a result, Igno was removed from the security contact list. The meeting also briefly discussed an RFC proposing to make tor hidden services the default tx building method.  
+* The [community sub-team was announced](https://www.grin-forum.org/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080), first objective on the agenda is to plan this year's grin conference, grincon1.
+* The [fundraising sub-team was announced](https://www.grin-forum.org/t/announcing-the-fundraising-subteam/6114) by community member @nass, which will work to raise funds to help safeguard the long term continuity of Grin development.
+* A [dedicated repo for security](https://www.grin-forum.org/t/announcing-the-grin-security-repo/6105) was created to keep track of keys, incidents, audits, canaries, and more.
+* As part of transaction building research, we're collating [research papers on mixnets and ACNs](https://github.com/lehnberg/mixnet-and-acn-research) in one place.
+* Since we last gave an update, Grin has been joined by a mysterious, always good vibes, abstract painter, @LovelyGrin. Their artwork is unlicensed and on display in [this repo](https://github.com/lovelygrin/artwork), with new work constantly being added. Check it out!
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
 # Jul 29 2019
 ![status-cancelled](https://img.shields.io/badge/status-cancelled-red.svg)
 
