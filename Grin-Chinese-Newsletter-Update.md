@@ -11,13 +11,12 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * 在grin代码库中，有98个待解决问题。在grin-wallet代码库中，有32个待解决问题。
 * grin代码库合并5个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有3名贡献者。
 * 下一个新版本[2.1.0](https://github.com/mimblewimble/grin-pm/issues/179)发布规划：
-· beta版预计发布日期：9月30日
-· 正式版预计发布日期：10月14日
+beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 上次的[开发会议纪要](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190917-meeting-development.md)：v2.1.0开发进入正轨，审计结果已确定，决定添加security canary，因此从安全联系人列表中移除Igno，讨论了处于开放阶段的RFC。
 * 团队正在整理关于[mixnet和ACN（Anonymous Communication Networks）](https://github.com/lehnberg/mixnet-and-acn-research)的研究论文。
 ### 治理
 * [筹款子团队](https://www.grin-forum.org/t/announcing-the-fundraising-subteam/6114)成立，由nass牵头为Grin的长期持续发展筹集资金。
-* grin-security资源库成立，用于追踪密钥、事件、审计、canary等信息。
+* [grin-security](https://www.grin-forum.org/t/announcing-the-grin-security-repo/6105)资源库成立，用于追踪密钥、事件、审计、canary等信息。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
@@ -30,7 +29,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ### 新闻
 * Ironbelly发布[安卓beta版](https://ironbelly.app/2019/09/14/android-release.html)。
 * [Grin社区子团队](https://www.grin-forum.org/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)建立，快加入该团队并帮助组织grincon1吧。
-* Gary宣布分叉grin代码，成立稳定币项目Gotts。为专注新项目，Gary将从Grin核心团队中辞职，但将继续为这个项目做出贡献。
+* Gary宣布[分叉grin代码](https://www.grin-forum.org/t/a-new-journey-with-mimblewimble/6058)，成立稳定币项目Gotts。为专注新项目，Gary将从Grin核心团队中辞职，但将继续为这个项目做出贡献。
 ### 开发
 * 在grin代码库中，有99个待解决问题。在grin-wallet代码库中，有31个待解决问题。
 * grin代码库合并9个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有5名贡献者。
