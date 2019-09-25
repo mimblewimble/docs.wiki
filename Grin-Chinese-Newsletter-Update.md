@@ -3,6 +3,29 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年9月23日）第65期
+### 新闻
+* 中国社区“古灵阁（Gringotts）”发起[“Grin全节点日”](https://mp.weixin.qq.com/s?__biz=MzAwMzk0NTQ3Mg==&mid=2247483754&idx=1&sn=b1c357c9fca4d5d0e856a64b5788ddd5&chksm=9b322405ac45ad13659ae5555fe50b47a2bb956f6ca6806852d912c50ba2630cfe81a13c532b&token=922184680&lang=zh_CN#rd)，鼓励更多用户在每个月的15号运行全节点，可以参与Grin的生态及成长。
+* 点击[此处](https://www.grin-forum.org/t/first-grin-asic-ads-in-conference/6125)查看阿瓦隆关于Grin G1 Asic矿机的一些宣传图片。
+### 开发
+* 在grin代码库中，有98个待解决问题。在grin-wallet代码库中，有32个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有3名贡献者。
+* 下一个新版本[2.1.0](https://github.com/mimblewimble/grin-pm/issues/179)发布规划：
+· beta版预计发布日期：9月30日
+· 正式版预计发布日期：10月14日
+* 上次的[开发会议纪要](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190917-meeting-development.md)：v2.1.0开发进入正轨，审计结果已确定，决定添加security canary，因此从安全联系人列表中移除Igno，讨论了处于开放阶段的RFC。
+* 团队正在整理关于[mixnet和ACN（Anonymous Communication Networks）](https://github.com/lehnberg/mixnet-and-acn-research)的研究论文。
+### 治理
+* [筹款子团队](https://www.grin-forum.org/t/announcing-the-fundraising-subteam/6114)成立，由nass牵头为Grin的长期持续发展筹集资金。
+* grin-security资源库成立，用于追踪密钥、事件、审计、canary等信息。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+* 进入最终评议期的RFC：
+[Variable size kernels](https://github.com/mimblewimble/grin-rfcs/pull/21)（钱包开发小组）
+***
 ## （2019年9月16日）第64期
 ### 新闻
 * Ironbelly发布[安卓beta版](https://ironbelly.app/2019/09/14/android-release.html)。
