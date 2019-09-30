@@ -7,6 +7,16 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 
+# Sep 30 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [8 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-23..2019-09-29+) | [4 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-23..2019-09-29+) | 3 unique contributors
+* In the last [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190924-meeting-governance.md), the site redesign work was reviewed, the process for how to publish the security audit findings was agreed on, and the proposal to hire a cryptographer was evaluated.
+* Yeastplume added [experimental support of TOR hidden services in grin-wallet](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/40).
+* [Node](https://github.com/mimblewimble/grin/milestone/14) and [Wallet](https://github.com/mimblewimble/grin-wallet/milestone/5) milestones for v2.1.0 were all completed and a beta1 was cut. Expect another beta version imminently, and everything is so far on track for a release in mid-October.
+* [Grin-tech.org domain has expired](https://www.grin-forum.org/t/grin-tech-org-domain-expiration/6153). Ignotus Peverell - if you're reading this, please get in touch with us or renew the domain. The community is working on mitigations, but we'd like to retain control of the domain if possible.  
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
 # Sep 23 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [5 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-16..2019-09-22+) | [0 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-09-16..2019-09-22+) | 3 unique contributors
