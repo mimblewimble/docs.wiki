@@ -13,7 +13,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * Grin [v2.1.0-beta3](https://www.grin-forum.org/t/grin-grin-wallet-2-1-0-beta-3-released/6174) was released.
 * In the last [development meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191001-meeting-development.md), planning and branching following v2.1.0 was covered, some discussion on the TOR proof of concept, and whether we should alway be storing the kernel excess.
 * We've provisionally redirected to a new project website, https://grin.mw until we regain control of the old grin-tech.org domain.
-* Daniel from Grin [appeared on the Zeroknowledge podcast](https://www.zeroknowledge.fm/97).
+* Daniel from Grin [appeared on the ZeroKnowledge podcast](https://www.zeroknowledge.fm/97).
 * Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
 * More Grin info [here](https://grinnews.substack.com).
 
