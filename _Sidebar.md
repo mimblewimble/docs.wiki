@@ -25,6 +25,7 @@
 
 **Development**
 - [Release planning](Release-planning)
+- [Roadmap](Roadmap)
 
 **Mining**
 - [[Miners|Community-projects#miners]]
