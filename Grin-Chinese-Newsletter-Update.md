@@ -3,6 +3,43 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年10月07日）第67期
+### 新闻
+* grincon1确认于11月22日召开，地点和上次一样：柏林的c-base空间站，更多信息将在未来发布。
+* Lehnberg接受[ZK podcast]（https://www.zeroknowledge.fm/97）博客访谈，探讨了Grin和主网发布至今的9个月历程。
+* DavidBurkett参与[GrinTalk访谈]（https://www.youtube.com/watch?v=OyEfz6ZqDSw）。
+* hashmap发布了一个关于grin的[git历史的可视化图](https://www.youtube.com/watch?v=36sbflXfhLI)，展示了从16年至今所做的工作。相当多的贡献者付出了大量的努力，使Grin的愿景一步步变成现实。
+### 开发
+* 在grin代码库中，有101个待解决问题。在grin-wallet代码库中，有31个待解决问题。
+* grin代码库合并10个改进代码请求，grin-wallet代码库合并5个改进代码请求，共有4名贡献者。
+Grin 2.1.0-beta 3发布。
+* 下一个版本：[2.1.0](https://github.com/mimblewimble/grin-pm/issues/179)，预计在10月14日发布。
+* [grin-security](https://github.com/mimblewimble/grin-security)资源库现在已经启动，并启用canary、密钥和审计信息。
+* 上一次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191001-meeting-development.md)讨论了v2.1.0之后的计划和分支，TOR的概念证明，以及是否应该为所有的交易存储多余的内核。
+### 治理
+* Grin官网已暂时移至[grin.mw](https://grin.mw/)。同时，团队正努力争取先前域名的控制权，更多细节请点击此处查看。
+2）Lehnberg提交[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-oct-jan-2019-20/6165)，将在下次的治理会议中讨论。
+### RFC
+* （同上期）
+***
+## （2019年9月30日）第66期
+### 新闻
+来自Grin团队的“召唤”：Igno（Grin创始人，目前暂时离开项目开发），如果你看到了这篇文章，我们想告诉你，grin-tech.org的域名已经过期了，请联系我们或更新域名。我们正在研究缓解措施，但仍希望保留对URL的控制。希望你一切安好，希望很快又能再见到你，我们想念你！
+### 开发
+* 在grin代码库中，有98个待解决问题。在grin-wallet代码库中，有30个待解决问题。
+* grin代码库合并8个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有3名贡献者。
+* 下一个版本：[v2.1.0](https://github.com/mimblewimble/grin-pm/issues/179)
+  · 测试版预计发布日期：9月30日
+  · 正式版预计发布日期：10月14日
+  · 里程碑：[节点](https://github.com/mimblewimble/grin/milestone/14)｜[钱包](https://github.com/mimblewimble/grin-wallet/milestone/5)
+新版本的开发正在进行中，里程碑中的所有问题都已经解决，且节点的初始测试版已于上周发布。预计本周将按计划发布更新的测试版。 
+* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/40)。
+* [TOR隐藏服务](https://github.com/mimblewimble/grin-wallet/pull/226)的实验被引入到grin-wallet中。
+### 治理
+* 在上次的治理会议中，重新设计网页的计划得到了审查，团队就如何发布安全审计结果的流程达成了一致，并对雇佣密码员的提案进行了评估。
+### RFC
+* （同上期）
+***
 ## （2019年9月23日）第65期
 ### 新闻
 * 中国社区“古灵阁（Gringotts）”发起[“Grin全节点日”](https://mp.weixin.qq.com/s?__biz=MzAwMzk0NTQ3Mg==&mid=2247483754&idx=1&sn=b1c357c9fca4d5d0e856a64b5788ddd5&chksm=9b322405ac45ad13659ae5555fe50b47a2bb956f6ca6806852d912c50ba2630cfe81a13c532b&token=922184680&lang=zh_CN#rd)，鼓励更多用户在每个月的15号运行全节点，可以参与Grin的生态及成长。
