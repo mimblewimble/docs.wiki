@@ -6,8 +6,8 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ## （2019年10月07日）第67期
 ### 新闻
 * grincon1确认于11月22日召开，地点和上次一样：柏林的c-base空间站，更多信息将在未来发布。
-* Lehnberg接受[ZK podcast]（https://www.zeroknowledge.fm/97）博客访谈，探讨了Grin和主网发布至今的9个月历程。
-* DavidBurkett参与[GrinTalk访谈]（https://www.youtube.com/watch?v=OyEfz6ZqDSw）。
+* Lehnberg接受[ZK podcast](https://www.zeroknowledge.fm/97)博客访谈，探讨了Grin和主网发布至今的9个月历程。
+* DavidBurkett参与[GrinTalk访谈](https://www.youtube.com/watch?v=OyEfz6ZqDSw)。
 * hashmap发布了一个关于grin的[git历史的可视化图](https://www.youtube.com/watch?v=36sbflXfhLI)，展示了从16年至今所做的工作。相当多的贡献者付出了大量的努力，使Grin的愿景一步步变成现实。
 ### 开发
 * 在grin代码库中，有101个待解决问题。在grin-wallet代码库中，有31个待解决问题。
@@ -18,7 +18,7 @@ Grin 2.1.0-beta 3发布。
 * 上一次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191001-meeting-development.md)讨论了v2.1.0之后的计划和分支，TOR的概念证明，以及是否应该为所有的交易存储多余的内核。
 ### 治理
 * Grin官网已暂时移至[grin.mw](https://grin.mw/)。同时，团队正努力争取先前域名的控制权，更多细节请点击此处查看。
-2）Lehnberg提交[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-oct-jan-2019-20/6165)，将在下次的治理会议中讨论。
+* Lehnberg提交[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-oct-jan-2019-20/6165)，将在下次的治理会议中讨论。
 ### RFC
 * （同上期）
 ***
