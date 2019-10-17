@@ -2,6 +2,8 @@
 
 https://docs.rs/grin_wallet_api/2.0.0/grin_wallet_api/
 
+# Below are old (obsolete) API docs for v1.x
+
 ![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20The%20guide%20below%20is%20only%20for%20v1.x.x%20which%20has%20been%20obsoleted%20since%20Grin%20Wallet%20v2.0.0,%20please%20don't%20use%20it.&bold)
 
 RECENT CHANGES:
