@@ -1,4 +1,4 @@
-# New API docs for v2.x are here
+# New API docs for v2.x
 
 https://docs.rs/grin_wallet_api/2.0.0/grin_wallet_api/
 
