@@ -6,7 +6,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ## （2019年10月14日）第68期
 ### 新闻
 * Grin官网被永久迁移到[https://grin.mw](https://grin.mw/)（由@0xb100d提供），网站设计由@nijynot提供。
-* 芯动矿机近期宣布[推迟G32 ASIC矿机的发货日期](https://twitter.com/Inno_Miner/status/1178698707371352064)，第一批矿机期预计在2020年1月发出。
+* 芯动矿机近期宣布[推迟G32 ASIC矿机的发货日期](https://twitter.com/Inno_Miner/status/1178698707371352064)，第一批矿机预计在2020年1月发出。
 * Chronos Crypto发布了[“从交易所中提Grin到钱包中”](https://my.first.vip/shareVideo?id=531&uid=5134)的视频教程，点击此处查看中文版。
 ### 开发
 * 在grin代码库中，有103个待解决问题。在grin-wallet代码库中，有32个待解决问题。
