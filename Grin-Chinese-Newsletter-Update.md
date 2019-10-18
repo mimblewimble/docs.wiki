@@ -3,6 +3,27 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年10月14日）第68期
+### 新闻
+* Grin官网被永久迁移到[https://grin.mw](https://grin.mw/)（由@0xb100d提供），网站设计由@nijynot提供。
+* 芯动矿机近期宣布[推迟G32 ASIC矿机的发货日期](https://twitter.com/Inno_Miner/status/1178698707371352064)，第一批矿机期预计在2020年1月发出。
+* Chronos Crypto发布了[“从交易所中提Grin到钱包中”](https://my.first.vip/shareVideo?id=531&uid=5134)的视频教程，点击此处查看中文版。
+### 开发
+* 在grin代码库中，有103个待解决问题。在grin-wallet代码库中，有32个待解决问题。
+* grin代码库合并7个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有5名贡献者。
+* [grin-wallet v2.1.0-beta4](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.1.0-beta.4)发布。
+* v2.1.0将于本周发布。
+* Grin[安全流程（Security Process）](https://github.com/mimblewimble/grin/blob/master/SECURITY.md)已重新修订。
+* yeastplume发布每周更新。
+* 在[钱包中支持TOR](https://github.com/mimblewimble/grin-wallet/pull/226)的提案取得了不错的进展。
+### 治理
+* 上次的治理会议通过了Lehnberg资金请求、网站迁移、和新的网站设计。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）
+***
 ## （2019年10月07日）第67期
 ### 新闻
 * grincon1确认于11月22日召开，地点和上次一样：柏林的c-base空间站，更多信息将在未来发布。
