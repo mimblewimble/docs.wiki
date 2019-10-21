@@ -6,6 +6,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Oct 21 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-14..2019-10-20+) | [3 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-14..2019-10-20+) | 3 unique contributors
+* Results of the [Coinspect Security Audit](https://www.grin-forum.org/t/grin-security-audit-2-results/6264) were published. Shout out to Coinspect for their excellent audit work, and to all the grin donors who made it possible in the first place.
+* Call for speakers for grincon1: November 22 in Berlin - [submit your proposal](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250) by Oct 30.
+* Following [grin-wallet beta5](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.1.0-beta.5) all issues are resolved. Release of Grin v2.1.0 for node and wallet is now imminent - likely within a few days of this update being written.
+* Grin v3.0.0 [release planning](https://github.com/mimblewimble/grin-pm/issues/204) issue.
+* [Transaction building over TOR Hidden Services](https://www.grin-forum.org/t/grin-wallet-experimental-tor-integration/6233) merged. Improves privacy during the tx building process, generates a receiving address, and resolves port forwarding / NAT traversal requirements. 
+* In the last [development meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191015-meeting-development.md), Security audit publication date, 2.1.0 release, 3.0.0 planning, and release packaging was discussed.
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
 
 # Oct 07 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
