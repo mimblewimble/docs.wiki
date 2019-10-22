@@ -4,13 +4,13 @@
 
 | Number | Name |
 | --- | --- |
-| 1 | BLS Signatures |
-| 2 | More Efficient Accumulator |
-| 3 | Kernel Aggregation |
-| 4 | Scriptless Script |
-| 5 | FlyClient Implementation |
-| 6 | Asynchronous Transaction Setup |
-| 7 | Reducing Linkability of Outputs On Chain |
+| 1 | [BLS Signatures](#1-bls-signature) |
+| 2 | [Accumulator](#2-accumulator) |
+| 3 | [Kernel Aggregation](#3-kernel-aggregation) |
+| 4 | [Scriptless Scripts](#4-scriptless-scripts) |
+| 5 | [FlyClient](#5-flyclient) |
+| 6 | [Asynchronous Transaction](#6-asynchronous-transaction) |
+| 7 | [Reducing Linkability of Outputs On Chain](#7-reducing-linkability-of-outputs-on-chain) |
 
 ## 1. BLS Signature
 
