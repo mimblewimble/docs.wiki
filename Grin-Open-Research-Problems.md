@@ -10,17 +10,17 @@
 | 4 | Scriptless Script |
 | 5 | FlyClient Implementation |
 | 6 | Asynchronous Transaction Setup |
-| 7 | How might we reduce the linkability of outputs on chain? |
+| 7 | Reducing Linkability of Outputs On Chain |
 
 ## 1. BLS Signature
 
-## Description
+### Description
 
 Introduced in 2001 by Boneh, Lynn and Shacham, BLS signatures introduces non-interactive kernel aggregation and potentially simpler multisignature schemes.
 
 While it is not for certain that such signatures are well suited for Grin it is still interesting to explore this design.
 
-## Relevant Papers
+### Relevant Papers
 
 - D. Boneh, B. Lynn, and H. Shacham. Short signatures from the weil pairing. In Proceedings of the 7th International Conference on the Theory and Application of Cryptology and Information Security: Advances in Cryptology, ASIACRYPT &#39;01, pages 514–532, Berlin, Heidelberg, 2001. Springer-Verlag.
 [https://www.iacr.org/archive/asiacrypt2001/22480516.pdf](https://www.iacr.org/archive/asiacrypt2001/22480516.pdf)
@@ -28,25 +28,25 @@ While it is not for certain that such signatures are well suited for Grin it is 
 - D. Boneh, M. Drijvers, and G. Neven. Compact multi-signatures for smaller blockchains. Cryptology ePrint Archive, Report 2018/483, 2018.
 [https://eprint.iacr.org/2018/483](https://eprint.iacr.org/2018/483)
 
-## Github Issue
+### Github Issue
 
 - [https://github.com/mimblewimble/grin/issues/2504](https://github.com/mimblewimble/grin/issues/2504)
 
 ## 2. Accumulator
 
-## Description
+### Description
 
 In Grin, kernels, outputs and range proofs are stored in a type of accumulator called a [Merkle Mountain Range](https://github.com/opentimestamps/opentimestamps-server/blob/master/doc/merkle-mountain-range.md). While efficient, there have been several improvements to this kind of data structure, for example RSA Accumulators.
 The goal of this research problem is to identify whether or not Grin can leverage more advanced or faster cryptographic accumulators.
 
-## Relevant Papers
+### Relevant Papers
 
 - D. Boneh, B. Bünz, and B. Fisch. Batching techniques for accumulators with applications to IOPs and stateless blockchains. Cryptology ePrint Archive. 2018
 [https://eprint.iacr.org/2018/1188.pdf](https://eprint.iacr.org/2018/1188.pdf)
 
 ## 3. Kernel Aggregation
 
-## Description
+### Description
 
 Grin blockchain implements the mimblewimble protocol. This design allows the blockchain to be massively prunable. However, while inputs/outputs can be thrown away once spent, there is another piece of data called the kernel that must stay. For each transaction a kernel is created, this piece of information cannot currently be aggregated or discarded as it is needed to verify the current chain state.
 
@@ -54,7 +54,7 @@ The goal of this research problem is to identify potential ways to aggregate tra
 
 One potential construct is BLS signature. Introduced in 2001 by Boneh, Lynn and Shacham, BLS signatures introduce non-interactive kernel aggregation and potentially simpler multisignature schemes. While it is not for certain that such signatures are well suited for Grin it is still interesting to explore this design.
 
-## Relevant Papers
+### Relevant Papers
 
 - D. Boneh, B. Lynn, and H. Shacham. Short signatures from the weil pairing. In Proceedings of the 7th International Conference on the Theory and Application of Cryptology and Information Security: Advances in Cryptology, ASIACRYPT &#39;01, pages 514–532, Berlin, Heidelberg, 2001. Springer-Verlag.
 [https://www.iacr.org/archive/asiacrypt2001/22480516.pdf](https://www.iacr.org/archive/asiacrypt2001/22480516.pdf)
@@ -62,13 +62,13 @@ One potential construct is BLS signature. Introduced in 2001 by Boneh, Lynn and 
 - D. Boneh, M. Drijvers, and G. Neven. Compact multi-signatures for smaller blockchains. Cryptology ePrint Archive, Report 2018/483, 2018.
 [https://eprint.iacr.org/2018/483](https://eprint.iacr.org/2018/483)
 
-## Github Issue
+### Github Issue
 
 [https://github.com/mimblewimble/grin/issues/2504](https://github.com/mimblewimble/grin/issues/2504)
 
 ## 4. Scriptless Scripts
 
-## Description
+### Description
 
 Mimblewimble does not support any kind of script. In 2017, Andrew Poelstra introduced a way to add smart contracts ability to this type of blockchain: scriptless scripts.
 
@@ -76,31 +76,31 @@ While a significant research effort has been done on the subject there are very 
 
 The goal of this research problems is to investigate scriptless scripts in Grin and potentially implement basic contracts features on a second layer.
 
-## Relevant Presentations
+### Relevant Presentations
 
 - [Scriptless Scripts by Andrew Poelstra](https://download.wpsoftware.net/bitcoin/wizardry/mw-slides/2017-03-mit-bitcoin-expo/slides.pdf) (2017)
 - [Scriptless Scripts with Mimblewimble (Grincon US)](https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=2ahUKEwjlwNWyupLlAhUDd98KHUzHA4YQwqsBMAB6BAgIEAQ&amp;url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEN-JMlzr8Qw&amp;usg=AOvVaw1oSGcvSHdjPlxrxt64udfe)
 
 ## 5. FlyClient
 
-## Description
+### Description
 
 &quot;To validate transactions, cryptocurrencies such as Bitcoin and Ethereum require nodes to verify that a blockchain is valid. This entails downloading and verifying all blocks, taking hours and requiring gigabytes of bandwidth and storage. Hence, clients with limited resources cannot verify transactions independently without trusting full nodes.[...] FlyClient is a novel transaction verification light client for chains of variable difficulty. FlyClient is efficient both asymptotically and practically and requires downloading only a logarithmic number of block headers while storing only a single block header between executions.&quot;
 
 The goal of this research problems is to investigate/implement the necessaries prerequisites for the introduction of a FlyClient in Grin.
 
-## Relevant Papers
+### Relevant Papers
 
 - B. Bünz, L. Kiffer, L. Luu, and M. Zamani. Flyclient: Super-light clients for cryptocurrencies. IACR Cryptology ePrint Archive, 2019:226, 2019.
 [https://eprint.iacr.org/2019/226.pdf](https://eprint.iacr.org/2019/226.pdf)
 
-## Github Issue
+### Github Issue
 
 - [#1555](https://github.com/mimblewimble/grin/issues/1555)
 
 ## 6. Asynchronous Transaction
 
-## Description
+### Description
 
 One of the trade off of the Mimblewimble type blockchain is that it requires a round trip between the payer and payee to construct a valid transaction. Meaning that the sender and receiver must be online to transact.
 
@@ -108,13 +108,13 @@ Several research attempts have been made in that direction. For example, relying
 
 The goal is this research problem is to investigate and develop an asynchronous, robust and private way of sending Grins to a third party.
 
-## Github Ressources
+### Github Ressources
 
 - [Grin Draft RFC - Asynchronous Transacting via Relays](https://github.com/DavidBurkett/grin-rfcs/blob/offline-transacting/text/0000-asynchronous-transacting-via-relays.md)
 
 ## 7. Reducing Linkability of Outputs On Chain
 
-## Description
+### Description
 
 Mimblewimble/Grin leverage [confidential transactions](https://en.bitcoin.it/wiki/Confidential_transactions) to hide the identity of the sender and recipients. As such, there are no public amounts or addresses.
 
@@ -124,9 +124,7 @@ Techniques like [Dandelion++](https://arxiv.org/abs/1805.11060) mitigate this is
 
 The goal of this research is to investigate ways to obfuscate the Grin transaction and implement such design.
 
-
-
-## Relevant Papers
+### Relevant Papers
 
 - Ian Miers - Blockchain Privacy: Equal Parts Theory and Practice (especially Flashlight Attack part)
 https://www.zfnd.org/blog/blockchain-privacy/#flashlight
