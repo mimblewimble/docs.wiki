@@ -75,6 +75,7 @@ Building takes ~60 minutes on the `grin-node1` instance. Slow, but it's free. Go
 
 Clone grin-wallet and build a release version
 ```
+cd ~
 git clone https://github.com/mimblewimble/grin-wallet.git
 cd grin-wallet
 cargo build --release
