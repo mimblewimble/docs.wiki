@@ -102,7 +102,7 @@ The goal of this research problems is to investigate/implement the necessaries p
 
 ### Description
 
-One of the trade off of the Mimblewimble type blockchain is that it requires a round trip between the payer and payee to construct a valid transaction. Meaning that the sender and receiver must be online to transact.
+One of the trade-offs of the Mimblewimble type blockchain is that it requires a round trip between the payer and payee to construct a valid transaction. Meaning that the sender and receiver must be online to transact.
 
 Several research attempts have been made in that direction. For example, relying on [trusted relays](https://grinbox.io) or [Beam shared bulletin board system](https://medium.com/beam-mw/the-secure-bulletin-board-system-sbbs-implementation-in-beam-a01b91c0e919).
 
