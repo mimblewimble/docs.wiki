@@ -64,7 +64,7 @@ One potential construct is BLS signature. Introduced in 2001 by Boneh, Lynn and 
 
 ### Github Issue
 
-[https://github.com/mimblewimble/grin/issues/2504](https://github.com/mimblewimble/grin/issues/2504)
+- [https://github.com/mimblewimble/grin/issues/2504](https://github.com/mimblewimble/grin/issues/2504)
 
 ## 4. Scriptless Scripts
 
