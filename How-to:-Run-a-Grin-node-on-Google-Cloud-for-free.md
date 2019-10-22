@@ -73,6 +73,15 @@ cargo build --release
 ```
 Building takes ~60 minutes on the `grin-node1` instance. Slow, but it's free. Good time for a coffee break. Alternatively, you can skip the build process by downloading the latest Grin binary from [here](https://github.com/mimblewimble/grin/releases).
 
+Clone grin-wallet and build a release version
+```
+git clone https://github.com/mimblewimble/grin-wallet.git
+cd grin-wallet
+cargo build --release
+```
+Building takes ~60 minutes on the `grin-node1` instance. Slow, but it's free. Good time for a coffee break. Alternatively, you can skip the build process by downloading the latest Grin binary from [here](https://github.com/mimblewimble/grin-wallet/releases).
+
+
 # Syncing a floonet (testnet) Grin node
 
 When the build has completed, create a new `tmux` session and launch your Grin node in it:
