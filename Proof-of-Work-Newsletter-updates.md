@@ -6,6 +6,18 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Oct 27 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-21..2019-10-27+) | [0 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-21..2019-10-27+) | 1 unique contributors
+* Grin v2.1.0 node and wallet [was released](https://www.grin-forum.org/t/grin-grin-wallet-2-1-0-released/6308).
+* Call for community members to participate in the [Grin 2020 roadmap process](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/3).
+* [Grin South Florida meetup event](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/) announced for December 7 in Fort Lauderdale.
+* Yeastplume's been [working on improving how the wallet handles state updates](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-to-dec-19/6211/5).
+* Registration now open for [GRINCON1](https://grincon.org). NOVEMBER 22. BERLIN. Sign up for free and see you there!
+* In the last [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191022-meeting-governance.md) roadmap planning, website updates, and open research problems for Grin was covered.
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
 # Oct 21 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-14..2019-10-20+) | [3 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-14..2019-10-20+) | 3 unique contributors
