@@ -3,6 +3,29 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年10月22日）第69期
+### 新闻
+* 点击此处申请成为grincon1柏林会议的[演讲者](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)。
+* Grin[第二次安全审计结果](https://www.grin-forum.org/t/grin-security-audit-2-results/6264)已经公布。感谢Coinspect和Grin开发人员的付出，也很感谢所有使Grin审计成为可能的捐助者。
+* 10月20日是Grin成立的[第三个周年](https://twitter.com/TMGOX/status/1186095391546191873)，希望Grin能使你感到骄傲，Ignotus。
+* kargakis在布拉格的HCPP19会议中[介绍了Grin](https://www.youtube.com/watch?v=NShVKX6Ra7Y)。
+* lolliedieb接受[Grin Talk的采访](https://www.youtube.com/watch?v=0KdNsBsprqg)。
+* Lehnberg在[Konsensuspodden播客](https://soundcloud.com/konsensus/30-daniel-lehnberg-om-grin)中介绍了Grin（瑞典语）。
+* 在[福布斯](https://www.forbes.com/sites/ktorpey/2019/10/17/major-bitcoin-miner-warns-the-cryptocurrency-needs-better-privacy/#243b7bb45260)的一篇文章中，排名前三的比特币矿池的CEO提到了Grin。
+* 点击此处购买[Grin板鞋](https://twitter.com/CuzznDread/status/1184154883437412352)。
+### 开发
+* 在grin代码库中，有103个待解决问题。在grin-wallet代码库中，有30个待解决问题。
+* grin代码库合并2个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有3名贡献者。
+* 在[grin-wallet beta5](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.1.0-beta.5)之后，所有的问题都解决了。Grin v2.1.0即将发布——很可能在这篇周报发布后的几天内发布。
+* 点击[此处](https://github.com/mimblewimble/grin-pm/issues/204)查看Grin v3.0.0发布计划。
+* 合并[在TOR隐藏服务上构建交易](https://www.grin-forum.org/t/grin-wallet-experimental-tor-integration/6233)的提案。改善了交易构建过程中的隐私性，生成接收地址，解决端口转发/ NAT遍历需求。
+* 上次的开发会议中讨论了安全审计结果的发布日期、2.1.0版本、3.0.0发布计划和版本打包。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）
+***
 ## （2019年10月14日）第68期
 ### 新闻
 * Grin官网被永久迁移到[https://grin.mw](https://grin.mw/)（由@0xb100d提供），网站设计由@nijynot提供。
