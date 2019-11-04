@@ -6,6 +6,20 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+
+# Nov 04 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [7 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-28..2019-11-03+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-28..2019-11-03+) | 5 unique contributors
+* Added [support for Homebrew](https://github.com/Homebrew/homebrew-core/pull/45833). Node and wallet can now be installed on the Mac by running `brew install grin grin-wallet`.
+* Freezed scope ahead of the [v3.0.0 hard-fork](https://github.com/mimblewimble/grin-pm/issues/204) in Jan 2020. 
+* New RFC proposal: [Enabling faster sync](https://github.com/mimblewimble/grin-rfcs/pull/29).
+* New RFC proposal: [Wallet Update Process Enhancements](https://github.com/mimblewimble/grin-rfcs/pull/30). 
+* In the last [development meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191029-meeting-development.md) v3.0.0 was scoped and a v2.1.1 patch of the node agreed.
+* Program for grincon1 [was announced](https://www.grin-forum.org/t/grincon1-tentative-program-schedule/6384/). November 22 at c-base in Berlin. [Sign up for free](https://grincon.org) and see you there!
+* Last chance to make suggestions towards the [Grin 2020 roadmap](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/3).
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
 # Oct 27 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-21..2019-10-27+) | [0 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-10-21..2019-10-27+) | 1 unique contributors
