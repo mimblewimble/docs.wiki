@@ -130,7 +130,7 @@ The goal of this research is to investigate ways to obfuscate the Grin transacti
 - Ian Miers - Blockchain Privacy: Equal Parts Theory and Practice (especially Flashlight Attack part)
 https://www.zfnd.org/blog/blockchain-privacy/#flashlight
 
-## 8 - Erlay transaction relaying
+## 8. Erlay transaction relaying
 
 Erlay is a transaction dissemination protocol proposed by G. Naumenko, G. Maxwell, P. Wuille. The motivation is to improve connectivity between Bitcoin nodes and reduce the bandwidth required to operate a full node. It claims to reduce the bandwidth consumption by 40% assuming current connectivity, and keeps bandwidth use almost constant as connectivity increases. It also hardens the network against attacks that attempt to learn the origin node of a transaction.
 
