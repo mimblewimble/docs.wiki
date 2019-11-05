@@ -4,15 +4,16 @@
 
 | Number | Name |
 | --- | --- |
-| 1 | [BLS Signatures](#1-bls-signature) |
+| 1 | [BLS Signatures](#1-bls-signatures) |
 | 2 | [Accumulator](#2-accumulator) |
 | 3 | [Kernel Aggregation](#3-kernel-aggregation) |
 | 4 | [Scriptless Scripts](#4-scriptless-scripts) |
 | 5 | [FlyClient](#5-flyclient) |
-| 6 | [Asynchronous Transaction](#6-asynchronous-transaction) |
+| 6 | [Asynchronous Transaction Building](#6-asynchronous-transaction-building) |
 | 7 | [Reducing Linkability of Outputs On Chain](#7-reducing-linkability-of-outputs-on-chain) |
+| 8 | [Erlay transaction relaying](#8-erlay-transaction-relaying) |
 
-## 1. BLS Signature
+## 1. BLS Signatures
 
 ### Description
 
@@ -79,7 +80,7 @@ The goal of this research problems is to investigate scriptless scripts in Grin 
 ### Relevant Presentations
 
 - [Scriptless Scripts by Andrew Poelstra](https://download.wpsoftware.net/bitcoin/wizardry/mw-slides/2017-03-mit-bitcoin-expo/slides.pdf) (2017)
-- [Scriptless Scripts with Mimblewimble (Grincon US)](https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;cad=rja&amp;uact=8&amp;ved=2ahUKEwjlwNWyupLlAhUDd98KHUzHA4YQwqsBMAB6BAgIEAQ&amp;url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DEN-JMlzr8Qw&amp;usg=AOvVaw1oSGcvSHdjPlxrxt64udfe)
+- [Scriptless Scripts with Mimblewimble (Grincon US)](https://www.youtube.com/watch?v=EN-JMlzr8Qw&index=7&list=PLvgCPbagiHgqOe0z_xgrIsGq-ayVZcNjy)
 
 ## 5. FlyClient
 
@@ -98,17 +99,17 @@ The goal of this research problems is to investigate/implement the necessaries p
 
 - [#1555](https://github.com/mimblewimble/grin/issues/1555)
 
-## 6. Asynchronous Transaction
+## 6. Asynchronous transaction building
 
 ### Description
 
 One of the trade-offs of the Mimblewimble type blockchain is that it requires a round trip between the payer and payee to construct a valid transaction. Meaning that the sender and receiver must be online to transact.
 
-Several research attempts have been made in that direction. For example, relying on [trusted relays](https://grinbox.io) or [Beam shared bulletin board system](https://medium.com/beam-mw/the-secure-bulletin-board-system-sbbs-implementation-in-beam-a01b91c0e919).
+Several research attempts have been made in that direction. For example, relying on [federated relays](https://grinbox.io) or [Beam shared bulletin board system](https://medium.com/beam-mw/the-secure-bulletin-board-system-sbbs-implementation-in-beam-a01b91c0e919).
 
-The goal is this research problem is to investigate and develop an asynchronous, robust and private way of sending Grins to a third party.
+The goal is this research problem is to investigate and develop an asynchronous, robust, and privacy preserving method of building Grin transactions.
 
-### Github Ressources
+### Github Resources
 
 - [Grin Draft RFC - Asynchronous Transacting via Relays](https://github.com/DavidBurkett/grin-rfcs/blob/offline-transacting/text/0000-asynchronous-transacting-via-relays.md)
 
@@ -128,3 +129,18 @@ The goal of this research is to investigate ways to obfuscate the Grin transacti
 
 - Ian Miers - Blockchain Privacy: Equal Parts Theory and Practice (especially Flashlight Attack part)
 https://www.zfnd.org/blog/blockchain-privacy/#flashlight
+
+## 8 - Erlay transaction relaying
+
+Erlay is a transaction dissemination protocol proposed by G. Naumenko, G. Maxwell, P. Wuille. The motivation is to improve connectivity between Bitcoin nodes and reduce the bandwidth required to operate a full node. It claims to reduce the bandwidth consumption by 40% assuming current connectivity, and keeps bandwidth use almost constant as connectivity increases. It also hardens the network against attacks that attempt to learn the origin node of a transaction.
+
+This protocol could prove useful to Grin as well, and it is of value to the community to investigate how this best should be implemented.
+
+### Relevant Papers
+https://arxiv.org/pdf/1905.10518.pdf
+
+### Github issue
+https://github.com/mimblewimble/grin/issues/2857
+
+### Forum thread
+https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081
