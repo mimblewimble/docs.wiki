@@ -3,10 +3,27 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年11月5日）第71期
+### 新闻
+* grincon1的演讲日程已[发布](https://www.grin-forum.org/t/grincon1-tentative-program-schedule/6384/)，演讲的主题非常广泛。
+* 参加[Grin 2020路线图规划](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)的最后一次机会——请在11月10日前分享你的想法。
+* 最新一期的[Grin Talk](https://www.youtube.com/watch?v=J37rUzQZ64k)邀请了莱特币的李启威。
+* 李启威宣布[莱特币基金会将支持Grin++的持续开发](https://twitter.com/satoshilite/status/1189440027257737217?s=21)，DavidBurkett将领导将MW扩展区块集成到莱特币的工作。
+### 开发
+* 在grin代码库中，有103个待解决问题。在grin-wallet代码库中，有32个待解决问题。
+* grin代码库合并7个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有5名贡献者。
+* 感谢quentinlesceller对[Homebrew](https://github.com/Homebrew/homebrew-core/pull/45833)的支持。节点和钱包现在可以通过运行brew install grin grin-wallet在Mac上安装。
+* [Grin v3.0.0的范围](https://github.com/mimblewimble/grin-pm/issues/204)已确定。
+* 上一次[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191029-meeting-development.md)讨论了v3.0.0的范围，v2.1.1的节点补丁已通过。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、[增强钱包更新流程](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）
+* 开放的RFC：
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）
+***
 ##（2019年10月28日）第70期
 ### 新闻
 * 点击[此处](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)参与Grin 2020年路线图计划，谈谈你对此的看法，截至11月10日。
-https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/
 * 点击[此处](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)提交成为grincon1会议演讲者的提案。
 * [Grin南佛罗里达见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)将于12月7日在劳德代尔堡举行。
 * 新一期的[Grin Talk](https://www.youtube.com/watch?v=ElHFi78Hj58)的参与成员为门罗社区的Diego Salazar。
