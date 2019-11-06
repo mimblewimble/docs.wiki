@@ -21,7 +21,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * 开放的RFC：
 [通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）
 ***
-##（2019年10月28日）第70期
+## （2019年10月28日）第70期
 ### 新闻
 * 点击[此处](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)参与Grin 2020年路线图计划，谈谈你对此的看法，截至11月10日。
 * 点击[此处](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)提交成为grincon1会议演讲者的提案。
