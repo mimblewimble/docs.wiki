@@ -3,6 +3,31 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+##（2019年10月28日）第70期
+### 新闻
+* 点击[此处](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)参与Grin 2020年路线图计划，谈谈你对此的看法，截至11月10日。
+https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/
+* 点击[此处](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)提交成为grincon1会议演讲者的提案。
+* [Grin南佛罗里达见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)将于12月7日在劳德代尔堡举行。
+* 新一期的[Grin Talk](https://www.youtube.com/watch?v=ElHFi78Hj58)的参与成员为门罗社区的Diego Salazar。
+* 中国社区上线支持grin付款的[网络商店](https://grin.fan/shop/)。
+* 由Niffler开发人员开发的Grin[支付处理器](https://grinpay.dev/)即将开源。
+* [grincon1会议](https://www.meetup.com/MimbleWimble-Grin-Berlin/events/265833204/)现开放申请（免费），快来看看吧。
+### 开发
+* 在grin代码库中，有104个待解决问题。在grin-wallet代码库中，有30个待解决问题。
+* grin代码库合并2个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有1名贡献者。
+* [Grin 2.1.0](https://www.grin-forum.org/t/grin-grin-wallet-2-1-0-released/6308)已发布。
+* [Grin 3.0.0](https://github.com/mimblewimble/grin-pm/issues/204)发布计划：这是提交范围建议的最后机会。
+* Yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-to-dec-19/6211/5)。
+### 治理
+* 帮助Grin定义[开放的研究问题](https://github.com/mimblewimble/docs/wiki/Grin-Open-Research-Problems)，向研究人员和学术机构寻求帮助。
+* 上次的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191022-meeting-governance.md)讨论了路线图计划、网页更新、Grin开放问题研究。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）
+***
 ## （2019年10月22日）第69期
 ### 新闻
 * 点击此处申请成为grincon1柏林会议的[演讲者](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)。
