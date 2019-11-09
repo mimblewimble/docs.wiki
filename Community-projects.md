@@ -10,12 +10,12 @@
 * [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Supported [_trading pairs_](https://www.kaiserex.com/buy-grin/)
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
 * [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
+* [BitForex](https://www.bitforex.com/)
 * [TradeOgre](https://tradeogre.com/)
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
 * [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
-* [BitForex](https://www.bitforex.com/)
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
