@@ -6,6 +6,16 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Nov 11 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [1 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-04..2019-11-10+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-04..2019-11-10+) | 1 unique contributor
+* Thank you to the anonymous donor who [donated another Bitcoin Coinbase reward from 2010 to Grin's General Fund](https://www.grin-forum.org/t/donation-to-the-grin-general-fund-nov-11/6446). We're humbled by the show of support and will do our utmost to spend the funds wisely.
+* New RFC proposal: [Payment Proofs](https://github.com/mimblewimble/grin-rfcs/pull/31). 
+* Yeastplume has been busy [working on improvements to transaction and wallet state management](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-to-dec-19/6211/6). 
+* In the last [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191105-meeting-governance.md) website onboarding improvements, assignment of RFC shepherds, and a review of open research problems were covered.
+* [grincon1](https://grincon.org) is less than ten days away. GRIN ANNUAL DEVELOPMENT CONFERENCE. November 22. c-base raumstation. Berlin. Join us, attendance is open and free. ツ
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
 
 # Nov 04 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
