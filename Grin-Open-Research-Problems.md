@@ -151,6 +151,6 @@ https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitc
 Payment channel hubs offer the possibility of instant payments that improve privacy by joining transactions (like a coinjoin server), and improving scalability by pruning intermediate txs and potentially even aggregating kernels. The difficulty is in trying to design a PCH that is trustless (can't steal/freeze coins or rollback txs), and that doesn't learn everything about the individual transactions (amounts, input/output links, etc). These past few years have seen a lot of developments in this area (TumbleBit, Bolt, A2L, etc.) but nothing that can be directly applied to Grin in a way that doesn't requiring trusting hub operators to preserve your privacy.
 
 ### Relevant papers
-https://eprint.iacr.org/2016/701 - Bolt
-https://eprint.iacr.org/2016/575 - TumbleBit
-https://eprint.iacr.org/2019/589 - Anonymous Atomic Locks (A2L)
+ - https://eprint.iacr.org/2016/701 - Bolt
+ - https://eprint.iacr.org/2016/575 - TumbleBit
+ - https://eprint.iacr.org/2019/589 - Anonymous Atomic Locks (A2L)
