@@ -13,6 +13,7 @@
 | 7 | [Reducing Linkability of Outputs On Chain](#7-reducing-linkability-of-outputs-on-chain) |
 | 8 | [Erlay transaction relaying](#8-erlay-transaction-relaying) |
 | 9 | [Payment Channel Hubs](#9-payment-channel-hubs) |
+| 10 | [Research on novel ZKP schemes](#10-research-on-novel-zkp-schemes) |
 
 ## 1. BLS Signatures
 
@@ -154,3 +155,17 @@ Payment channel hubs offer the possibility of instant payments that improve priv
  - https://eprint.iacr.org/2016/701 - Bolt
  - https://eprint.iacr.org/2016/575 - TumbleBit
  - https://eprint.iacr.org/2019/589 - Anonymous Atomic Locks (A2L)
+
+## 10. Research on recent advances in zero knowledge proofs
+
+This research subject is about investigating recent advances in zero knowledge proofs and how Grin can leverage their potential improvements. Improvements can be on:
+- Privacy
+- Soundness
+- Hardness
+- Efficiency (whether speed or size)
+- ...
+
+### Relevant papers
+ - https://eprint.iacr.org/2019/1021.pdf - Halo: Recursive Proof Composition without a Trusted Setup
+ - https://www.benthamsgaze.org/2019/02/07/introducing-sonic-a-practical-zk-snark-with-a-nearly-trustless-setup/ - SuperSonic
+- https://github.com/matter-labs/awesome-zero-knowledge-proofs - Awesome Zero Knowledge Proofs
