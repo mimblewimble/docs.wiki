@@ -12,6 +12,7 @@
 | 6 | [Asynchronous Transaction Building](#6-asynchronous-transaction-building) |
 | 7 | [Reducing Linkability of Outputs On Chain](#7-reducing-linkability-of-outputs-on-chain) |
 | 8 | [Erlay transaction relaying](#8-erlay-transaction-relaying) |
+| 9 | [Payment Channel Hubs](#9-payment-channel-hubs) |
 
 ## 1. BLS Signatures
 
@@ -144,3 +145,12 @@ https://github.com/mimblewimble/grin/issues/2857
 
 ### Forum thread
 https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081
+
+## 9. Payment Channel Hubs
+
+Payment channel hubs offer the possibility of instant payments that improve privacy by joining transactions (like a coinjoin server), and improving scalability by pruning intermediate txs and potentially even aggregating kernels. The difficulty is in trying to design a PCH that is trustless (can't steal/freeze coins or rollback txs), and that doesn't learn everything about the individual transactions (amounts, input/output links, etc). These past few years have seen a lot of developments in this area (TumbleBit, Bolt, A2L, etc.) but nothing that can be directly applied to Grin in a way that doesn't requiring trusting hub operators to preserve your privacy.
+
+### Relevant papers
+https://eprint.iacr.org/2016/701 - Bolt
+https://eprint.iacr.org/2016/575 - TumbleBit
+https://eprint.iacr.org/2019/589 - Anonymous Atomic Locks (A2L)
