@@ -31,6 +31,10 @@ While it is not for certain that such signatures are well suited for Grin it is 
 - D. Boneh, M. Drijvers, and G. Neven. Compact multi-signatures for smaller blockchains. Cryptology ePrint Archive, Report 2018/483, 2018.
 [https://eprint.iacr.org/2018/483](https://eprint.iacr.org/2018/483)
 
+### Other resources
+
+- [BLS Signatures for Busy People](https://gist.github.com/hermanjunge/3308fbd3627033fc8d8ca0dd50809844)
+
 ### Github Issue
 
 - [https://github.com/mimblewimble/grin/issues/2504](https://github.com/mimblewimble/grin/issues/2504)
