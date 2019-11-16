@@ -143,7 +143,7 @@ Alternatively, you can pass in the `-e` (external) wallet argument to listen on 
 grin-wallet -e listen
 ```
 
-You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin-wallet help listen` for details). Once you listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener)
+You can also change the listening port in `grin-wallet.toml` or via the command line (see `grin-wallet help listen` for details). Once your listener is running, any sender who wishes to send you Grins can do so as described [above](#sending-to-a-running-wallet-listener).
 
 # The Transaction Log
 
