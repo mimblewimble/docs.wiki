@@ -11,9 +11,9 @@
 | 5 | [FlyClient](#5-flyclient) |
 | 6 | [Asynchronous Transaction Building](#6-asynchronous-transaction-building) |
 | 7 | [Reducing Linkability of Outputs On Chain](#7-reducing-linkability-of-outputs-on-chain) |
-| 8 | [Erlay transaction relaying](#8-erlay-transaction-relaying) |
+| 8 | [Erlay Transaction Relaying](#8-erlay-transaction-relaying) |
 | 9 | [Payment Channel Hubs](#9-payment-channel-hubs) |
-| 10 | [Research on novel ZKP schemes](#10-research-on-novel-zkp-schemes) |
+| 10 | [Research on ZKPs Recent Advances](#10-research-on-zkps-recent-advances) |
 
 ## 1. BLS Signatures
 
@@ -136,7 +136,7 @@ The goal of this research is to investigate ways to obfuscate the Grin transacti
 - Ian Miers - Blockchain Privacy: Equal Parts Theory and Practice (especially Flashlight Attack part)
 https://www.zfnd.org/blog/blockchain-privacy/#flashlight
 
-## 8. Erlay transaction relaying
+## 8. Erlay Transaction Relaying
 
 Erlay is a transaction dissemination protocol proposed by G. Naumenko, G. Maxwell, P. Wuille. The motivation is to improve connectivity between Bitcoin nodes and reduce the bandwidth required to operate a full node. It claims to reduce the bandwidth consumption by 40% assuming current connectivity, and keeps bandwidth use almost constant as connectivity increases. It also hardens the network against attacks that attempt to learn the origin node of a transaction.
 
@@ -160,7 +160,7 @@ Payment channel hubs offer the possibility of instant payments that improve priv
  - https://eprint.iacr.org/2016/575 - TumbleBit
  - https://eprint.iacr.org/2019/589 - Anonymous Atomic Locks (A2L)
 
-## 10. Research on recent advances in zero knowledge proofs
+## 10. Research on ZKPs Recent Advances
 
 This research subject is about investigating recent advances in zero knowledge proofs and how Grin can leverage their potential improvements. Improvements can be on:
 - Privacy
