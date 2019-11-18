@@ -49,6 +49,7 @@
 - [[Privacy Primer|Grin-Privacy-Primer]]
 - [Grin vs ZCash](https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash)
 - [[Design discussions|Design-discussions]]
+- [Grin Open Research Problems](https://github.com/mimblewimble/docs/wiki/Grin-Open-Research-Problems)
 
 **Grin Community**
 - [[Community Projects|Community-projects]]
