@@ -6,6 +6,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Nov 18 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [10 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-11..2019-11-18+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-11..2019-11-18+) | 8 unique contributors
+* A claim was made that Mimblewimble had been “broken”, in what can only be described as a broken research attempt. This [triggered a response by various grin contributors](https://medium.com/grin-mimblewimble/factual-inaccuracies-of-breaking-mimblewimbles-privacy-model-8063371839b9) pointing to the factual inaccuracies of that exercise.
+* Last week’s [developer meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191112-meeting-development.md) reviewed 3.0.0 status and firmed up the upgrade timelines.
+* [The first c32 block was found on floonet](https://www.grin-forum.org/t/first-c32-block-found-on-floonet/6417/), by grincon1 speaker Wilke Trei / @lolliedieb.
+* [grincon1](https://grincon.org) is happening on Friday! GRIN ANNUAL DEVELOPMENT CONFERENCE. c-base raumstation. Berlin. Join us, attendance is open and free. ツ
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
+
 # Nov 11 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [1 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-04..2019-11-10+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-04..2019-11-10+) | 1 unique contributor
