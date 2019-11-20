@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年11月19日）第73期
+### 新闻
+* 在11月18日的一篇文章中，有人称Mimblewimble协议已经被“突破”，引起了轩然大波。Grin贡献者共同创作了一篇[文章](https://my.first.vip/shareNews?id=2465)，指出了这篇文章的不实之处。
+* Hydax交易所[上线Grin](https://twitter.com/hydaxe/status/1195097156752936962?s=12)，承诺将第一年的费用捐给Grin的发展基金。
+### 开发
+* 在grin代码库中，有102个待解决问题。在grin-wallet代码库中，有34个待解决问题。
+* grin代码库合并10个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有8名贡献者。
+* v3.0.0网络更新将于2020年1月15日进行。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[改进钱包状态管理](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+进入评议期的RFC：
+[支付证明](https://github.com/mimblewimble/grin-rfcs/pull/31)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）
+### 活动
+* 11月22日，[grincon1](https://grincon.org/)于柏林c-base举行。
+* 12月7日，Grin在美国劳德代尔堡（佛罗里达州东南沿海城市）举行[见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)。
+***
 ## （2019年11月12日）第72期
 Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进行报名。本次会议由星火矿池赞助。
 ### 新闻
