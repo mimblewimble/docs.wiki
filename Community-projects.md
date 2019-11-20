@@ -12,6 +12,7 @@
 * [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
 * [BitForex](https://www.bitforex.com/)
 * [TradeOgre](https://tradeogre.com/)
+* [BitcoinMeester](https://www.bitcoinmeester.nl/grin)
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
