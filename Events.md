@@ -2,11 +2,11 @@ Grin related events all around the world. Feel free to add your Meetup or confer
 
 # Upcoming events
 * Nov 22, Berlin, DE: [grincon1 - help organize](https://www.grin-forum.org/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)
-* Oct 4-6, Prague, CZ: [@kargakis at #HCPP19](https://opt-out.hcpp.cz/#speaker_michalis-kargakis)
 
 # Past events
 
 ## 2019
+* Oct 4-6, Prague, CZ: [@kargakis at #HCPP19](https://opt-out.hcpp.cz/#speaker_michalis-kargakis)
 * Jul 23, Seoul, KR: [Grin meetup in Seoul](https://www.meetup.com/Grin-Seoul/events/262377214/)
 * Jul 16, London, UK: [4th London meetup](https://www.meetup.com/grinlondon/events/261345626/)
 * June 5, San Francisco, CA: [Bay Area Grin Meetup - Why grin?](https://www.meetup.com/Bay-Area-Grin-Meetup/events/261750509/)
