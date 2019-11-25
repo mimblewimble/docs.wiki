@@ -6,6 +6,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+# Nov 25 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [3 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-19..2019-11-24+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-19..2019-11-24+) | 3 unique contributors
+* Thanks to all who made it out to last week's [grincon1](https://grincon.org) conference in Berlin. It felt great to be back at c-base. The Grin community is truly magical. Slides and talks will be uploaded shortly.
+* Details of the [new GPU-friendly PoW Cuckaroom](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/6605/) that was announced at Grincon1 by @tromp. 
+* Last week’s [governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191119-meeting-governance.md) covered forum migration, Open research problems, and Roadmap RFC.
+* Spending and income logs are in the process of being [updated](https://github.com/mimblewimble/grin-pm/pull/222).
+* [Longer form response to the questions asked by TheBlock](https://www.grin-forum.org/t/my-full-response-to-the-blocks-questions/6566/8) regarding the previous week's research regarding commitment likability in Mimblewimble.
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).     
+* More Grin info [here](https://grinnews.substack.com).
+
 # Nov 18 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [10 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-11..2019-11-18+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-11..2019-11-18+) | 8 unique contributors
