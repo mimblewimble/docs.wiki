@@ -6,6 +6,19 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 >
 
 ***
+
+# Dec 02 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [12 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-25..2019-12-01+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-25..2019-12-01+) | 7 unique contributors
+* [Grincon1 slides and videos](https://github.com/mimblewimble/grin-pm#grincon1) have now been published.
+* Creator of /grin-security repo and security contact @joltz shared [some thoughts about privacy](https://www.grin-forum.org/t/some-thoughts-on-privacy/6581) in the context of grin and other cryptocurrencies. Must read.
+* @DavidBurkett announced [the first GrinJoin transaction](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/19): 9 different transactions were sent via TOR to a GrinJoin server, and were joined together before being seen by the p2p network. Further work is required to make this an untrusted setup, but is a nice demo of the type of obfuscation of the transaction graph that's possible to do on Grin's second layer. 
+* In [last week's developer meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191126-meeting-development.md): Review of 3.0.0 status, upgrade communications to ecosystem, a /packaging repo is being created, Node API v2, and an extensive discussion about the focus of Grin (also a must read). 
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).
+* Want to get involved? - Check out [Grin's Open Research Problems](https://grin.mw/open-research-problems)    
+* More Grin info [here](https://grinnews.substack.com).
+
+
 # Nov 25 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [3 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-19..2019-11-24+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-19..2019-11-24+) | 3 unique contributors
