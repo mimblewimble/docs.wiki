@@ -12,7 +12,7 @@ If you're a... |...please ensure that you...|
 **Mining software developer** | add compatibility for the new Cuckaroom29 Proof of Work. |
 **Miner mining the ASIC resistant proof of work** | have a Cuckaroom29 miner installed and a mechanism to switch over at hard fork height.
 **Exchange** | 
-**Wallet software developer** | Update to use 3.0.0 versions of grin and grin-miner |
+**Wallet software developer** | Update to use 3.0.0 versions of grin and grin-wallet |
 **End user** |
 
 
