@@ -21,8 +21,8 @@ If you're a... |...please ensure that you...|
 ### Breaking changes
 Title|Description|
 |:---|:---|
-**New GPU-targeted proof of work** | Cuckaroom, details [here](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/).
-Enable faster sync | 
+[**New GPU-targeted proof of work**](https://github.com/mimblewimble/grin/pull/3136) | Cuckaroom, details [here](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/).
+[Enable faster sync]() | 
 
 ## Node improvements
 Title|Description|
