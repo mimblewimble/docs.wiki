@@ -22,12 +22,12 @@ If you're a... |...please ensure that you...|
 Title|Description|
 |:---|:---|
 **New GPU-targeted proof of work** | Cuckaroom, details [here](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/).
+Enable faster sync | 
 
 ## Node improvements
 Title|Description|
 |:---|:---|
 Cuckaroom | 
-Enable faster sync | 
 Node API v2 |
 Read header_head and sync_head from header MMRs directly |
 Refactor transaction building combinators |
