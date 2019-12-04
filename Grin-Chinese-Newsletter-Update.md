@@ -3,6 +3,29 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年11月26日）第74期
+grincon1：感谢那些参加了上周举行的Grin年度开发者大会的人，幻灯片和视频即将上传。同时，在[grincon网站](https://grincon.org/)上可以找到完整的会议视频。感谢QTUM和星火矿池对于grincon1的支持。
+### 新闻
+* The Block对上周关于Mimblewimble的流言和声明与lehnberg进行了访谈，点击[此处](https://www.grin-forum.org/t/my-full-response-to-the-blocks-questions/6566/)查看具体内容。
+* 在上周关于Mimblewimble协议的所有文章中，或许[CoinTelegraph](https://cointelegraph.com/news/grins-mimblewimble-privacy-model-under-threat-after-alleged-break-in)的文章获得了“最奇葩标题”奖，他们“实际上尝试研究了这个话题”。
+### 开发
+* 在grin代码库中，有105个待解决问题。在grin-wallet代码库中，有34个待解决问题。
+* grin代码库合并3个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有3名贡献者。
+* tromp在grincon1会议中介绍了新的对GPU友好的算法：[Cuckaroom](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/6605/)。
+### 治理
+* 上周的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191119-meeting-governance.md)讨论了论坛迁移、开放的研究问题和RFC路线图。
+* Grin的[支出和收入日志](https://github.com/mimblewimble/grin-pm/pull/222)即将更新。
+* 开放的研究问题现在官网中有了[专属的板块](http://grin.mw/open-research-problems)。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[改进钱包状态管理](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+进入评议期的RFC：
+[支付证明](https://github.com/mimblewimble/grin-rfcs/pull/31)（钱包开发小组）、[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）
+### 活动
+* 12月7日，Grin在美国劳德代尔堡（佛罗里达州东南沿海城市）举行[见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)。
+***
 ## （2019年11月19日）第73期
 ### 新闻
 * 在11月18日的一篇文章中，有人称Mimblewimble协议已经被“突破”，引起了轩然大波。Grin贡献者共同创作了一篇[文章](https://my.first.vip/shareNews?id=2465)，指出了这篇文章的不实之处。
