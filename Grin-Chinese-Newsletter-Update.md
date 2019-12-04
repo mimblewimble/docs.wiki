@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年12月03日）第75期
+### 新闻
+* grincon1会议的[幻灯片和视频](https://github.com/mimblewimble/grin-pm#grincon1)已发布。
+* Wired写了一篇关于[匿名币面临的隐私问题](https://www.wired.com/story/harry-pottery-cryptocurrency-privacy-zcash-monero/)的文章，写的客观有理。
+* joltz，/grin-security资源库的创建者及安全联系人，分享了关于[Grin和其他加密货币的匿名性](https://www.grin-forum.org/t/some-thoughts-on-privacy/6581)的一些看法。
+* DavidBurkett公布了第一个[GrinJoin交易](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/19)：9种不同的交易通过TOR发送到GrinJoin服务器中，并在被发送至p2p网络之前进行混合。要使其成为不受信任的设置，还需要进一步的工作，但是这是一个很好的示例，展示了在Grin的第二层上可以对交易图进行混合。
+* 多亏了Grin社区成员，Bitcointalk上的[Grin页面](https://bitcointalk.org/index.php?topic=5090427.msg48928247#msg48928247)得到了更新。
+### 开发
+* 在grin代码库中，有109个待解决问题。在grin-wallet代码库中，有35个待解决问题。
+* grin代码库合并12个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有7名贡献者。
+* 十分感谢antiochp，他和hashmap、DavidBurkett一起进行了很长时间的研究，解决了Grin所遇到的一些奇怪的同步问题，而实际被捕获到的bug......有点令人兴奋。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 进入评议期的RFC：
+[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）、[改进钱包状态管理](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+* 已通过的RFC：
+[支付证明](https://github.com/mimblewimble/grin-rfcs/pull/31)（钱包开发小组）
+***
 ## （2019年11月26日）第74期
 grincon1：感谢那些参加了上周举行的Grin年度开发者大会的人，幻灯片和视频即将上传。同时，在[grincon网站](https://grincon.org/)上可以找到完整的会议视频。感谢QTUM和星火矿池对于grincon1的支持。
 ### 新闻
