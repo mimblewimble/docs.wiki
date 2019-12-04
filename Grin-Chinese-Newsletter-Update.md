@@ -21,6 +21,8 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 [节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）、[改进钱包状态管理](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
 * 已通过的RFC：
 [支付证明](https://github.com/mimblewimble/grin-rfcs/pull/31)（钱包开发小组）
+### 活动
+* 12月7日，Grin在美国劳德代尔堡（佛罗里达州东南沿海城市）举行[见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)。
 ***
 ## （2019年11月26日）第74期
 grincon1：感谢那些参加了上周举行的Grin年度开发者大会的人，幻灯片和视频即将上传。同时，在[grincon网站](https://grincon.org/)上可以找到完整的会议视频。感谢QTUM和星火矿池对于grincon1的支持。
