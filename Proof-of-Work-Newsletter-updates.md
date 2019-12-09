@@ -7,6 +7,22 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 
+# Dec 09 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [7 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-02..2019-12-08+) | [12 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-02..2019-12-08+) | 4 unique contributors
+* Lots of activity on the development side as we get ready for the v3.0.0 upgrade due January 15. Beta1 release for [node](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.1) and [wallet](https://github.com/mimblewimble/grin-wallet/releases/tag/v3.0.0-beta.1) were both cut last week, with code freeze due to occur this week.
+* In [last week's governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191203-meeting-governance.md): Grin forum & site update, Discussion re forum policies, Grincon1 evaluation, RFC review 
+* The [2019Q3 funding transparency report](https://github.com/mimblewimble/grin-pm/blob/master/financials/reports/funding_transparency_2019Q3.md) was published: Q3 was a low activity period in all financial aspects.
+* @shush, @DavidBurkett, and myself explored ideas for a trustless GrinJoin protocol over [several forum posts](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/29).
+* Merged RFCs:
+   * **[0006-payment-proofs](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0006-payment-proofs.md):** Support generating and validating payment proofs for sender-initiated (i.e. non-invoice) transactions.
+   * **[0007-node-api-v2](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0007-node-api-v2.md):** Create a v2 JSON-RPC API for the Node API.
+   * **[0008-wallet-state-management](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0008-wallet-state-management.md):** Improve wallet state management.
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).
+* Want to get involved? - Check out [Grin's Open Research Problems](https://grin.mw/open-research-problems)    
+* More Grin info [here](https://grinnews.substack.com).
+
+
 # Dec 02 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [12 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-25..2019-12-01+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-11-25..2019-12-01+) | 7 unique contributors
