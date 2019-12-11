@@ -13,6 +13,7 @@
 * [BitForex](https://www.bitforex.com/)
 * [TradeOgre](https://tradeogre.com/)
 * [BitcoinMeester](https://www.bitcoinmeester.nl/grin)
+* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
@@ -22,7 +23,6 @@
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
 * [GrinSwap](https://713.mw/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
 * [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
-* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
