@@ -45,7 +45,7 @@ Title|Description|
 |:---|:---|
 [TOR support](https://github.com/mimblewimble/grin-rfcs/pull/24) | Sending and receiving transaction slates using Hidden Services via the TOR network. 
 [Payment proofs](https://github.com/mimblewimble/grin-rfcs/pull/31) | Ability to prove to a recipient that a transaction was made. | 
-[Transaction update rework](https://github.com/mimblewimble/grin-wallet/issues/244) | 
+[Transaction update rework](https://github.com/mimblewimble/grin-wallet/issues/244) | Ensure wallet state updates are more robust and changes to how the UTXO set is scanned.
 
 Please refer to https://github.com/mimblewimble/grin-wallet/issues/262 for a precise list of all wallet changes and enhancements.
 
