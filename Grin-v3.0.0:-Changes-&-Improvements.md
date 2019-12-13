@@ -36,12 +36,18 @@ fix: split state validation status into kernel and rproof updates |
 
 
 ## Wallet improvements
+
+Generally, the v3.0.0 wallet can exchange transactions with v2.x.x series wallets, with a few small caveats around the use of new features. Please see the [wallet changes tracking issue](https://github.com/mimblewimble/grin-wallet/issues/262) for more detail.
+
+### Overview of new features
+
 Title|Description|
 |:---|:---|
 [TOR support](https://github.com/mimblewimble/grin-rfcs/pull/24) | Sending and receiving transaction slates using Hidden Services via the TOR network. 
 [Payment proofs](https://github.com/mimblewimble/grin-rfcs/pull/31) | Ability to prove to a recipient that a transaction was made. | 
 [Transaction update rework](https://github.com/mimblewimble/grin-wallet/issues/244) | 
-"data_dir" option has been broken | 
+
+Please refer to https://github.com/mimblewimble/grin-wallet/issues/262 for a precise list of all wallet changes and enhancements.
 
 ## FAQ
 
