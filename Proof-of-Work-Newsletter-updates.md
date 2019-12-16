@@ -7,6 +7,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 
+# Dec 16 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
+* Merged PRs: [7 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-09..2019-12-15+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-09..2019-12-15+) | 4 unique contributors
+* There's been code freeze for v3.0.0, full focus on producing the best possible release candidate in time for the scheduled upgrade. [Beta 2](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.2) was released earlier this week for the node. 
+* In [last week's development meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191210-meeting-development.md): v3.0.0 scope discussion & stakeholder communication doc.
+* With [Cuckatoo31+ rewards now at 51%](https://www.grin-forum.org/t/grin-is-now-more-asic-friendly-than-asic-resistant/6731), Grin is more ASIC Friendly than ASIC Resistant.
+* [Funding request](https://www.grin-forum.org/t/request-for-funding-yeastplume-jan-mar-2020/6703) from Yeastplume for Q12020.
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).
+* Want to get involved? - Check out [Grin's Open Research Problems](https://grin.mw/open-research-problems)    
+* More Grin info [here](https://grinnews.substack.com).
+
 # Dec 09 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [7 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-02..2019-12-08+) | [12 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-02..2019-12-08+) | 4 unique contributors
