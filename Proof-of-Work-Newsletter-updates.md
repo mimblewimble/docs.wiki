@@ -7,6 +7,17 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 
+# Dec 23 2019
+![status-draft](https://img.shields.io/badge/status-draft-yellow.svg)
+* Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | 2 unique contributors
+* In preparation for the network wide 3.0.0 upgrade, Grin's test net hard forked successfully and saw its [first 3.0.0 transaction](https://floonet.grinscan.net/block/298123).
+* In last week's [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191217-meeting-governance.md): Yeastplume's funding request was approved, Meetings were moved to Keybase, distribution of backup shares for grin.mw domain was agreed, and we rescheduled meetings during the holiday period.
+* [Grinnodes.org](https://grinnodes.org): Open source mapping of running Grin nodes, by @xbbdjj
+* Tmgox published their [transparency report for December 2019](https://github.com/0xb100d/TMGOX/blob/master/Transparency%20Report%20December%202019)
+* Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).
+* Want to get involved? - Check out [Grin's Open Research Problems](https://grin.mw/open-research-problems)    
+* More Grin info [here](https://grinnews.substack.com).
+
 # Dec 16 2019
 ![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [7 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-09..2019-12-15+) | [2 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-09..2019-12-15+) | 4 unique contributors
