@@ -10,7 +10,7 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 # Dec 23 2019
 ![status-draft](https://img.shields.io/badge/status-draft-yellow.svg)
 * Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | 2 unique contributors
-* In preparation for the network wide 3.0.0 upgrade, Grin's test net hard forked successfully and saw its [first 3.0.0 transaction](https://floonet.grinscan.net/block/298123).
+* In preparation for the network wide 3.0.0 upgrade, Grin's test net [hard forked successfully](https://www.grin-forum.org/t/floonet-hard-forked-this-morning/6766) and appears to be running smoothly so far.
 * [3.0.0-Beta3](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.3) was released for the node this week.
 * In last week's [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191217-meeting-governance.md): Yeastplume's funding request was approved, Meetings were moved to Keybase, distribution of backup shares for grin.mw domain was agreed, and we rescheduled meetings during the holiday period.
 * [Grinnodes.org](https://grinnodes.org): Open source mapping of running Grin nodes, by @xbbdjj
