@@ -14,6 +14,9 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 * In last week's [Governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191217-meeting-governance.md): Yeastplume's funding request was approved, Meetings were moved to Keybase, distribution of backup shares for grin.mw domain was agreed, and we rescheduled meetings during the holiday period.
 * [Grinnodes.org](https://grinnodes.org): Open source mapping of running Grin nodes, by @xbbdjj
 * Tmgox published their [transparency report for December 2019](https://github.com/0xb100d/TMGOX/blob/master/Transparency%20Report%20December%202019)
+* Merged RFCs:
+   * **0009-enable-faster-sync:** Enable faster txhashset sync by changing output MMR commitment
+   * **0010-online-transacting-via-tor:** Define standard for transacting via TOR
 * Grin is 100% funded by donations. Please support Grin development - [Donate now](https://grin-tech.org/general_funding).
 * Want to get involved? - Check out [Grin's Open Research Problems](https://grin.mw/open-research-problems)    
 * More Grin info [here](https://grinnews.substack.com).
