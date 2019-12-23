@@ -7,8 +7,11 @@ _Weekly updates we send to be included in the [Proof of Work](http://proofofwork
 
 ***
 
-# Dec 23 2019
+# Jan 06 2020
 ![status-draft](https://img.shields.io/badge/status-draft-yellow.svg)
+
+# Dec 23 2019
+![status-submitted](https://img.shields.io/badge/status-submitted-lightgrey.svg)
 * Merged PRs: [2 in /grin](https://github.com/mimblewimble/grin/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | [1 in /grin-wallet](https://github.com/mimblewimble/grin-wallet/pulls?utf8=✓&q=is%3Apr+is%3Amerged+merged%3A2019-12-16..2019-12-22+) | 2 unique contributors
 * In preparation for the network wide 3.0.0 upgrade, Grin's test net [hard forked successfully](https://www.grin-forum.org/t/floonet-hard-forked-this-morning/6766) and appears to be running smoothly so far.
 * [3.0.0-Beta3](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.3) was released for the node this week.
