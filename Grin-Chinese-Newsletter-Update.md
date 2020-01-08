@@ -2,6 +2,21 @@
 Weekly updates for Grin Chinese newsletter which is published by [头等仓](https://first.vip/).
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
+*** 
+## （2020年01月06日）第79期
+### 新闻
+* 正如大家所担心的那样，grin-tech.org这个老域名落入了不知名人士之手。请不要再信任这个网站，捐款地址只以grin-pm资源库列出的地址为准。
+### 开发
+* 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有25个待解决问题。
+* grin代码库合并2个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有1名贡献者。
+### 治理
+* 开发和治理会议现已转移至Keybase，以提高Keybase社区在官网上的可见性。
+* lehnberg提交的2020年[第一季度资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-jan-mar-2020/6767)受到了异议，论坛中的一些成员对他的提案提出了质疑。这一提案将在1月14日的治理会议上进行决议，欢饮社区人士的参与。
+* Grin网站添加了[社区](https://grin.mw/community)和[治理](https://grin.mw/governance)部分。
+* Grin[第四季度财报发布](https://github.com/mimblewimble/grin-pm/blob/master/financials/reports/funding_transparency_2019Q4.md)。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
 ***
 ## （2019年12月23日）第78期
 ### 新闻
