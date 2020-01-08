@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年12月23日）第78期
+### 新闻
+* [Grinnodes.org](https://grinnodes.org/)：一个记录Grin节点数据的网站，由社区成员@xbbdjj提供。
+* TMGOX发布2019年[12月财务透明报告](https://twitter.com/TMGOX/status/1208590955692969984)，并向Grin基金会捐赠0.28 BTC。
+* QTUM和Beam的研究人员在Grin论坛中讨论[机密资产提案](https://www.grin-forum.org/t/improvement-proposal-confidential-assets/6735/2)。
+### 开发
+* 在grin代码库中，有111个待解决问题。在grin-wallet代码库中，有24个待解决问题。
+* grin代码库合并2个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有2名贡献者。
+* [Beta 3](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.3)已于上周发布。
+* Grin的测试网Floonet[成功完成硬分叉](https://www.grin-forum.org/t/floonet-hard-forked-this-morning/6766)，目前为止一切进展顺利。
+### 治理
+* 开发和治理会议现在已经转移到Keybase中进行。
+* lehnberg提交2020年第一季度[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-jan-mar-2020/6767)。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 进入评议期的RFC：
+[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+***
 ## （2019年12月17日）第77期
 ### 新闻
 * C31算法的[挖矿奖励比例达51%](https://www.grin-forum.org/t/grin-is-now-more-asic-friendly-than-asic-resistant/6731)，Grin挖矿对ASIC矿机愈发友好。
