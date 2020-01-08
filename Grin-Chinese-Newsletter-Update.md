@@ -3,18 +3,31 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年12月17日）第77期
+### 新闻
+* C31算法的[挖矿奖励比例达51%](https://www.grin-forum.org/t/grin-is-now-more-asic-friendly-than-asic-resistant/6731)，Grin挖矿对ASIC矿机愈发友好。
+### 开发
+* 在grin代码库中，有110个待解决问题。在grin-wallet代码库中，有24个待解决问题。
+* grin代码库合并7个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有4名贡献者。
+* v3.0.0的代码已冻结，现将注意力集中在为计划中的网络升级生成最佳发布候选版本上。[Beta 2](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.2)已于上周发布。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 进入评议期的RFC：
+[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+***
 ## （2019年12月09日）第76期
 ### 新闻
-* Pieter Wuille在Reddit的比特币板块的一篇帖子中详细介绍了关于Mimblewimble、机密交易、比特币环境下的扩展区块的详细文章，值得一读。
+* Pieter Wuille在Reddit的比特币板块的一篇帖子中详细介绍了关于Mimblewimble、机密交易、比特币环境下的扩展区块的详细[文章](https://www.reddit.com/r/Bitcoin/comments/e65vdf/comment/f9olxfy)，值得一读。
 ### 开发
 * 在grin代码库中，有108个待解决问题。在grin-wallet代码库中，有22个待解决问题。
 * grin代码库合并7个改进代码请求，grin-wallet代码库合并12个改进代码请求，共有4名贡献者。
 * Grin v3.0.0 Beta1发布。
 * yeastplume发布每周状态更新。
-* 点击此处查看社区关于去信任GrinJoin协议的各种想法。
+* 点击此处查看社区关于去信任GrinJoin协议的各种[想法](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/29)。
 ### 治理
-* Grin 2019年第三季度财务报告发布：第三季度财务的各个方面的活跃度都很低。
-* 上周的治理会议讨论了Grin论坛和网站更新、grincon1会议评估、RFC审查等。
+* Grin 2019年[第三季度财务报告](https://github.com/mimblewimble/grin-pm/blob/master/financials/reports/funding_transparency_2019Q3.md)发布：第三季度财务的各个方面的活跃度都很低。
+* 上周的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191203-meeting-governance.md)讨论了Grin论坛和网站更新、grincon1会议评估、RFC审查等。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
