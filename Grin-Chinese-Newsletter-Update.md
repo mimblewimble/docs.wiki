@@ -3,6 +3,26 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 ***
+## （2019年12月09日）第76期
+### 新闻
+* Pieter Wuille在Reddit的比特币板块的一篇帖子中详细介绍了关于Mimblewimble、机密交易、比特币环境下的扩展区块的详细文章，值得一读。
+### 开发
+* 在grin代码库中，有108个待解决问题。在grin-wallet代码库中，有22个待解决问题。
+* grin代码库合并7个改进代码请求，grin-wallet代码库合并12个改进代码请求，共有4名贡献者。
+* Grin v3.0.0 Beta1发布。
+* yeastplume发布每周状态更新。
+* 点击此处查看社区关于去信任GrinJoin协议的各种想法。
+### 治理
+* Grin 2019年第三季度财务报告发布：第三季度财务的各个方面的活跃度都很低。
+* 上周的治理会议讨论了Grin论坛和网站更新、grincon1会议评估、RFC审查等。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 进入评议期的RFC：
+[实现更快的同步](https://github.com/mimblewimble/grin-rfcs/pull/29)（钱包开发小组）、[通过TOR隐藏服务进行在线交易](https://github.com/mimblewimble/grin-rfcs/pull/24)（钱包开发小组）
+* 已通过的RFC：
+[节点API v2](https://github.com/mimblewimble/grin-rfcs/pull/28)（节点开发小组）、[改进钱包状态管理](https://github.com/mimblewimble/grin-rfcs/pull/30)（钱包开发小组）
+***
 ## （2019年12月03日）第75期
 ### 新闻
 * grincon1会议的[幻灯片和视频](https://github.com/mimblewimble/grin-pm#grincon1)已发布。
