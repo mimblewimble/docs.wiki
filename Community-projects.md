@@ -82,7 +82,6 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
 * [Vite Grin Mobile Wallet](https://app.vite.net/?utm_source=grin) A open-sourced multi-crypto HD mobile wallet supporting GRIN! In addition to all native GRIN transactions (transaction file, HTTP address), Vite Grin Mobile Wallet supports a unique way of transferring through VITE address where the receiver is not required online at all. At the time being, Vite Grin Mobile Wallet iOS version is formally released while Android will come soon. Source code can be found at [here](https://github.com/vitelabs/vite-app-ios). Telegram support link [click me](https://t.me/vite_en)
 * [Grin++](https://grinplusplus.github.io), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Supports Windows, MacOS, and Linux.
-* [Diagon Alley](http://diagonalley.io/) is an Electron wallet for Grin
 * [Wimble](https://github.com/nijynot/wimble) is a wallet designed specifically for Grin, supports MacOS only at the moment. `Beta`
 
 #### Obsolete
