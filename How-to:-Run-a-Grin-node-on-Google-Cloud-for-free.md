@@ -28,7 +28,7 @@ The only requirement is that you are willing to sign up for a Google Cloud accou
 # Provisioning an instance
 From the cloud shell, run the following command to create `grin-node1`, an always free-compatible instance running Linux Debian 9:
 ```
-gcloud beta compute instances create grin-node1 --zone=us-east1-b --machine-type=f1-micro --tags=grin-node --image=debian-9-stretch-v20191014 --image-project=debian-cloud --boot-disk-size=10GB --boot-disk-type=pd-standard --boot-disk-device-name=grin-disk1
+gcloud beta compute instances create grin-node1 --zone=us-east1-b --machine-type=f1-micro --tags=grin-node --image=debian-10-buster-v20191210 --image-project=debian-cloud --boot-disk-size=30GB --boot-disk-type=pd-standard --boot-disk-device-name=grin-disk1
 ```
 
 # Building
@@ -55,9 +55,10 @@ Next install all dependencies:
 * ncurse
 * zlibs
 * openssl 
+* tor
 
 ```
-sudo apt-get install clang cmake libncurses5-dev libncursesw5-dev zlib1g-dev libssl-dev
+sudo apt-get install clang cmake libncurses5-dev libncursesw5-dev zlib1g-dev libssl-dev tor
 ```
 
 Install rust:
