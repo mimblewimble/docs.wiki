@@ -1,7 +1,7 @@
 Grin related events all around the world. Feel free to add your Meetup or conference here.
 
 # Upcoming events
-* Nov 22, Berlin, DE: [grincon1 - help organize](https://www.grin-forum.org/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)
+* Nov 22, Berlin, DE: [grincon1 - help organize](https://forum.grin.mw/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)
 
 # Past events
 
