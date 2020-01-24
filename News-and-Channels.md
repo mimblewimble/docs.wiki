@@ -10,7 +10,7 @@
 * [GrinUp](http://grinup.io) (Chinese)
 
 # Forums
-* [Grin Main Forum](https://www.grin-forum.org/)
+* [Grin Main Forum](https://forum.grin.mw/)
 * [Mimblewimble subreddit](https://www.reddit.com/r/mimblewimble)
 * [Grin subreddit](https://www.reddit.com/r/grin)
 
