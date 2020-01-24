@@ -94,7 +94,7 @@ and many more in the [mimblewimble](https://github.com/mimblewimble) github org.
 
 Chat: https://gitter.im/grin_community/
 
-Forum: https://www.grin-forum.org/
+Forum: https://forum.grin.mw/
 
 Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 
@@ -174,7 +174,7 @@ No smart contracts but we can still support [some logic](https://github.com/mimb
 
 8. Support for mutiple kinds of coins on one blockchain? (waves for example)
 
-Not at the moment, but we may support [Confidential Assets](https://www.grin-forum.org/t/confidential-assets/1217) in the future.
+Not at the moment, but we may support [Confidential Assets](https://forum.grin.mw/t/confidential-assets/1217) in the future.
 
 9. How many transaction types?
 
