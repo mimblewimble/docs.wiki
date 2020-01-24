@@ -21,7 +21,7 @@ If you're a... |...please ensure that you...|
 ### Breaking changes
 Title|Description|
 |:---|:---|
-[**New GPU-targeted proof of work**](https://github.com/mimblewimble/grin/pull/3136) | Cuckaroom, details [here](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/).
+[**New GPU-targeted proof of work**](https://github.com/mimblewimble/grin/pull/3136) | Cuckaroom, details [here](https://forum.grin.mw/t/next-pow-cuckaroom-unveiled-at-grincon1/).
 **Enable faster sync** | 
 
 ## Node improvements
@@ -64,7 +64,7 @@ No, it's a network upgrade, and the network is not expected to split.
 
 Title|URL|
 |:---|:---|
-Communication timelines | https://www.grin-forum.org/t/grin-v3-0-0-hard-fork-upgrade-jan-2020/6036
+Communication timelines | https://forum.grin.mw/t/grin-v3-0-0-hard-fork-upgrade-jan-2020/6036                       
 Planning issue | https://github.com/mimblewimble/grin-pm/issues/204
 Node Milestone | https://github.com/mimblewimble/grin/milestone/15
 Wallet Milsetone | https://github.com/mimblewimble/grin-wallet/milestone/6
