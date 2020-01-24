@@ -68,11 +68,11 @@ No.
 
 #### What are the requirements for mining?
 - A GPU with >3.7 GB of very fast DRAM is the best bet, like the 1080TI. But don't invest Grin-specific equipment yet! There's not even a final beta released, and much can still change.
-- https://www.grin-forum.org/t/best-gpu-for-mining-grin/1654/2
+- https://forum.grin.mw/t/best-gpu-for-mining-grin/1654/2
 
 #### How does mining work?
 - https://github.com/mimblewimble/docs/wiki/how-to-mine-grin
-- https://www.grin-forum.org/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732
+- https://forum.grin.mw/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732
 
 ### I’m running a grin node, it seems like I’m synced, but I’m not mining anything, why is that?
 You need to clone, build, and run [grin-miner](https://github.com/mimblewimble/grin-miner) separately from your [grin](https://github.com/mimblewimble/grin) node in order to mine.
@@ -168,7 +168,7 @@ These are transaction fees. You get paid for including a transaction into a bloc
 https://github.com/mimblewimble/grin/wiki/Grin-and-MimbleWimble-vs-ZCash
 
 #### Is Grin quantum safe? 
-See [this](https://www.grin-forum.org/t/tx-graph-confidentiality/1260/6) conversation.
+See [this](https://forum.grin.mw/t/tx-graph-confidentiality/1260/6) conversation.
 
 #### Where can I learn more about the privacy-preserving properties of Grin?
 See the [privacy primer](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer)
@@ -184,4 +184,4 @@ That's great!
 #### How can I understand what's currently being worked on?
 * Look at the [open pull requests](https://github.com/mimblewimble/grin/pulls).
 * There is a bi-weekly dev meeting every other Tuesday at 15:00 UTC (on odd-numbered weeks) on the `/dev` channel on Gitter. Feel free to listen in. Notes from these meetings are checked into [grin-pm](https://github.com/mimblewimble/grin-pm/tree/master/notes).
-* @yeastplume is publishing a [weekly progress update](https://www.grin-forum.org/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
+* @yeastplume is publishing a [weekly progress update](https://forum.grin.mw/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
