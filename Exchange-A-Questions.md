@@ -47,7 +47,7 @@
    * Amount spent on marketing & promotion: $0
 
 ## 5. Community
-1. [Forum](https://www.grin-forum.org)
+1. [Forum](https://forum.grin.mw)
 1. Main project chat is on Gitter:
    * [Lobby](https://gitter.im/grin_community/Lobby)
    * [Dev](https://gitter.im/grin_community/dev)
@@ -98,7 +98,7 @@
 ## 9. Commercial / Partnerships
 1. The project has no partnerships.
 1. All donations received come with no strings attached. Donors cannot exert influence over the project. More info [here](https://grin-tech.org/funding).
-1. Grin does not comment on other projects, in general. A statement about other mimblewimble projects can be found [here](https://www.grin-forum.org/t/on-alternative-mimblewimble-projects/773).
+1. Grin does not comment on other projects, in general. A statement about other mimblewimble projects can be found [here](https://forum.grin.mw/t/on-alternative-mimblewimble-projects/773).
 1. Grin does not offer perfect privacy, see details [here](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer). It's a functional implementation with good privacy capabilities, especially when factors like usability, scalability, and overall performance has been taken into account.
 1. With regards to **exchange integrations**, this was discussed in a [recent governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190117-meeting-governance.md#7-exchange-integrations). In general, we welcome any serious exchange to list the coin. We do not approach exchanges ourselves, and we do not make applications to be listed. We do not pay listing fees. Thus far we've have had conversations with 10+ exchanges, ranging from the small and relatively unknown, to the most known and well established actors in the industry.
 
