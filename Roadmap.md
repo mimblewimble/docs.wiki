@@ -12,7 +12,7 @@ This document outlines items and timelines for known deliverables for Grin. By d
 * Conclude scoping, planning, and implementation work ahead of network upgrade
 ##  2020
 ### Q1 
-* Conduct Scheduled Hard Fork upgrade to [Grin v3.0](https://www.grin-forum.org/t/grin-v3-0-0-hard-fork-upgrade-jan-2020/6036/4)
+* Conduct Scheduled Hard Fork upgrade to [Grin v3.0](https://forum.grin.mw/t/grin-v3-0-0-hard-fork-upgrade-jan-2020/6036/4)
 ### Q2
 * Conclude scoping, planning, and implementation work ahead of network upgrade
 ### Q3
