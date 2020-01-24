@@ -60,7 +60,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [GrinCoin](https://www.grincoin.pl/)
 * [GrinMint](https://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/) ([Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876))
 * [GrinPool.co](https://grinpool.co)
-* [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi)
+* [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi) closed on 2019-12-31
 * [LeafPool](https://grin.leafpool.com/)
 * [Luxor](https://grin.luxor.tech/)
 * [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
