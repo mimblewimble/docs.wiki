@@ -63,7 +63,7 @@ Mainnet is the [production release](https://github.com/mimblewimble/grin/release
 
 ## Future directions
 
-See https://www.grin-forum.org/t/much-of-the-technology-behind-grin/127 for a baseline from around Testnet 1.
+See https://forum.grin.mw/t/much-of-the-technology-behind-grin/127 for a baseline from around Testnet 1.
 
 Grin already has time-locked transactions (even with switch commitments and that stuff ripped out?) so maybe no need to look more at Nargle's private locktimed transactions construction? https://lists.launchpad.net/mimblewimble/msg00426.html
 
