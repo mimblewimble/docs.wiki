@@ -11,7 +11,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * grin代码库合并2个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有1名贡献者。
 ### 治理
 * 开发和治理会议现已转移至Keybase，以提高Keybase社区在官网上的可见性。
-* lehnberg提交的2020年[第一季度资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-jan-mar-2020/6767)受到了异议，论坛中的一些成员对他的提案提出了质疑。这一提案将在1月14日的治理会议上进行决议，欢饮社区人士的参与。
+* lehnberg提交的2020年[第一季度资金申请提案](https://forum.grin.mw/t/request-for-funding-lehnberg-jan-mar-2020/6767)受到了异议，论坛中的一些成员对他的提案提出了质疑。这一提案将在1月14日的治理会议上进行决议，欢饮社区人士的参与。
 * Grin网站添加了[社区](https://grin.mw/community)和[治理](https://grin.mw/governance)部分。
 * Grin[第四季度财报发布](https://github.com/mimblewimble/grin-pm/blob/master/financials/reports/funding_transparency_2019Q4.md)。
 ### RFC
@@ -22,15 +22,15 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ### 新闻
 * [Grinnodes.org](https://grinnodes.org/)：一个记录Grin节点数据的网站，由社区成员@xbbdjj提供。
 * TMGOX发布2019年[12月财务透明报告](https://twitter.com/TMGOX/status/1208590955692969984)，并向Grin基金会捐赠0.28 BTC。
-* QTUM和Beam的研究人员在Grin论坛中讨论[机密资产提案](https://www.grin-forum.org/t/improvement-proposal-confidential-assets/6735/2)。
+* QTUM和Beam的研究人员在Grin论坛中讨论[机密资产提案](https://forum.grin.mw/t/improvement-proposal-confidential-assets/6735/2)。
 ### 开发
 * 在grin代码库中，有111个待解决问题。在grin-wallet代码库中，有24个待解决问题。
 * grin代码库合并2个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有2名贡献者。
 * [Beta 3](https://github.com/mimblewimble/grin/releases/tag/v3.0.0-beta.3)已于上周发布。
-* Grin的测试网Floonet[成功完成硬分叉](https://www.grin-forum.org/t/floonet-hard-forked-this-morning/6766)，目前为止一切进展顺利。
+* Grin的测试网Floonet[成功完成硬分叉](https://forum.grin.mw/t/floonet-hard-forked-this-morning/6766)，目前为止一切进展顺利。
 ### 治理
 * 开发和治理会议现在已经转移到Keybase中进行。
-* lehnberg提交2020年第一季度[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-jan-mar-2020/6767)。
+* lehnberg提交2020年第一季度[资金申请提案](https://forum.grin.mw/t/request-for-funding-lehnberg-jan-mar-2020/6767)。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
@@ -39,7 +39,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ***
 ## （2019年12月17日）第77期
 ### 新闻
-* C31算法的[挖矿奖励比例达51%](https://www.grin-forum.org/t/grin-is-now-more-asic-friendly-than-asic-resistant/6731)，Grin挖矿对ASIC矿机愈发友好。
+* C31算法的[挖矿奖励比例达51%](https://forum.grin.mw/t/grin-is-now-more-asic-friendly-than-asic-resistant/6731)，Grin挖矿对ASIC矿机愈发友好。
 ### 开发
 * 在grin代码库中，有110个待解决问题。在grin-wallet代码库中，有24个待解决问题。
 * grin代码库合并7个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有4名贡献者。
@@ -58,7 +58,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * grin代码库合并7个改进代码请求，grin-wallet代码库合并12个改进代码请求，共有4名贡献者。
 * Grin v3.0.0 Beta1发布。
 * yeastplume发布每周状态更新。
-* 点击此处查看社区关于去信任GrinJoin协议的各种[想法](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/29)。
+* 点击此处查看社区关于去信任GrinJoin协议的各种[想法](https://forum.grin.mw/t/yo-dawg-i-heard-you-like-coinjoins/5296/29)。
 ### 治理
 * Grin 2019年[第三季度财务报告](https://github.com/mimblewimble/grin-pm/blob/master/financials/reports/funding_transparency_2019Q3.md)发布：第三季度财务的各个方面的活跃度都很低。
 * 上周的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191203-meeting-governance.md)讨论了Grin论坛和网站更新、grincon1会议评估、RFC审查等。
@@ -74,8 +74,8 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ### 新闻
 * grincon1会议的[幻灯片和视频](https://github.com/mimblewimble/grin-pm#grincon1)已发布。
 * Wired写了一篇关于[匿名币面临的隐私问题](https://www.wired.com/story/harry-pottery-cryptocurrency-privacy-zcash-monero/)的文章，写的客观有理。
-* joltz，/grin-security资源库的创建者及安全联系人，分享了关于[Grin和其他加密货币的匿名性](https://www.grin-forum.org/t/some-thoughts-on-privacy/6581)的一些看法。
-* DavidBurkett公布了第一个[GrinJoin交易](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296/19)：9种不同的交易通过TOR发送到GrinJoin服务器中，并在被发送至p2p网络之前进行混合。要使其成为不受信任的设置，还需要进一步的工作，但是这是一个很好的示例，展示了在Grin的第二层上可以对交易图进行混合。
+* joltz，/grin-security资源库的创建者及安全联系人，分享了关于[Grin和其他加密货币的匿名性](https://forum.grin.mw/t/some-thoughts-on-privacy/6581)的一些看法。
+* DavidBurkett公布了第一个[GrinJoin交易](https://forum.grin.mw/t/yo-dawg-i-heard-you-like-coinjoins/5296/19)：9种不同的交易通过TOR发送到GrinJoin服务器中，并在被发送至p2p网络之前进行混合。要使其成为不受信任的设置，还需要进一步的工作，但是这是一个很好的示例，展示了在Grin的第二层上可以对交易图进行混合。
 * 多亏了Grin社区成员，Bitcointalk上的[Grin页面](https://bitcointalk.org/index.php?topic=5090427.msg48928247#msg48928247)得到了更新。
 ### 开发
 * 在grin代码库中，有109个待解决问题。在grin-wallet代码库中，有35个待解决问题。
@@ -94,12 +94,12 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ## （2019年11月26日）第74期
 grincon1：感谢那些参加了上周举行的Grin年度开发者大会的人，幻灯片和视频即将上传。同时，在[grincon网站](https://grincon.org/)上可以找到完整的会议视频。感谢QTUM和星火矿池对于grincon1的支持。
 ### 新闻
-* The Block对上周关于Mimblewimble的流言和声明与lehnberg进行了访谈，点击[此处](https://www.grin-forum.org/t/my-full-response-to-the-blocks-questions/6566/)查看具体内容。
+* The Block对上周关于Mimblewimble的流言和声明与lehnberg进行了访谈，点击[此处](https://forum.grin.mw/t/my-full-response-to-the-blocks-questions/6566/)查看具体内容。
 * 在上周关于Mimblewimble协议的所有文章中，或许[CoinTelegraph](https://cointelegraph.com/news/grins-mimblewimble-privacy-model-under-threat-after-alleged-break-in)的文章获得了“最奇葩标题”奖，他们“实际上尝试研究了这个话题”。
 ### 开发
 * 在grin代码库中，有105个待解决问题。在grin-wallet代码库中，有34个待解决问题。
 * grin代码库合并3个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有3名贡献者。
-* tromp在grincon1会议中介绍了新的对GPU友好的算法：[Cuckaroom](https://www.grin-forum.org/t/next-pow-cuckaroom-unveiled-at-grincon1/6605/)。
+* tromp在grincon1会议中介绍了新的对GPU友好的算法：[Cuckaroom](https://forum.grin.mw/t/next-pow-cuckaroom-unveiled-at-grincon1/6605/)。
 ### 治理
 * 上周的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191119-meeting-governance.md)讨论了论坛迁移、开放的研究问题和RFC路线图。
 * Grin的[支出和收入日志](https://github.com/mimblewimble/grin-pm/pull/222)即将更新。
@@ -136,7 +136,7 @@ grincon1：感谢那些参加了上周举行的Grin年度开发者大会的人�
 ## （2019年11月12日）第72期
 Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进行报名。本次会议由星火矿池赞助。
 ### 新闻
-* 万分感谢匿名人士对Grin基金会的[50 BTC捐赠](https://www.grin-forum.org/t/donation-to-the-grin-general-fund-nov-11/6446)，这些BTC于2010年被挖出。核心团队非常感激他的帮助，并将合理使用这些资金。
+* 万分感谢匿名人士对Grin基金会的[50 BTC捐赠](https://forum.grin.mw/t/donation-to-the-grin-general-fund-nov-11/6446)，这些BTC于2010年被挖出。核心团队非常感激他的帮助，并将合理使用这些资金。
 ### 开发
 * 在grin代码库中，有103个待解决问题。在grin-wallet代码库中，有32个待解决问题。
 * grin代码库合并1个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有1名贡献者。
@@ -151,8 +151,8 @@ Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进�
 ***
 ## （2019年11月5日）第71期
 ### 新闻
-* grincon1的演讲日程已[发布](https://www.grin-forum.org/t/grincon1-tentative-program-schedule/6384/)，演讲的主题非常广泛。
-* 参加[Grin 2020路线图规划](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)的最后一次机会——请在11月10日前分享你的想法。
+* grincon1的演讲日程已[发布](https://forum.grin.mw/t/grincon1-tentative-program-schedule/6384/)，演讲的主题非常广泛。
+* 参加[Grin 2020路线图规划](https://forum.grin.mw/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)的最后一次机会——请在11月10日前分享你的想法。
 * 最新一期的[Grin Talk](https://www.youtube.com/watch?v=J37rUzQZ64k)邀请了莱特币的李启威。
 * 李启威宣布[莱特币基金会将支持Grin++的持续开发](https://twitter.com/satoshilite/status/1189440027257737217?s=21)，DavidBurkett将领导将MW扩展区块集成到莱特币的工作。
 ### 开发
@@ -169,8 +169,8 @@ Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进�
 ***
 ## （2019年10月28日）第70期
 ### 新闻
-* 点击[此处](https://www.grin-forum.org/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)参与Grin 2020年路线图计划，谈谈你对此的看法，截至11月10日。
-* 点击[此处](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)提交成为grincon1会议演讲者的提案。
+* 点击[此处](https://forum.grin.mw/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/)参与Grin 2020年路线图计划，谈谈你对此的看法，截至11月10日。
+* 点击[此处](https://forum.grin.mw/t/grincon1-call-for-presenters/6250)提交成为grincon1会议演讲者的提案。
 * [Grin南佛罗里达见面会](https://www.meetup.com/Grin-USA-Meetup-Group/events/265900026/)将于12月7日在劳德代尔堡举行。
 * 新一期的[Grin Talk](https://www.youtube.com/watch?v=ElHFi78Hj58)的参与成员为门罗社区的Diego Salazar。
 * 中国社区上线支持grin付款的[网络商店](https://grin.fan/shop/)。
@@ -179,9 +179,9 @@ Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进�
 ### 开发
 * 在grin代码库中，有104个待解决问题。在grin-wallet代码库中，有30个待解决问题。
 * grin代码库合并2个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有1名贡献者。
-* [Grin 2.1.0](https://www.grin-forum.org/t/grin-grin-wallet-2-1-0-released/6308)已发布。
+* [Grin 2.1.0](https://forum.grin.mw/t/grin-grin-wallet-2-1-0-released/6308)已发布。
 * [Grin 3.0.0](https://github.com/mimblewimble/grin-pm/issues/204)发布计划：这是提交范围建议的最后机会。
-* Yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-oct-to-dec-19/6211/5)。
+* Yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-oct-to-dec-19/6211/5)。
 ### 治理
 * 帮助Grin定义[开放的研究问题](https://github.com/mimblewimble/docs/wiki/Grin-Open-Research-Problems)，向研究人员和学术机构寻求帮助。
 * 上次的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191022-meeting-governance.md)讨论了路线图计划、网页更新、Grin开放问题研究。
@@ -193,8 +193,8 @@ Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进�
 ***
 ## （2019年10月22日）第69期
 ### 新闻
-* 点击此处申请成为grincon1柏林会议的[演讲者](https://www.grin-forum.org/t/grincon1-call-for-presenters/6250)。
-* Grin[第二次安全审计结果](https://www.grin-forum.org/t/grin-security-audit-2-results/6264)已经公布。感谢Coinspect和Grin开发人员的付出，也很感谢所有使Grin审计成为可能的捐助者。
+* 点击此处申请成为grincon1柏林会议的[演讲者](https://forum.grin.mw/t/grincon1-call-for-presenters/6250)。
+* Grin[第二次安全审计结果](https://forum.grin.mw/t/grin-security-audit-2-results/6264)已经公布。感谢Coinspect和Grin开发人员的付出，也很感谢所有使Grin审计成为可能的捐助者。
 * 10月20日是Grin成立的[第三个周年](https://twitter.com/TMGOX/status/1186095391546191873)，希望Grin能使你感到骄傲，Ignotus。
 * kargakis在布拉格的HCPP19会议中[介绍了Grin](https://www.youtube.com/watch?v=NShVKX6Ra7Y)。
 * lolliedieb接受[Grin Talk的采访](https://www.youtube.com/watch?v=0KdNsBsprqg)。
@@ -206,7 +206,7 @@ Grin年度会议grincon1将于11月22日在柏林c-base举行，点击此处进�
 * grin代码库合并2个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有3名贡献者。
 * 在[grin-wallet beta5](https://github.com/mimblewimble/grin-wallet/releases/tag/v2.1.0-beta.5)之后，所有的问题都解决了。Grin v2.1.0即将发布——很可能在这篇周报发布后的几天内发布。
 * 点击[此处](https://github.com/mimblewimble/grin-pm/issues/204)查看Grin v3.0.0发布计划。
-* 合并[在TOR隐藏服务上构建交易](https://www.grin-forum.org/t/grin-wallet-experimental-tor-integration/6233)的提案。改善了交易构建过程中的隐私性，生成接收地址，解决端口转发/ NAT遍历需求。
+* 合并[在TOR隐藏服务上构建交易](https://forum.grin.mw/t/grin-wallet-experimental-tor-integration/6233)的提案。改善了交易构建过程中的隐私性，生成接收地址，解决端口转发/ NAT遍历需求。
 * 上次的开发会议中讨论了安全审计结果的发布日期、2.1.0版本、3.0.0发布计划和版本打包。
 ### RFC
 * 草案：
@@ -250,7 +250,7 @@ Grin 2.1.0-beta 3发布。
 * 上一次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20191001-meeting-development.md)讨论了v2.1.0之后的计划和分支，TOR的概念证明，以及是否应该为所有的交易存储多余的内核。
 ### 治理
 * Grin官网已暂时移至[grin.mw](https://grin.mw/)。同时，团队正努力争取先前域名的控制权，更多细节请点击此处查看。
-* Lehnberg提交[资金申请提案](https://www.grin-forum.org/t/request-for-funding-lehnberg-oct-jan-2019-20/6165)，将在下次的治理会议中讨论。
+* Lehnberg提交[资金申请提案](https://forum.grin.mw/t/request-for-funding-lehnberg-oct-jan-2019-20/6165)，将在下次的治理会议中讨论。
 ### RFC
 * （同上期）
 ***
@@ -265,7 +265,7 @@ Grin 2.1.0-beta 3发布。
   · 正式版预计发布日期：10月14日
   · 里程碑：[节点](https://github.com/mimblewimble/grin/milestone/14)｜[钱包](https://github.com/mimblewimble/grin-wallet/milestone/5)
 新版本的开发正在进行中，里程碑中的所有问题都已经解决，且节点的初始测试版已于上周发布。预计本周将按计划发布更新的测试版。 
-* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/40)。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/40)。
 * [TOR隐藏服务](https://github.com/mimblewimble/grin-wallet/pull/226)的实验被引入到grin-wallet中。
 ### 治理
 * 在上次的治理会议中，重新设计网页的计划得到了审查，团队就如何发布安全审计结果的流程达成了一致，并对雇佣密码员的提案进行了评估。
@@ -275,7 +275,7 @@ Grin 2.1.0-beta 3发布。
 ## （2019年9月23日）第65期
 ### 新闻
 * 中国社区“古灵阁（Gringotts）”发起[“Grin全节点日”](https://mp.weixin.qq.com/s?__biz=MzAwMzk0NTQ3Mg==&mid=2247483754&idx=1&sn=b1c357c9fca4d5d0e856a64b5788ddd5&chksm=9b322405ac45ad13659ae5555fe50b47a2bb956f6ca6806852d912c50ba2630cfe81a13c532b&token=922184680&lang=zh_CN#rd)，鼓励更多用户在每个月的15号运行全节点，可以参与Grin的生态及成长。
-* 点击[此处](https://www.grin-forum.org/t/first-grin-asic-ads-in-conference/6125)查看阿瓦隆关于Grin G1 Asic矿机的一些宣传图片。
+* 点击[此处](https://forum.grin.mw/t/first-grin-asic-ads-in-conference/6125)查看阿瓦隆关于Grin G1 Asic矿机的一些宣传图片。
 ### 开发
 * 在grin代码库中，有98个待解决问题。在grin-wallet代码库中，有32个待解决问题。
 * grin代码库合并5个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有3名贡献者。
@@ -284,8 +284,8 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 上次的[开发会议纪要](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190917-meeting-development.md)：v2.1.0开发进入正轨，审计结果已确定，决定添加security canary，因此从安全联系人列表中移除Igno，讨论了处于开放阶段的RFC。
 * 团队正在整理关于[mixnet和ACN（Anonymous Communication Networks）](https://github.com/lehnberg/mixnet-and-acn-research)的研究论文。
 ### 治理
-* [筹款子团队](https://www.grin-forum.org/t/announcing-the-fundraising-subteam/6114)成立，由nass牵头为Grin的长期持续发展筹集资金。
-* [grin-security](https://www.grin-forum.org/t/announcing-the-grin-security-repo/6105)资源库成立，用于追踪密钥、事件、审计、canary等信息。
+* [筹款子团队](https://forum.grin.mw/t/announcing-the-fundraising-subteam/6114)成立，由nass牵头为Grin的长期持续发展筹集资金。
+* [grin-security](https://forum.grin.mw/t/announcing-the-grin-security-repo/6105)资源库成立，用于追踪密钥、事件、审计、canary等信息。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
@@ -297,15 +297,15 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 ## （2019年9月16日）第64期
 ### 新闻
 * Ironbelly发布[安卓beta版](https://ironbelly.app/2019/09/14/android-release.html)。
-* [Grin社区子团队](https://www.grin-forum.org/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)建立，快加入该团队并帮助组织grincon1吧。
-* Gary宣布[分叉grin代码](https://www.grin-forum.org/t/a-new-journey-with-mimblewimble/6058)，成立稳定币项目Gotts。为专注新项目，Gary将从Grin核心团队中辞职，但将继续为这个项目做出贡献。
+* [Grin社区子团队](https://forum.grin.mw/t/announcing-the-grin-community-subteam-help-organise-grincon1/6080)建立，快加入该团队并帮助组织grincon1吧。
+* Gary宣布[分叉grin代码](https://forum.grin.mw/t/a-new-journey-with-mimblewimble/6058)，成立稳定币项目Gotts。为专注新项目，Gary将从Grin核心团队中辞职，但将继续为这个项目做出贡献。
 ### 开发
 * 在grin代码库中，有99个待解决问题。在grin-wallet代码库中，有31个待解决问题。
 * grin代码库合并9个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有5名贡献者。
-* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/39)。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/39)。
 ### 治理
 * 上次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190910-meeting-governance.md)讨论了grincon1，社区和中立子团队的建立。
-* [雇佣全职密码学家](https://www.grin-forum.org/t/request-for-funding-jrandomcryptographer/6056/)的提案将在下一次的治理会议中讨论。
+* [雇佣全职密码学家](https://forum.grin.mw/t/request-for-funding-jrandomcryptographer/6056/)的提案将在下一次的治理会议中讨论。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
@@ -316,15 +316,15 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 ***
 ## （2019年9月9日）第63期
 ### 新闻
-* 点击此处查看[Grin v3.0.0硬分叉](https://www.grin-forum.org/t/grin-v3-0-0-upgrade-jan-2020/6036)的初步信息。
+* 点击此处查看[Grin v3.0.0硬分叉](https://forum.grin.mw/t/grin-v3-0-0-upgrade-jan-2020/6036)的初步信息。
 * 点击此处查看hashmap在Web 3峰会上发表的[关于Grin的演讲](https://youtu.be/kB7RLFt2CY0)。
 * kargakis将在[布拉格的黑客大会](https://opt-out.hcpp.cz/)中发表关于Grin的演讲。
-* 芯动矿机发布了关于[Grin矿机](https://www.grin-forum.org/t/update-from-innosilicon-regarding-grin-asics/6002)的信息。
+* 芯动矿机发布了关于[Grin矿机](https://forum.grin.mw/t/update-from-innosilicon-regarding-grin-asics/6002)的信息。
 ### 开发
 * 在grin代码库中，有99个待解决问题。在grin-wallet代码库中，有36个待解决问题。
 * grin代码库合并7个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有5名贡献者。
 * 上次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190903-meeting-development.md)确定了v2.1.0的发布日期，讨论了审计报告的进展和RFC。
-* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/38)。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/38)。
 ### RFC
 * 草案：
 [Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
@@ -361,11 +361,11 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 在grin代码库中，有116个待解决问题。在grin-wallet代码库中，有34个待解决问题。
 * grin代码库合并5个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有4名贡献者。
 * 上次的开发会议讨论了2.1.0和3.0.0的计划，并回顾了安全和钱包RFC的相关问题。
-* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/36)。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/36)。
 ### 治理
 * Grin2019年第二季度财务透明报告公布；
 * 上次的开发会议讨论了网站重设、yeastplume提交的资金申请和安全审计更新。
-* yeastplume提交了[资金申请](https://www.grin-forum.org/t/request-for-funding-yeastplume/5944)，将在下一次的治理会议中讨论。
+* yeastplume提交了[资金申请](https://forum.grin.mw/t/request-for-funding-yeastplume/5944)，将在下一次的治理会议中讨论。
 ### RFC
 * 草案
 · [Relative Kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发子团队）
@@ -378,7 +378,7 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 ***
 ## （2019年8月6日）第60期
 ### 新闻
-* 项目创始人Ignotus Peverell在[论坛](https://www.grin-forum.org/t/i-am-ignotus-in-dedication-to-ignotus-peverell/5676/18)上露了个面，告诉社区他依然还在。Igno提到了一幅[法国超现实主义油画](https://en.wikipedia.org/wiki/The_Treachery_of_Images)。
+* 项目创始人Ignotus Peverell在[论坛](https://forum.grin.mw/t/i-am-ignotus-in-dedication-to-ignotus-peverell/5676/18)上露了个面，告诉社区他依然还在。Igno提到了一幅[法国超现实主义油画](https://en.wikipedia.org/wiki/The_Treachery_of_Images)。
 * Grin被添加到[“Shitcoin Futures Index（垃圾币期货指数）”](https://www.coindesk.com/crypto-exchange-launches-shitcoin-futures-index-offering-new-way-to-short-alts)中，它似乎是将市值总供给（以美元计价）作为评判标准。似乎是合法的。
 * [Grin Talk](https://www.youtube.com/channel/UCy_NymkwTWsPMhHKdZcoOjg)，一个致力于Grin的YouTube频道。
 ### 开发
@@ -414,8 +414,8 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 被关闭的RFC：
 · [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发子团队）
 ### 生态
-* [Niffler钱包0.4.2版本](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/87)发布，现支持本地全节点；
-* [Grin Fast](https://www.grin-forum.org/t/grin-fast-send-grins-to-phone-email-keybase-etc-etc/5685)：可以通过sms、电子邮件、keybase来收发Grin的工具。
+* [Niffler钱包0.4.2版本](https://forum.grin.mw/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/87)发布，现支持本地全节点；
+* [Grin Fast](https://forum.grin.mw/t/grin-fast-send-grins-to-phone-email-keybase-etc-etc/5685)：可以通过sms、电子邮件、keybase来收发Grin的工具。
 *** 
 ## （2019年7月15日）第58期
 ### 新闻
@@ -423,20 +423,20 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 硬分叉的前一天，也就是7月16日，是Grin主网上线半年的纪念日。我（Lehnberg）在上周的伦敦见面会中总结了过去所取得的成绩（点击此处查看幻灯片），我在里面还介绍了最近治理模式的更改和RFC流程。
 * Token Talks播放了我在几个月前介绍Grin的访谈；
 * Paradigm Daily（不要和Paradigm.xyz混淆了）在Telegram发布了Grin双周更新；
-* David Vorick（Sia兼方尖碑创始人）宣布了[方尖碑取消GRN1 ASIC矿机](https://www.grin-forum.org/t/grn1-cancellation-announcement/5624)的消息。
+* David Vorick（Sia兼方尖碑创始人）宣布了[方尖碑取消GRN1 ASIC矿机](https://forum.grin.mw/t/grn1-cancellation-announcement/5624)的消息。
 * 与行业的其他项目相比，Grin的github活跃度似乎非常健康。
 ### 开发
 * 在grin代码库中，有114个待解决问题。在grin-wallet代码库中，有32个待解决问题。
 * grin代码库合并3个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有4名贡献者。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/32)。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/32)。
 ### 治理
 * 上周的治理会议通过了RFC流程和子团队的提案，并对网站翻新和安全审计进行了更新；
 * 已通过的RFC：
-· [RFC-0001：RFC流程](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0001-rfc-process.md)（核心团队）
-· [RFC-0002：Grin治理](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0002-grin-governance.md)（核心团队）
+· [RFC-0001：RFC流程](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0001-rfc-process.md)（核心团队）
+· [RFC-0002：Grin治理](https://github.com/mimblewimble/grin-rfcs/blob/master/text/0002-grin-governance.md)（核心团队）
 * 提出的RFC：
-· [安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
-· [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发）
+· [安全流程更新](https://github.com/mimblewimble/grin-rfcs/pull/13)（核心团队）
+· [联结MMR Roots](https://github.com/mimblewimble/grin-rfcs/pull/14)（节点开发）
 ### 生态
 * @i1skn使用Ironbelly钱包，完成了将Grin代币从安卓钱包转到iOS钱包的操作；
 * @nijynot发布了Wimble（Grin钱包）的第一个版本。
@@ -445,7 +445,7 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 ### 新闻
 * Grin硬分叉即将到来，点击[此处](https://www.coingecko.com/en/explain/grin_hard_fork)获取CoinGecko的工作人员为Grin提供的倒计时器。2.0.0版本与之前的版本不兼容，将有大量的修复和改进，并为将来的升级提供了更稳定的基础。如果你还没有将节点或钱包升级到v2.0.0，请尽快升级。
 * 今日，Grin团队在伦敦举行第四次[见面会](https://www.meetup.com/grinlondon/events/261345626/)，@yeastplume、@jaspervdm以及86名Grin爱好者参加了本次活动。
-* @nijynot目前在负责Grin网站的[翻新](https://www.grin-forum.org/t/grin-website-redesign/5533)工作，以及新的视觉语言。
+* @nijynot目前在负责Grin网站的[翻新](https://forum.grin.mw/t/grin-website-redesign/5533)工作，以及新的视觉语言。
 * 如果本次计划中的硬叉对你来说还不够，还有另一个Grin fork / Grin clone项目发布了。它叫做Epic Cash，它实际上fork了Grin的代码库。
 ### 开发
 * 在grin代码库中，有113个待解决问题。在grin-wallet代码库中，有29个待解决问题。
@@ -453,11 +453,11 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 * 上周的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190709-meeting-development.md)讨论了钱包和节点子团队的创建、@jo1tz安全审计工作之后的工作更新以及Grin v2.0.1和v2.1.0的计划。
 * @antiochp简化了[txhashset zip](https://github.com/mimblewimble/grin/pull/2908)。
 * @hashmap使用blocking IO，添加了[CPU性能提升](https://github.com/mimblewimble/grin/pull/2855)的功能。
-* @yeastplume正在研究钱包重做/重构和RFC，请阅读他的[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/31)。
+* @yeastplume正在研究钱包重做/重构和RFC，请阅读他的[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/31)。
 ### 治理
 * 钱包开发子团队在进行如何自治的讨论，你可以加入Keybase与他们进行讨论。
 ### 生态
-* 使用Grin Gold Miner的用户，请阅读他们发布的[硬分叉通知](https://www.grin-forum.org/t/gringoldminer-3-fork-info/5513)公告。
+* 使用Grin Gold Miner的用户，请阅读他们发布的[硬分叉通知](https://forum.grin.mw/t/gringoldminer-3-fork-info/5513)公告。
 * Vite钱包已经做好了2.0.0的分叉准备。
 ***
 ## （2019年7月9日）第56期
@@ -469,9 +469,9 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 开发：
 * 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有27个待解决问题。
 * grin代码库合并5个改进代码请求，grin-wallet代码库合并1个改进代码请求，共有3名贡献者。
-* @yeastplume公布了[钱包开发子团队](https://www.grin-forum.org/t/announcing-the-grin-wallet-subteam/5430)，请加入Keybase进行讨论。
-* @antiochp公布了[节点开发子团队](https://www.grin-forum.org/t/announcing-the-grin-node-subteam/5466)，请加入Keybase进行讨论。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/30)。
+* @yeastplume公布了[钱包开发子团队](https://forum.grin.mw/t/announcing-the-grin-wallet-subteam/5430)，请加入Keybase进行讨论。
+* @antiochp公布了[节点开发子团队](https://forum.grin.mw/t/announcing-the-grin-node-subteam/5466)，请加入Keybase进行讨论。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/30)。
 ### 生态系统：
 * Grin的钱包开发人员一直忙于准备兼容2.0.0硬分叉版本的钱包：
 · [Niffler](https://github.com/grinfans/Niffler/releases/tag/v0.4.0)
@@ -481,7 +481,7 @@ beta版预计发布日期：9月30日、正式版预计发布日期：10月14日
 ## （2019年7月1日）第55期
 Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视频中出现了Grin的贴纸，引发了很多关于该公司未来可能上线Grin的猜测。对我来说，这只是他在选择笔记本的贴纸时很有品味，仅此而已。
 ### 新闻
-* [Grin 2.0.0](https://www.grin-forum.org/t/grin-v2-0-0-node-wallet-released)已发布。请尽快升级节点和钱包的二进制文件，这是7月中旬的硬分叉之后唯一使用的版本。
+* [Grin 2.0.0](https://forum.grin.mw/t/grin-v2-0-0-node-wallet-released)已发布。请尽快升级节点和钱包的二进制文件，这是7月中旬的硬分叉之后唯一使用的版本。
 * Edward Snowden在[比特币会议](https://youtu.be/UDydB3z-6Y0)上简单地提了一下Grin（第26分钟开始）。
 * Bitcoin.com对[Ignotus和中本聪](https://news.bitcoin.com/satoshi-comparisons-surface-after-grin-founder-exits-in-similar-circumstances/)两个人的身份进行了比较。
 ### 开发
@@ -489,8 +489,8 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 * grin代码库合并10个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有6名贡献者。
 * 上周的开发会议决定支持@tromp的提案，即停止C32算法的淘汰计划。
 * chisa0a提出了[WIP](https://github.com/mimblewimble/grin/pull/2932)改进请求，以添加I2P支持，点击[此处](https://github.com/mimblewimble/docs/wiki/Grin-over-I2P-User-Guide)查看I2P用户指南。
-* @yeastplum论述了最近[创建交易遇到困难](https://www.grin-forum.org/t/addressing-recent-transaction-difficulties/5339)的问题，我们将其归结于升级到1.1.0导致版本不兼容而产生的问题。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/29)。
+* @yeastplum论述了最近[创建交易遇到困难](https://forum.grin.mw/t/addressing-recent-transaction-difficulties/5339)的问题，我们将其归结于升级到1.1.0导致版本不兼容而产生的问题。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/29)。
 ### 治理
 * 在[RFC资源库](https://github.com/mimblewimble/grin-rfcs)中有很多内容，我们试图弄清楚RFC和子团队工作的具体工作方式。欢迎加入我们：
 · [更新RFC流程](https://github.com/mimblewimble/grin-rfcs/pull/9)
@@ -500,7 +500,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ***
 ## （2019年6月23日）第54期
 ### 新闻
-* Grin创始人[Ignotus Peverell](https://www.grin-forum.org/t/on-ignos-absence/5301)由于个人原因，暂别Grin。
+* Grin创始人[Ignotus Peverell](https://forum.grin.mw/t/on-ignos-absence/5301)由于个人原因，暂别Grin。
 * Twitter用户@ArminVanBitcoin就本周的热门话题Libra发表了令人深思的观点：
 [Libra是全新的Grin？今天它议论蜂起，明日便无人问津](https://twitter.com/arminvanbitcoin/status/1141174388378800128)。
 ### 开发
@@ -512,16 +512,16 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ### 治理
 * 在上次治理会议中，我们讨论了漏洞赏金计划，@hashmap将作为安全漏洞披露程序的联系人。
 * 此外，我们开始迭代[RFC流程](https://github.com/mimblewimble/grin-rfcs)，将直接把改进意见提交到新创建的资源库中。
-* 讨论[推迟C32算法的弃用时间](https://www.grin-forum.org/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)的提案上周被搁置了，将在周二的开发会议上讨论。邀请利益相关者和其他相关方参与。
+* 讨论[推迟C32算法的弃用时间](https://forum.grin.mw/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)的提案上周被搁置了，将在周二的开发会议上讨论。邀请利益相关者和其他相关方参与。
 ### 生态
 * Grin++的开发人员DavidBurkett，正在为一个安全审计筹集资金。
-* [GrinJoin](https://www.grin-forum.org/t/yo-dawg-i-heard-you-like-coinjoins/5296)也是DavidBurkett提出的，这是一个聚合交易的服务。
-* [Grinbox](https://www.grin-forum.org/t/grinbox-deserves-more-love-it-makes-transactions-so-much-easier/5243)获社区好评。
+* [GrinJoin](https://forum.grin.mw/t/yo-dawg-i-heard-you-like-coinjoins/5296)也是DavidBurkett提出的，这是一个聚合交易的服务。
+* [Grinbox](https://forum.grin.mw/t/grinbox-deserves-more-love-it-makes-transactions-so-much-easier/5243)获社区好评。
 ***
 ## （2019年6月17日）第53期
 ### 治理
-* 上周的重大新闻是，有人提议对[Grin的治理模式](https://www.grin-forum.org/t/proposal-grin-governance-iteration/5191)进行迭代。这是一个涉及的内容十分广泛的提案，它提出了一个RFC流程和新的子团队。我们将在周二的治理会议上进行讨论。
-* 治理会议还将讨论推迟[POW的淘汰时间](https://www.grin-forum.org/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)，这将对ASIC矿机厂商产生重大影响。我们邀请利益相关者和其他相关方参与本次会议。
+* 上周的重大新闻是，有人提议对[Grin的治理模式](https://forum.grin.mw/t/proposal-grin-governance-iteration/5191)进行迭代。这是一个涉及的内容十分广泛的提案，它提出了一个RFC流程和新的子团队。我们将在周二的治理会议上进行讨论。
+* 治理会议还将讨论推迟[POW的淘汰时间](https://forum.grin.mw/t/grin-improvement-proposal-1-put-later-phase-outs-on-hold-and-rephrase-primary-pow-commitment)，这将对ASIC矿机厂商产生重大影响。我们邀请利益相关者和其他相关方参与本次会议。
 ### 新闻
 * Binance实验室采访了@hashmap，谈论了关于Grin支付处理器[Knockturn Allee](https://www.binance.com/en/blog/345540707021938688/Binance-Labs-Fellow-Hashmap-a-Grin-Core-Dev-with-Knockturn-Allee-a-Payment-Processor)的问题。
 * Coingecko为Grin即将到来的硬分叉创建了[倒计时计时器](https://www.coingecko.com/en/explain/grin_hard_fork)。
@@ -530,7 +530,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 * grin代码库合并5个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有3名贡献者。
 * 距离预定的硬分叉还有不到30天，服务于[节点](https://github.com/mimblewimble/grin/milestone/12)和[钱包](https://github.com/mimblewimble/grin-wallet/milestone/2)的2.0.0版本即将竣工。Beta二进制文件即将发布，我们将在本周运行一个私有的测试网。
 * 上次开发会议讨论了v1.1.0的评估、v2.0.0的规划和项目分支模型。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/27)。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/27)。
 * @jaspervdm合并了新的[防弹倒带](https://github.com/mimblewimble/grin-wallet/pull/122)方案。
 * @tromp介绍了[首次PoW模式调整](https://github.com/mimblewimble/grin/pull/2866)的相关问题。
 ### 研究
@@ -538,13 +538,13 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ***
 ## （2019年6月10日）第52期
 ### 新闻
-* Grin v1.1.0发布，点击[此处](https://www.grin-forum.org/t/upgrade-information-grin-v1-1-0/5147)获取更多信息。
+* Grin v1.1.0发布，点击[此处](https://forum.grin.mw/t/upgrade-information-grin-v1-1-0/5147)获取更多信息。
 * 我们发布了将于7月中旬进行[硬分叉](https://first.vip/shareNews?id=1726&uid=5134)的具体信息，请各方做好准备并制定相应计划。
 * 核心开发人员@hashmap将参加八月份在柏林举办的web3峰会，并发表演讲。
 ### 开发
 * 在grin代码库中，有124个待解决问题。在grin-wallet代码库中，有40个待解决问题。
 * grin代码库合并3个改进代码请求，grin-wallet代码库合并2个改进代码请求，共有4名贡献者。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/26)。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/26)。
 * @antiochp改进了[Dandelion++](https://github.com/mimblewimble/grin/pull/2876)，并扩展了[简化计时器设计](https://github.com/mimblewimble/grin/issues/2880)的想法。
 * @antiochp发表了[MMR内存优化](https://github.com/mimblewimble/grin/issues/2873)提案。
 ### 治理
@@ -552,14 +552,14 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 * 下一次治理会议将暂停讨论POW，将邀请代币持有者和其他相关方参与。
 ### 生态系统
 * 最新的[社区项目纪要](https://github.com/mimblewimble/grin-pm/blob/master/ecosystem/06042019-community-project-day.md)现已发布。
-* [Vite钱包](https://www.grin-forum.org/t/grin-transaction-status-update-on-vite-grin-mobile-wallet/5167?u=lehnberg)更新。
-* 用于PoW的“[Forest Kitten](https://www.grin-forum.org/t/forest-kitten-fpga-card-for-memory-hard-pows/5125)（单芯片VU33P HBM2主板，售价3000美元。）”FPGA。
+* [Vite钱包](https://forum.grin.mw/t/grin-transaction-status-update-on-vite-grin-mobile-wallet/5167?u=lehnberg)更新。
+* 用于PoW的“[Forest Kitten](https://forum.grin.mw/t/forest-kitten-fpga-card-for-memory-hard-pows/5125)（单芯片VU33P HBM2主板，售价3000美元。）”FPGA。
 ***
 ## （2019年6月5日）第51期
 ### 开发
 * 在grin代码库中，有113个待解决问题。在grin-wallet代码库中，有38个待解决问题。
 * grin代码库合并11个改进代码请求，grin-wallet代码库合并6个改进代码请求，共有9名贡献者。
-* @tromp在论坛中探讨了[Cuckarood](https://www.grin-forum.org/t/mid-july-pow-hardfork-cuckaroo29-cuckarood29/5082)，这是POW抗ASIC的改进版本，将在7月中旬作为硬分叉的一部分上线。
+* @tromp在论坛中探讨了[Cuckarood](https://forum.grin.mw/t/mid-july-pow-hardfork-cuckaroo29-cuckarood29/5082)，这是POW抗ASIC的改进版本，将在7月中旬作为硬分叉的一部分上线。
 * Grin钱包[beta 1.1.0](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.4)版本上线。
 * 上周的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190528-meeting-development.md)举行了两天，详细讨论了v1.1.0和v2.0.0版本和迁移路径。
 * @quentinlesceller在[libgrin](https://github.com/blockcypher/libgrin/tree/devel)发布了一个更新，它现在可以支持使用slate0/1/2版本，并支持新的Cuckarood循环验证。
@@ -567,8 +567,8 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ### 治理
 * 下周的双周治理会议于6月4日，UTC时间15:00在Gitter的grin/Lobby举行。
 ### 研究
-* Grin团队正在研究[Erlay](https://www.grin-forum.org/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081)，一个最新被提出的用于比特币的交易传播协议，并在考虑它在Grin中的用途。
-* Tadge Dryja的[Utreexo](https://www.grin-forum.org/t/utreexo-a-dynamic-accumulator-for-bitcoin-state-by-tadge-dryja/4392/6)论文已发布。
+* Grin团队正在研究[Erlay](https://forum.grin.mw/t/erlay-bandwidth-efficient-transaction-relay-in-bitcoin/5081)，一个最新被提出的用于比特币的交易传播协议，并在考虑它在Grin中的用途。
+* Tadge Dryja的[Utreexo](https://forum.grin.mw/t/utreexo-a-dynamic-accumulator-for-bitcoin-state-by-tadge-dryja/4392/6)论文已发布。
 ### 未来活动
 * 6月5日，美国旧金山：Grin见面会：为什么选择Grin？
 ***
@@ -580,7 +580,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ### 开发
 * 在grin代码库中，有108个待解决问题。在grin-wallet代码库中，有36个待解决问题。
 * grin代码库合并6个改进代码请求，grin-wallet代码库合并5个改进代码请求，共有5个贡献者。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/25)。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/25)。
 * @antiochp提交了Elder channels提案，这是一个用于Grin的闪电网络模式的第二层解决方案，在过去的一周中，我看到了不止[一个](https://gist.github.com/antiochp/dfb1cb0273421584a1fcf2341da9d683)、[两个](https://gist.github.com/antiochp/d490280fa0b87e0cd84f961b0911119f)，而是[三个](https://gist.github.com/antiochp/e54fece52dc408d738bf434a14680988)迭代的机制，很有前景。
 * @jaspervdm在完整的GrinSwap创建之前开源了他的[multi-party bulletproof builder](https://github.com/vault713/grinswap/blob/master/src/swap/multisig/types.rs#L15)。
 * Cadmus Peverell最近露面了，他发表了[《通过并行化优化（更大范围的）同步》](https://github.com/mimblewimble/grin/issues/2837)的提案。
@@ -590,7 +590,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 * 下次的双周治理会议将于6月4日，UTC时间15:00在Gitter的 grin/Lobby频道举行。
 ### 生态
 * [Grin Vault](https://play.google.com/store/apps/details?id=com.grinvault.floonet)，Grin的安卓钱包，发布了公测版本。（目前尚未开源）
-* 新的[Niffler钱包](https://www.grin-forum.org/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/8)发布。
+* 新的[Niffler钱包](https://forum.grin.mw/t/niffler-an-out-of-the-box-open-sourced-grin-gui-wallet/4760/8)发布。
 ### 未来活动
 * 6月5日，Grin将在美国旧金山举办Grin见面会；
 * 6月16日，Grin将在伦敦举办第四次Grin见面会。
@@ -603,7 +603,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 * 在grin代码库中，有104个待解决问题。在grin-wallet代码库中，有37个待解决问题。
 * grin代码库合并10个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有8名贡献者。
 * Grin钱包[1.1.0-beta3](https://github.com/mimblewimble/grin-wallet/releases/tag/v1.1.0-beta.3)发布。
-* @yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/23)。
+* @yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-mar-19-to-sep-19/4303/23)。
 * 开发会议讨论了1.1.0版本的发布时间、硬分叉计划以及弃用http传输。
 * @jaspervdm提出[改进防弹倒带（improved bulletproof rewinds）](https://github.com/mimblewimble/grin-wallet/issues/105)方案。
 * @antiochp发表[优化相对内核锁定高度（relative kernel lock heights）](https://github.com/mimblewimble/grin/issues/2829)的提案。
@@ -690,7 +690,7 @@ Coinbase的首席执行官Bryan Armstrong在推特上发布了一段视频，视
 ## 研究
 
 * Cao等人发表论文，探讨[门罗点对点网络](https://eprint.iacr.org/2019/411)。
-* [Utreexo和Accumulators的讨论](https://www.grin-forum.org/t/benedikt-bunzs-utxo-commitments-rsa-accumulators/1045/26)，在论坛上发表。
+* [Utreexo和Accumulators的讨论](https://forum.grin.mw/t/benedikt-bunzs-utxo-commitments-rsa-accumulators/1045/26)，在论坛上发表。
 
 ## 接下去的活动
 
