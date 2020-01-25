@@ -64,9 +64,9 @@ There are only ~28 million Bitcoin wallets today (many of them not in active use
 Onward.
 
 ## Further discussion
-There is a long discussion regarding Grin's monetary policy in the community [forum](https://www.grin-forum.org/t/emmission-rate-of-grin/171).
+There is a long discussion regarding Grin's monetary policy in the community [forum](https://forum.grin.mw/t/emmission-rate-of-grin/171).
 
-[Igno's thoughts](https://www.grin-forum.org/t/emmission-rate-of-grin/171/88) on soliciting productive feedback:
+[Igno's thoughts](https://forum.grin.mw/t/emmission-rate-of-grin/171/88) on soliciting productive feedback:
 
 > With respect to this whole thread and future ones, if you want to provide constructive criticisms on the emission curve, at least give it some decent thoughts. Repeating what you read on Reddit doesn’t count.
 >
@@ -83,4 +83,4 @@ There is a long discussion regarding Grin's monetary policy in the community [fo
 >
 > The grin team is earnest, if you can provide well substantiated real research that shows a different supply curve would be be better for grin, we will most definitely listen. But don’t think you can flyby post your knee-jerk reaction 5 min after having heard of grin, which we’ve spent the last 2 years building, and expect us to listen to you.
 
-[Informed ideas are more than welcome!](https://www.grin-forum.org/t/emmission-rate-of-grin/171)
+[Informed ideas are more than welcome!](https://forum.grin.mw/t/emmission-rate-of-grin/171)
