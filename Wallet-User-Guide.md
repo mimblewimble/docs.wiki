@@ -33,7 +33,7 @@
     - [post](#post)
     - [repost](#repost)
     - [scan](#scan)
-    - [export_proof/verify_proof](#export_proof-verify_proof)
+    - [export_proof / verify_proof](#export_proof/verify_proof)
 - [Wallet Plugins](#wallet-plugins)
     - [Keybase](#keybase)
 
