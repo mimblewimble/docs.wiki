@@ -22,6 +22,7 @@
         * [Sending via file](#sending-via-tor)
         * [Self-sending](#self-sending)
         * [Requesting a payment proof](#requesting-a-payment-proof)
+        * [Other flags](#other-flags)
     - [invoice](#invoice)
     - [outputs](#outputs)
     - [txs](#txs)
