@@ -6,7 +6,7 @@ A list of resources to learn more about Mimblewimble/Grin.
 
 ## Podcast
 - [Peter Wuile and Andrew Poelstra on the Crypto Show](https://soundcloud.com/heryptohow/mimblewimble-andrew-poelstra-peter-wuille-brian-deery-and-chris-odom) and [transcript](http://diyhpl.us/wiki/transcripts/mimblewimble-podcast/)
- - [Monero Monitor with Andrew Poelstra](https://moneromonitor.com/episodes/2017-12-05-Episode-016.html)
+ - [Monero Monitor with Andrew Poelstra](https://moneromonitor.com/episodes/2017-12-05-Episode-016.html) [[1]](https://podcasts.google.com/?feed=aHR0cDovL21vbmVyb21vbml0b3IubGlic3luLmNvbS9yc3M&episode=YWRjOGJmMmUwYTZmMjViMmQxZTI4YThmNDk3MjBjOTA&hl=en-SI&ved=2ahUKEwiliOOKpLbnAhXFrIsKHSl0Dv0QieUEegQIBRAE&ep=6)
 - [Yeastplume on Captain Crypto Show](https://soundcloud.com/captain-crypto/pirates-parley-grin-michael-cordner-yeastplume)
 
 
@@ -28,7 +28,7 @@ A list of resources to learn more about Mimblewimble/Grin.
 
 ## Podcast
 
-- [Monero Monitor with John Tromp](https://moneromonitor.com/episodes/2017-09-26-Episode-014.html)
+- [Monero Monitor with John Tromp](https://moneromonitor.com/episodes/2017-09-26-Episode-014.html) [[1]](https://podcasts.google.com/?feed=aHR0cDovL21vbmVyb21vbml0b3IubGlic3luLmNvbS9yc3M&episode=MWIzNTIwYzRkNjg0NWI2NDc4MjRlNTAwYWY4NGMzYTI&hl=en-SI&ved=2ahUKEwjZwMGupLbnAhWnmIsKHUChD3AQieUEegQIAxAI&ep=6)
 
 ## Other
 - [Coinjoin](https://bitcointalk.org/?topic=279249)
