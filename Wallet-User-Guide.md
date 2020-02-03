@@ -33,7 +33,7 @@
     - [post](#post)
     - [repost](#repost)
     - [scan](#scan)
-    - [export_proof / verify_proof](#export_proof/verify_proof)
+    - [export_proof and verify_proof](#export_proof-and-verify_proof)
 - [Wallet Plugins](#wallet-plugins)
     - [Keybase](#keybase)
 
@@ -650,7 +650,7 @@ It should not usually be necessary to run this command manually.
 
 Also note that on initializing a wallet from an existing seed via the [`grin-wallet init -r`](#init) command, this scan is performed automatically on first run.
 
-## export_proof/verify_proof
+## export_proof and verify_proof
 
 
 # Wallet plugins
