@@ -1,4 +1,7 @@
 # Grin Wallet User Guide
+
+The information on this page is current as of release v3.0.0
+
 - [General Information](#general-information)
     - [Wallet File Structure](#wallet-file-structure)
     - [Data Directory](#data-directory)
@@ -39,8 +42,6 @@
     - [Keybase](#keybase)
 
 # General Information
-
-The information on this page is current as of v3.0.0
 
 ## Wallet File Structure
 
