@@ -622,9 +622,9 @@ grin-wallet post -i "tx_3_finalized.tx"
 
 ## scan
 
-The wallet continually scans the outputs on the chain to help ensure the wallet is in a consistent state. For instance, transactions or outputs that may have been lost via the [`cancel`](#cancel) command will usually be restored. 
+The wallet continually scans the outputs on the chain to help ensure the wallet is in a consistent state. For instance, transactions or outputs that may have been lost via the [`cancel`](#cancel) command will usually be restored automatically. 
 
-If for some reason the you believe your outputs and transactions are in an inconsistent state, you can initiate a manual `scan` process, which will scan the node's entire output set and attempt to fix/restore missing outputs and transactions:
+It should not usually be necessary to run the `scan` command manually. However, if for some reason the you believe your outputs and transactions are in an inconsistent state, you can initiate a manual `scan` process, which will scan the node's entire output set and attempt to fix/restore missing outputs and transactions:
 
 ```sh
 grin-wallet scan
@@ -644,9 +644,7 @@ If you would like to also cancel any transaction log entries and delete any unco
 grin-wallet scan -d
 ```
 
-In addition to the above repairs, this command will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'. For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before using the -d flag, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
-
-It should not usually be necessary to run this command manually. 
+In addition to the above repairs, this command will also attempt to cancel any transaction log entries associated with any locked outputs and unlock the outputs. For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before using the -d flag, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
 
 Also note that on initializing a wallet from an existing seed via the [`grin-wallet init -r`](#init) command, this scan is performed automatically on first run.
 
