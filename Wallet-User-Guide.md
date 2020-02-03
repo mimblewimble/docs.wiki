@@ -6,6 +6,7 @@ The information on this page is current as of release v3.0.0
     - [Wallet File Structure](#wallet-file-structure)
     - [Data Directory](#data-directory)
     - [Logging Output](#logging-output)
+    - [TOR Configuration](#tor-configuration)
 - [Global Wallet Arguments](#global-wallet-arguments)
     - [Account](#account)
     - [Node Address](#node-address)
@@ -72,7 +73,7 @@ By default grin will create all wallet files in the hidden directory `.grin` und
 
 Logging configuration for the wallet is read from `grin-wallet.toml`.
 
-## Tor Sending configuration
+## Tor configuration
 
 `grin-wallet.toml` contains a [tor] section used to configure values when sending or listening via TOR.
 
