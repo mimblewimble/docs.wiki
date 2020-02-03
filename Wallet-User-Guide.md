@@ -10,7 +10,7 @@
 - [Wallet Commands](#wallet-commands)
     - [help](#help)
     - [init](#init)
-        *[Recovering from a passphrase](#recovering-from-an-existing-seed)
+        * [Recovering from a passphrase](#recovering-from-an-existing-seed)
     - [recover](#recover)
     - [account](#account)
     - [info](#info)
