@@ -22,7 +22,7 @@
         * [Sending via file](#sending-via-tor)
         * [Self-sending](#self-sending)
         * [Requesting a payment proof](#requesting-a-payment-proof)
-        * [Sending an invoice](#sending-an-invoice)
+        * [Sending an invoice](#sending-an-invoice-transaction)
     - [outputs](#outputs)
     - [txs](#txs)
     - [cancel](#cancel)
