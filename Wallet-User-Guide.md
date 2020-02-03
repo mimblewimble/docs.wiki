@@ -338,20 +338,14 @@ grin-wallet send -y -z zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid 
 
 Once a payment-proof enabled transaction is completed, the proof can be viewed in the sender's transaction log when viewing a single transaction (see the [`txs`](#txs) command). It can also be exported and verified via the [`export-proof`](#export-proof) and [`verify_proof`](#verify-proof) commands.
 
-## invoice
-
-It is also possible to send an `invoice` transaction, e.g. a transaction in which the initiator requests an amount for payment, and sends to the other party to pay the amount into the transaction.
-
-Since invoice transactions require manual confirmation from the party inserting the funds, they can only be created and sent to payers via file. The command is
-
 ### Other flags
 
 * `-m` 'Method', which can be 'http', 'file' or 'self' (described above). 
 
-* `-s` 'Selection strategy', which can be 'all' or 'smallest'. Since it's advantageous for outputs to be removed from the Grin chain, the default strategy for selecting inputs in Step 1 above is to use as many outputs as possible to consolidate your balance into a couple of outputs. This also drastically reduces your wallet size, so everyone wins. The downside is that the entire contents of your wallet remains locked until the transaction is  mined validated on the chain. To instead only select just enough inputs to cover the amount you want to send + fees, use:
+* `-s` 'Selection strategy', which can be 'all' or 'smallest'. This defaults to `smallest`, which chooses the minimum number of outputs needed from your wallet to cover the requested amount. You can also use `all`, which reduces your wallet size and increases operation speed by consolidating your wallet's content (up to a maximum number of inputs) into a single output. The downside of this that the entire contents of your wallet remains locked until the transaction is validated on the chain. To use this method:
 
 ```sh
-grin-wallet send -d "http://192.168.0.10:13415" -s smallest 60.00
+grin-wallet send -d "http://192.168.0.10:13415" -s all 60.00
 ```
 
 * `-f` 'Fluff' Grin uses a protocol called 'Dandelion' which bounces your transaction directly through several listening nodes in a 'Stem Phase' before randomly 'Fluffing', i.e. broadcasting it to the entire network. This reduces traceability at the cost of lengthening the time before your transaction appears on the chain. To ignore the stem phase and broadcast immediately:
@@ -366,6 +360,54 @@ command.
 ```sh
 grin-wallet send -f -d "http://192.168.0.10:13415" -g "This is from Dave" 60.00
 ```
+
+
+## invoice
+
+It is also possible to send an `invoice` transaction, e.g. a transaction in which the initiator requests an amount for payment, and sends to the other party to pay the amount into the transaction.
+
+Since invoice transactions require manual confirmation from the party inserting the funds, they can only be created and sent to payers via file. The command is
+
+```sh
+grin-wallet invoice -d "invoice.tx" 60.00
+```
+
+The transaction file can be sent to the other party, who can choose to fill out the transaction using the [`pay`](#pay) command:
+
+```sh
+grin-wallet pay -m file -i "invoice.tx" -d "invoice.tx.resp"
+
+Password: 
+
+This command will pay the amount specified in the invoice using your wallet's funds.
+After you confirm, the following will occur: 
+
+* 60.000000000 of your wallet funds will be added to the transaction to pay this invoice.
+* The resulting transaction will be saved to the file 'invoice.tx.2', which you can manually send back to the invoice creator.
+
+The invoice slate's participant info is:
+
+Participant ID 1 (Recipient)
+---------------------
+Public Key: 038b7e3f1f6a1fb56422fc8dba732a643bcabf72b031d626e2e6d35860190c6eb6
+Message: None
+Message Signature: None
+
+Please review the above information carefully before proceeding
+
+To proceed, type the exact amount of the invoice as displayed above (or Q/q to quit) > 60.000000000
+```
+
+This file can then be sent back to the initiator for completion via the [`finalize`](#finalize) command.
+
+Note that it is possible to send the paid transaction directly back to the initiator's listening wallet:
+
+```sh
+grin-wallet pay -i "invoice.tx" -d zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid
+```
+
+See the [`pay`](#pay) command for further details
+
 
 ## outputs
 
