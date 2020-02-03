@@ -17,6 +17,12 @@
     - [listen](#listen)
         * [Listening via TOR](#listening-via-tor)
     - [send](#send)
+        * [Sending via HTTP](#sending-via-http)
+        * [Sending via TOR](#sending-via-tor)
+        * [Sending via file](#sending-via-tor)
+        * [Self-sending](#self-sending)
+        * [Requesting a payment proof](#requesting-a-payment-proof)
+        * [Sending an invoice](#sending-an-invoice)
     - [outputs](#outputs)
     - [txs](#txs)
     - [cancel](#cancel)
@@ -240,7 +246,7 @@ Note that the TOR listener still requires the http listener to be active, howeve
 
 ## send
 
-The `send` command is the method through which you interactively send Grins to another party. This can either be an immediate synchronous exchange, as happens when contacting a listening wallet directly via http, or an asynchronous process, such as exchanging transaction files via email. 
+The `send` command is the method through which you interactively send Grins to another party. This can either be an immediate synchronous exchange, as happens when contacting a listening wallet directly via http or TOR, or an asynchronous process, such as exchanging transaction files via email. 
 
 It's important to understand exactly what happens during a send command, so at a very basic level the `send` interaction is as follows:
 
@@ -251,11 +257,11 @@ It's important to understand exactly what happens during a send command, so at a
 5) The sender completes signing of the transaction.
 6) The sender posts the transaction to the chain.
 
-Outputs in your wallet that are involved in a `send` transaction will appear as unconfirmed or locked until the transaction hits the chain and is mined and validated.
+Outputs in your wallet that are involved in a `send` transaction will appear as awaiting finalization, unconfirmed or locked until the transaction hits the chain and is mined and validated.
 
 There are currently several methods of sending:
 
-### Synchronous HTTP transactions to a listening wallet
+### Sending via HTTP
 
 If the recipient is running an accessible wallet listener, sending a transaction via HTTP is the most direct method. Usually, all that should be required are the destination (`-d`) and the amount itself. To send an amount to another listening wallet:
 
@@ -264,6 +270,14 @@ grin-wallet send -d "http://192.168.0.10:13415" 60.00
 ```
 
 This will create a transaction with the other wallet listening at 192.168.0.10, port 13415 which credits the other wallet 60 grins while debiting the 60 Grin + fees from your wallet.
+
+### Sending via TOR
+
+If the recipient is running a TOR listener (see the [`listen`](#listen) command above), you can send directly to the listener's TOR hidden service address:
+
+```sh
+grin-wallet send -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
+```
 
 ### Sending via File
 
@@ -301,6 +315,10 @@ grin-wallet -a "my_source_account" send -m self -d "my_dest_account" 60
 ```
 
 When sending to self, the transaction will be created and posted to the chain in the same operation.
+
+### Requesting a Payment Proof
+
+### Sending an Invoice Transaction
 
 ### Other flags
 
