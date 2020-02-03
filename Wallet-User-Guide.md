@@ -27,6 +27,7 @@
     - [outputs](#outputs)
     - [txs](#txs)
     - [cancel](#cancel)
+    - [address](#address)
     - [receive](#receive)
     - [pay](#pay)
     - [finalize](#finalize)
@@ -370,7 +371,7 @@ command.
 grin-wallet send -f -d "http://192.168.0.10:13415" -g "This is from Dave" 60.00
 ```
 
-* `-b `--ttl_blocks` - If this is specified, the number of blocks into the future after which wallets should refuse to process transaction further. This can be useful for putting time limits on transaction finalization, but please note this is not enforced at the Grin protocol level; it's completely up to individual wallets whether they wish to respect this flag.
+* `-b`, `--ttl_blocks` - If this is specified, the number of blocks into the future after which wallets should refuse to process transaction further. This can be useful for putting time limits on transaction finalization, but please note this is not enforced at the Grin protocol level; it's completely up to individual wallets whether they wish to respect this flag.
 
 ## invoice
 
@@ -587,9 +588,24 @@ grin-wallet repost -i 3 -m tx_3.json
 
 This will create a file called tx_3.json containing your raw transaction data. Note that this formatting in the file isn't very user-readable.
 
+## address
+
+This command outputs your unique wallet address which can be provided to a sender to request a payment proof. When transacting via methods other than TOR, this will need to be provided to the sender manually.
+
+```sh
+grin-wallet address
+Password: 
+
+Address for account - default
+-------------------------------------
+zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid
+```
+
+See the section [Requesting a payment proof](#requesting-a-payment-proof) for details on how this address is used.
+
 ## receive
 
-Recieves a file-based transaction from a sender. See the workflow in the [`send`](#send) command for further detail on how this command is used.
+Receives a file-based transaction from a sender. See the workflow in the [`send`](#send) command for further detail on how this command is used.
 
 ## pay
 
