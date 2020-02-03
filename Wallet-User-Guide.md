@@ -10,6 +10,7 @@
 - [Wallet Commands](#wallet-commands)
     - [help](#help)
     - [init](#init)
+        -[Recovering from a passphrase](#recovering-from-an-existing-seed)
     - [recover](#recover)
     - [account](#account)
     - [info](#info)
@@ -75,7 +76,7 @@ The wallet generally needs to talk to a running grin node in order to remain up-
 grin-wallet -r "http://192.168.0.2:1341" info
 ```
 
-If commands that need to update from a grin node can't find one, they will generally inform you that the node couldn't be reached and the results verified against the latest chain information.
+If commands that need to update from a grin node can't find one, they will generally inform you that the node couldn't be reached and the results could not be verified against the latest chain information.
 
 ## Password
 
@@ -103,14 +104,16 @@ grin-wallet init
 You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.grin`. Alternatively, if you'd like to run a wallet in a directory other than the default, you can run:
 
 ```sh
-grin-wallet -p mypass init -h
+grin-wallet init -h
 ```
 
 This will create a `grin-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `grin-wallet` command, grin will check the current directory to see if a `grin-wallet.toml` file exists. If not it will use the default in `~/.grin`
 
-On success, the init command will also print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
+On a successful wallet init, the wallet will print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
-If you need to recreate your wallet, you can `init` a wallet with an existing recovery phrase using the `-r` `recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
+### Recovering from an existing seed
+
+If you need to recreate your wallet from an existing seed, you can `init` a wallet with an existing recovery phrase using the `-r` `--recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
 
 ```sh
 grin-wallet init -hr
