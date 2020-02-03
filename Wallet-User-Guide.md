@@ -111,6 +111,8 @@ This will create a `grin-wallet.toml` file in the current directory configured t
 
 On a successful wallet init, the wallet will print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
+It is highly recommended that you back up the `~/.grin/main/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
+
 ### Recovering from an existing seed
 
 If you need to recreate your wallet from an existing seed, you can `init` a wallet with an existing recovery phrase using the `-r` `--recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
@@ -132,43 +134,14 @@ Please back-up these words in a non-digital format.
 Command 'init' completed successfully
 ```
 
-Note this will just recreate your wallet seed, not restore your wallet's contents from the chain's UTXO set. If you wish to restore your wallet outputs, you then need to run [`grin-wallet restore`](#restore)
-
-It is highly recommended that you back up the `~/.grin/main/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
+This command will recreate your existing wallet seed. On first run, the wallet will scan the entire chain and restore any outputs that may belong to the wallet.
 
 ## recover
 
-The `recover` command is used to regenerate your wallet seed file from your recovery phrase. Note that this operation only restores your seed file, not the outputs stored in your wallet. If, for instance, you forget your wallet password, you can run `grin-wallet recover`, and (provided you used the correct recovery phrase,) your wallet contents should again be usable.
-
-If you're lost your password and want to recover your wallet seed while keeping all wallet contents intact, run:
+The `recover` command is used to display the wallet's 24 (or 12) word recovery phrase, e.g:
 
 ```sh
 grin-wallet recover
-
-Existing wallet.seed file already exists. Continue?
-Continuing will back up your existing 'wallet.seed' file as 'wallet.seed.bak'
-
-Replace seed? (y/n)> y
-Please enter your recovery phrase:
-phrase> bracket sail recipe violin blur trip public dance ladder wire fuel aunt rude vast gas funny deposit health fame illegal spare spell finger deer
-Please provide a new password for the recovered wallet
-Password: 
-Confirm Password: 
-20190109 16:16:00.378 WARN grin_wallet::types - /home/me/wallet_data/wallet.seed backed up as /home/me/wallet_data/wallet.seed.bak
-20190109 16:16:00.383 WARN grin_wallet::types - Seed created from word list
-Command 'recover' completed successfully
-```
-
-As shown above, you will be asked to confim backing up your existing `wallet.seed` file, an then prompted for your recovery phrase as well as a new password for your seed file. The old `wallet.seed` file will be renamed as described in the log output.
-
-To recreate a wallet from scratch, you can also pass `-r` to [`grin-wallet init)`](#init).
-
-If you're restoring a wallet from scratch, you'll then need to use the [`grin-wallet restore`](#restore) command to scan the chain for your outputs and restore them. 
-
-You can also view your recovery phrase with your password by running the recover command with the -d (display) argument, e.g:
-
-```sh
-grin-wallet recover -d
 Password:
 Your recovery phrase is:
 
