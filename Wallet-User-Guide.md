@@ -72,6 +72,14 @@ By default grin will create all wallet files in the hidden directory `.grin` und
 
 Logging configuration for the wallet is read from `grin-wallet.toml`.
 
+## Tor Sending configuration
+
+`grin-wallet.toml` contains a [tor] section used to configure values when sending or listening via TOR.
+
+`use_tor_listener` specifies whether the tor listener should also be invoked when starting the wallet listener via [`listen`](#listen). This defaults to true
+
+`socks_proxy_address` contains the listening address of TOR's socks proxy port. (This should generally be left alone)
+
 # Global Wallet Arguments
 
 ## Account
