@@ -344,7 +344,7 @@ Payment proofs require that a wallet has some way to identify itself. Grin's pay
 
 Conveniently, this address also corresponds to the TOR hidden service address used by a wallet listening over TOR. This, when sending a transaction and requesting a payment proof via TOR, the sender does not need to specify any additional information when requesting a payment proof.
 
-To request the listener fill in a payment proof, use the `--request-payment-proof` (`-y`) flag when performing as send. If sending via TOR:
+To request the that the recipient complete a payment proof as part of a transaction, use the `--request-payment-proof` (`-y`) flag when performing as send. If sending via TOR:
 
 ```sh
 grin-wallet send -y -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
