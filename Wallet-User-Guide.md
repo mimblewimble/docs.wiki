@@ -27,6 +27,10 @@
     - [outputs](#outputs)
     - [txs](#txs)
     - [cancel](#cancel)
+    - [receive](#receive)
+    - [pay](#pay)
+    - [finalize](#finalize)
+    - [post](#post)
     - [repost](#repost)
     - [check](#check)
     - [restore](#restore)
@@ -34,6 +38,8 @@
     - [Keybase](#keybase)
 
 # General Information
+
+The information on this page is current as of v3.0.0
 
 ## Wallet File Structure
 
@@ -513,7 +519,7 @@ Sender Signature: 66aee2aa869b949a05af45a380826cf820dd3759a0c57ac887c754ad932498
 
 ## cancel
 
-Everything before Step 6 in the (`send`)[#send] phase above happens completely locally in the wallets' data storage and separately from the chain. Since it's very easy for a sender, (through error or malice,) to fail to post a transaction to the chain, it's very possible for the contents of a wallet to become locked, with all outputs unable to be selected because the wallet is waiting for a transaction that will never hit the chain to complete. 
+Everything before Step 6 in the [`send`](#send) phase above happens completely locally in the wallets' data storage and separately from the chain. Since it's very easy for a sender, (through error or malice,) to fail to post a transaction to the chain, it's very possible for the contents of a wallet to become locked, with all outputs unable to be selected because the wallet is waiting for a transaction that will never hit the chain to complete. 
 
 For example, this transaction from `grin-wallet txs` is showing as `confirmed == false`:
 
@@ -557,7 +563,7 @@ Payment Proof - Transaction '8'
 None
 ```
 
-Note that the Sent transaction has been cancelled, the locked outputs are marked for spending again, and the corresponding change output was removed from the wallet. If I were the recipient, my output would have been deletedt.
+Note that the Sent transaction has been cancelled, the locked outputs are marked for spending again, and the corresponding change output was removed from the wallet. If I were the recipient, my output would have been deleted.
 
 Be sure to use this command with caution. It's generally best to confirm with the other party reasons for not completing the transaction before cancelling. However, if you should make a mistake and cancel a transaction that the other party then completes and posts, don't worry. The wallet will scan the chain for outputs that belong to you and re-create the outputs and transaction in your wallet (with some transaction detail possibly missing).
 
@@ -579,8 +585,34 @@ You can also use the `repost` command to dump the transaction in a raw json form
 grin-wallet repost -i 3 -m tx_3.json
 ```
 
-This will create a file called tx_3.json containing your raw transaction data. Note that this formatting in the file isn't yet very user-readable.
+This will create a file called tx_3.json containing your raw transaction data. Note that this formatting in the file isn't very user-readable.
 
+## receive
+
+Recieves a file-based transaction from a sender. See the workflow in the [`send`](#send) command for further detail on how this command is used.
+
+## pay
+
+Pays a file-based invoice transaction received from an initiator. Note that many of the flags and options here are the same as those found in the [`send`](#send) command. See the workflow in the [`invoice`](#invoice) command for further detail on how this command is used..
+
+
+## finalize
+
+Used to complete a file-based transaction that has already been completed by the transaction recipient. For example:
+
+```sh
+grin-wallet finalize -i "tx_3.tx.resp"
+```
+
+This will attempt to finalize the transaction and post it to the chain. If you don't wish the completed transaction to be posted to the chain, specify an output file with the `-d`, `--dest` option:
+
+```sh
+grin-wallet finalize -d "tx_3_finalized.tx" -i "tx_3.tx.resp"
+```
+
+This finalized transaction can then be posted to the chain via the [`post`](#post) command.
+
+## post
 ## check
 
 If for some reason the wallet [cancel](#cancel) commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check` and [`restore`](#restore). It's highly recommended you try the `check` command first, as it will leave your transaction history log intact.
