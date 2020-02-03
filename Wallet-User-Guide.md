@@ -22,7 +22,7 @@
         * [Sending via file](#sending-via-tor)
         * [Self-sending](#self-sending)
         * [Requesting a payment proof](#requesting-a-payment-proof)
-        * [Sending an invoice transaction](#sending-an-invoice-transaction)
+    - [invoice](#invoice)
     - [outputs](#outputs)
     - [txs](#txs)
     - [cancel](#cancel)
@@ -318,7 +318,31 @@ When sending to self, the transaction will be created and posted to the chain in
 
 ### Requesting a Payment Proof
 
-### Sending an Invoice Transaction
+As of v3.0.0, it is possible to request that the recipient fill out a payment proof when responding to your transaction. When the transaction is completed, the sender will have intractable proof that the funds in the transaction were received by the recipient's wallet.
+
+Payment proofs require that a wallet has some way to identify itself. Grin's payment proofs rely on the wallet deterministically generating a unique address from its master seed. Note that this is not the same concept of address that other Bitcoin-based cryptocurrencies might use to build transactions (as MimbleWimble has no addresses); this address is used uniquely for payment-proof identification.
+
+Conveniently, this address also corresponds to the TOR hidden service address used by a wallet listening over TOR. This, when sending a transaction and requesting a payment proof via TOR, the sender does not need to specify any additional information when requesting a payment proof.
+
+To request the listener fill in a payment proof, use the `--request-payment-proof` (`-y`) flag when performing as send. If sending via TOR:
+
+```sh
+grin-wallet send -y -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
+```
+
+If not sending via TOR, a payment proof can still be specified so long as the recipient provides the user with their address (which can be retrieved via the [`address`](#address) command). If not sending via TOR, this must be provided via the `--proof-address` (`-z`) option:
+
+```sh
+grin-wallet send -y -z zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid -d "http://192.168.0.2:3415" 60.00
+```
+
+Once a payment-proof enabled transaction is completed, the proof can be viewed in the sender's transaction log when viewing a single transaction (see the [`txs`](#txs) command). It can also be exported and verified via the [`export-proof`](#export-proof) and [`verify_proof`](#verify-proof) commands.
+
+## invoice
+
+It is also possible to send an `invoice` transaction, e.g. a transaction in which the initiator requests an amount for payment, and sends to the other party to pay the amount into the transaction.
+
+Since invoice transactions require manual confirmation from the party inserting the funds, they can only be created and sent to payers via file. The command is
 
 ### Other flags
 
