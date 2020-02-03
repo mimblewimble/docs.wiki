@@ -32,8 +32,8 @@
     - [finalize](#finalize)
     - [post](#post)
     - [repost](#repost)
-    - [check](#check)
-    - [restore](#restore)
+    - [scan](#scan)
+    - [export_proof/verify_proof](#export_proof-verify_proof)
 - [Wallet Plugins](#wallet-plugins)
     - [Keybase](#keybase)
 
@@ -649,6 +649,9 @@ In addition to the above repairs, this command will also attempt to cancel any t
 It should not usually be necessary to run this command manually. 
 
 Also note that on initializing a wallet from an existing seed via the [`grin-wallet init -r`](#init) command, this scan is performed automatically on first run.
+
+## export_proof/verify_proof
+
 
 # Wallet plugins
 
