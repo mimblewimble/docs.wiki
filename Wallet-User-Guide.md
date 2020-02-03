@@ -209,7 +209,7 @@ Command 'info' completed successfully
 
 ## listen
 
-The `listen` command opens an http and TOR (if available) listener on the specified port, which will listen for:
+The `listen` command opens an http and (if available) TOR listener on the specified port, which will listen for:
 
 * Coinbase Transaction from a mining server
 * Transactions initiated by other parties
@@ -220,19 +220,23 @@ By default the `listen` commands runs in a manner that only allows http access f
 grin-wallet -e listen
 ```
 
+Note that listening externally via the `-e` switch is not necessary when using your TOR hidden service address ([see below](#listening-via-tor).
+
 To change the port on which the wallet is listening, either configure `api_listen_port` in `grin-wallet.toml` or use the `-l` flag, e.g:
 
 ```sh
 grin-wallet -l 14000 listen
 ```
 
-The wallet will listen for requests until the process is cancelled with `<Ctrl-C>`. Note that external ports/firewalls need to be configured properly if you're expecting requests from outside your local network (well out of the scope of this document).
+The wallet will listen for requests until the process is cancelled with `<Ctrl-C>`. Note that external ports/firewalls need to be configured properly if you're expecting requests from outside your local network (well out of the scope of this document). As an alternative to this, you can ensure your wallet is:
 
 ### Listening via TOR
 
 As of v3.0.0, the wallet listener is capable of listening via a TOR hidden service. This means that listeners do not have to worry about configuring their network or firewalls so long as your machine can connect to the TOR network.
 
-The wallet listener will automatically listen via TOR so long as the `tor` or `tor.exe` executable is available on the system path. If tor is found, the wallet will automatically configure a hidden service and display the wallet's listening address. This address can then be provided to other users to send you funds via the [`send`](#send) command.
+The wallet listener will automatically listen via TOR so long as the `tor` or `tor.exe` executable is available on the system path. If TO is found, the wallet will automatically configure a hidden service and display the wallet's listening address. This address can then be provided to other users to send you funds via the [`send`](#send) command.
+
+Note that the TOR listener still requires the http listener to be active, however it does not need to be listening externally (i.e. with the `-e`) flag. So long as the TOR executable is on the path, it should suffice to run `grin-wallet listen`.
 
 ## send
 
