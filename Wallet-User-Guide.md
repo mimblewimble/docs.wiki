@@ -36,6 +36,7 @@ A Grin wallet maintains its state in an LMDB database, with the master seed stor
       -db/
          -/lmdb
       wallet.seed
+   -tor/
    grin-wallet.toml
    grin-wallet.log
 ```
@@ -43,6 +44,8 @@ A Grin wallet maintains its state in an LMDB database, with the master seed stor
 * `grin-wallet.toml` contains configuration information for the wallet. You can modify values within to change ports, the address of your grin node, or logging values.
 
 * `wallet_data/wallet.seed` is your master seed file. Its contents are encrypted with your password (required). You should back this file up somewhere in order to be able to recover or restore your wallet. Your seed file can also be recovered using a seed phrase if you lose this file or forget your password.
+
+* `tor` contains TOR configuration files used by the wallet listener. There should be no need to manipulate anything in this directory manually.
 
 ## Data Directory
 
