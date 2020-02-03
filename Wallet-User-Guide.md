@@ -613,69 +613,42 @@ grin-wallet finalize -d "tx_3_finalized.tx" -i "tx_3.tx.resp"
 This finalized transaction can then be posted to the chain via the [`post`](#post) command.
 
 ## post
-## check
 
-If for some reason the wallet [cancel](#cancel) commands above don't work and you believe your outputs are in an inconsistent state, you have two options, `check` and [`restore`](#restore). It's highly recommended you try the `check` command first, as it will leave your transaction history log intact.
-
-The `check` command will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked 'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). It will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'
-
-For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before trying this command, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
-
-To attempt a repair, ensure a wallet listener isn't running, and enter:
+Posts a finalized transaction saved to file via the [`finalize`](#finalize) command.
 
 ```sh
-grin-wallet check
+grin-wallet post -i "tx_3_finalized.tx"
 ```
 
-The operation may take some time (it's advised to only perform this operation using a release build,) and it will report any inconsistencies it finds and repairs it makes. Once it's done, the state of your wallet outputs should match the contents of the chain's UTXO set.
+## scan
 
-## restore
+The wallet continually scans the outputs on the chain to help ensure the wallet is in a consistent state. For instance, transactions or outputs that may have been lost via the [`cancel`](#cancel) command will usually be restored. 
 
-If [`check`](#check) isn't working, or you need to restore your wallet from a backed up `wallet.seed` file and password, or have recovered the wallet seed from a recovery phrase, you can perform a full wallet restore.
-
-This command acts similarly to the check command in that it scans the UTXO set for your outputs, however it will only restore found UTXOs into an empty wallet, refusing to run if the wallet isn't empty.
-
-### Preparing to restore from a backed-up `wallet.seed` file
-Generate an empty wallet somewhere with:
+If for some reason the you believe your outputs and transactions are in an inconsistent state, you can initiate a manual `scan` process, which will scan the node's entire output set and attempt to fix/restore missing outputs and transactions:
 
 ```sh
-grin-wallet init -h
+grin-wallet scan
 ```
 
-Delete the newly generated wallet seed file:
+If you'd like to limit the scan to a certain number of blocks, you can specify the first block from which to scan via the `-h`, `--start_height` option:
 
 ```sh
-[host@new_wallet_dir]$ rm wallet_data/wallet.seed
+grin-wallet scan -h 500000
 ```
-Copy your backed up `wallet.seed` file into the new `wallet_data` directory.
 
-### Preparing to restore from a recovery phrase
+The `scan` command will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked 'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). 
 
-Create a new wallet using the `-r` flag:
+If you would like to also cancel any transaction log entries and delete any unconfirmed outputs, you can specify the `-d`, `--delete-unconfirmed` flag:
 
 ```sh
-grin-wallet init -r
+grin-wallet scan -d
 ```
 
-or to create in the current directory instead of in ~/.grin:
+In addition to the above repairs, this command will also attempt to cancel any transaction log entries associated with any locked outputs or outputs incorrectly marked 'Spent'. For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before using the -d flag, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
 
-```
-grin-wallet init -hr
-```
+It should not usually be necessary to run this command manually. 
 
-Check the the [`grin-wallet recover`](#recover) command for further options
-
-### Performing the restore
-
-Ensure the Grin node with which your wallet is communicating is running, and make sure nothing is attempting to mine into your wallet. If you're restoring into a custom wallet location, ensure your current directory is the one containing its `grin-wallet.toml` file.
-
-Then:
-
-```sh
-grin-wallet restore
-```
-
-Note this operation can potentially take a long time. Once it's done, your wallet outputs should be restored, and you'll be able to transact with your restored wallet as before the backup. Your transaction log history is not restored, and will simply contain incoming transactions for each output found.
+Also note that on initializing a wallet from an existing seed via the [`grin-wallet init -r`](#init) command, this scan is performed automatically on first run.
 
 # Wallet plugins
 
