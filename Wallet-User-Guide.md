@@ -180,9 +180,7 @@ ____ Wallet Accounts ____
 
 ## info
 
-The `info` command summarizes wallet account balances. Note that the `Total` sum may appear
-inflated if you have a lot of unconfirmed outputs in your wallet (especially ones where a transaction is initiated by other parties
-who then never it by posting to the chain). `Currently Spendable` is the most accurate field to look at here.
+The `info` command summarizes wallet account balances.
 
 ```sh
 grin-wallet info
@@ -193,30 +191,20 @@ ____ Wallet Summary Info - Account 'default' as of height 13833 ____
  Total                            | 60.482000000
  Immature Coinbase (< 1440)       | 60.030000000
  Awaiting Confirmation (< 10)     | 0.452000000
+ Awaiting Finalization            | 1200.453000000
  Locked by previous transaction   | 1200.453000000
  -------------------------------- | -------------
  Currently Spendable              | 0.000000000
 
 Command 'info' completed successfully
-
 ```
 
-And you can pass the `minimum confirmations` optional parameter for this `info` command:
-```sh
-grin-wallet info --min_conf=100
-Password:
-
-____ Wallet Summary Info - Account 'default' as of height 33868 ____
-
- Total                            | 0.407000000 
- Awaiting Confirmation (< 100)    | 0.058333333 
- Locked by previous transaction   | 0.174333333 
- -------------------------------- | ------------- 
- Currently Spendable              | 0.348666667 
-
-Command 'info' completed successfully
-
-```
+* **Total** is the total confirmed amount in the wallet, including coins ready for spending and those awaiting confirmation.
+* **Immature coinbase** denotes coinbase rewards in the wallet that have not yet matured and are unavailable for spending (you must wait a day's worth of blocks, or 1440 before spending coinbase outputs).
+* **Awaiting confirmation** denotes the balance from transactions that have appeared on-chain but for which your wallet is waiting a set number of blocks before marking them as spendable. You can override this value by providing the `-c` (`--minimum_confirmations`) switch to the wallet.
+* **Awaiting Finalization** is the balance from transactions that have not yet appeared on the chain. This is usually due to the other involved party not having completed or posted a transaction. This amount does not appear in the wallet total.
+* ** Locked by previous transaction ** is the balance locked by a previous transaction you have made that is currently awaiting finalization. This is usually made up of change outputs that are to be returned to your wallet. Once the involved transaction appears on chain, these outputs should become unlocked and available for spending.
+* **Currently Spendable** is the amount currently available for transacting.
 
 ## listen
 
