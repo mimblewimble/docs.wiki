@@ -203,7 +203,7 @@ Command 'info' completed successfully
 * **Immature coinbase** denotes coinbase rewards in the wallet that have not yet matured and are unavailable for spending (you must wait a day's worth of blocks, or 1440 before spending coinbase outputs).
 * **Awaiting confirmation** denotes the balance from transactions that have appeared on-chain but for which your wallet is waiting a set number of blocks before marking them as spendable. You can override this value by providing the `-c` (`--minimum_confirmations`) switch to the wallet.
 * **Awaiting Finalization** is the balance from transactions that have not yet appeared on the chain. This is usually due to the other involved party not having completed or posted a transaction. This amount does not appear in the wallet total.
-* ** Locked by previous transaction ** is the balance locked by a previous transaction you have made that is currently awaiting finalization. This is usually made up of change outputs that are to be returned to your wallet. Once the involved transaction appears on chain, these outputs should become unlocked and available for spending.
+* **Locked by previous transaction** is the balance locked by a previous transaction you have made that is currently awaiting finalization. This is usually made up of change outputs that are to be returned to your wallet. Once the involved transaction appears on chain, this balance should become unlocked and available for spending.
 * **Currently Spendable** is the amount currently available for transacting.
 
 ## listen
