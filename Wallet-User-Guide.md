@@ -15,6 +15,7 @@
     - [account](#account)
     - [info](#info)
     - [listen](#listen)
+        * [Listening via TOR](#listening-via-tor)
     - [send](#send)
     - [outputs](#outputs)
     - [txs](#txs)
