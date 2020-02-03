@@ -652,6 +652,29 @@ Also note that on initializing a wallet from an existing seed via the [`grin-wal
 
 ## export_proof and verify_proof
 
+**These commands are currently available on the master branch only, and scheduled for release in v3.1.0**
+
+Payment proofs can be exported for validation by other wallets. To export a payment proof for a transaction, a payment proof must have been requested for a transaction, and the transaction must have been completed.
+
+The sender can then export the payment proof by specifying either the transaction ID or transaction log ID of the transaction:
+
+```sh
+grin-wallet export_proof -i 26 proof.txt
+```
+
+Another wallet can then verify this proof via the `verify_proof` command. Briefly, this ensures that:
+* The kernel for the transaction in the proof is validated and can be found on-chain
+* Both the sender and recipient's signatures correctly sign for the amount and the kernel.
+
+Additionally, if the sender or recipient address belongs to the wallet doing the verification, the user will be informed.
+
+```sh
+grin-wallet verify_proof proof.txt
+Password: 
+Payment proof's signatures are valid.
+The proof's recipient address belongs to this wallet.
+Command 'verify_proof' completed successfully
+```
 
 # Wallet plugins
 
