@@ -105,7 +105,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 ### 新闻
 * 在区块高度为524,160的地方，Grin成功升级至v3.0.0。
 * [CVE-2020-6638](https://github.com/mimblewimble/grin-security/blob/master/CVEs/CVE-2020-6638.md)的详细信息已发布，这是一个中等严重程度的漏洞，作为v3.0.0补丁的一部分进行了发布，无需采取其他措施。
-* Grin论坛移至https://forum.grin.mw[https://forum.grin.mw/]。
+* Grin论坛移至[https://forum.grin.mw](https://forum.grin.mw/)。
 * 上周是Grin一周年纪念日，Crytponomist为Grin发表了一篇[文章](https://en.cryptonomist.ch/2020/01/17/grin-birthday-hard-fork-update/)。
 * Grin Amsterdam在2019年成功举办活动后，获得了来自李启威的莱特币基金会对Grin Amsterdam 2020年的[赞助](https://twitter.com/GrinAmsterdam/status/1217114850100490241)。
 ### 开发
