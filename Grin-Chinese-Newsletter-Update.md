@@ -3,6 +3,22 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 *** 
+## （2020年2月11日）第84期
+### 开发
+* 在grin代码库中，有96个待解决问题。在grin-wallet代码库中，有25个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并7个改进代码请求，共有4名贡献者。
+* grin-wallet v3.1.0的[里程碑](https://github.com/mimblewimble/grin-wallet/milestone/7)已在GitHub上更新。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-jan-to-march-2020/6878/5)。
+* 再过一周，[Elder channels](https://gist.github.com/antiochp/78fe813b6c2c0612593f8747390a8aae)（Grin上的支付频道，当前为v5）将进行新一轮的迭代，由antiochp提供。
+* 上周的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200204-meeting-development.md)讨论的内容有：钱包v3.1.0的计划（节点的计划发布版本为4.0.0），并讨论了如何处理集成测试，这引发了考虑建立专门的质量检查团队的思考。
+### 治理
+* 新的RFC：针对[Grin基金会的支出指南](https://github.com/mimblewimble/grin-rfcs/pull/41)发布。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、[基金会支出指南](https://github.com/mimblewimble/grin-rfcs/pull/41)（核心团队）
+* 开放的RFC：
+[Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）、[安全子团队](https://github.com/mimblewimble/grin-rfcs/pull/39)（核心团队）
+***
 ## (2020年2月5日）第83期
 ### 新闻
 * [grin-wallet用户指南](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide)已经更新到3.0.0版本。
