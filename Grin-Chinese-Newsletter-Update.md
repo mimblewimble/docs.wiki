@@ -3,6 +3,34 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 *** 
+（2020年1月21日）第81期
+### 新闻
+* 在区块高度为524,160的地方，Grin成功升级至v3.0.0。
+* [CVE-2020-6638](https://github.com/mimblewimble/grin-security/blob/master/CVEs/CVE-2020-6638.md)的详细信息已发布，这是一个中等严重程度的漏洞，作为v3.0.0补丁的一部分进行了发布，无需采取其他措施。
+* Grin论坛移至https://forum.grin.mw[https://forum.grin.mw/]。
+* 上周是Grin一周年纪念日，Crytponomist为Grin发表了一篇[文章](https://en.cryptonomist.ch/2020/01/17/grin-birthday-hard-fork-update/)。
+* Grin Amsterdam在2019年成功举办活动后，获得了来自李启威的莱特币基金会对Grin Amsterdam 2020年的[赞助](https://twitter.com/GrinAmsterdam/status/1217114850100490241)。
+### 开发
+* 在grin代码库中，有115个待解决问题。在grin-wallet代码库中，有30个待解决问题。
+* grin代码库合并5个改进代码请求，grin-wallet代码库合并7个改进代码请求，共有6名贡献者。
+* yeastplume[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-jan-to-march-2020/6878/2)发布。
+* 关于C29/31/32算法的难度、迭代介绍都在[这里](https://github.com/Lolliedieb/lolMiner-releases/wiki/All-you-need-to-know-about-Grin-difficulty,-C29,-C31-fade-out-and-C32)了，作者lolliedieb。
+* Grin论坛中讨论了BLS签名的[利与弊](https://forum.grin.mw/t/grin2020-roadmap-calling-for-blog-posts-with-ideas/6327/32)。
+### 治理
+* [Grin 2020路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)在收到反馈后进行了更新。
+* 在上周的[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200114-meeting-governance.md)上，Grin委员会批准了lehnberg 2020年第一季度资金申请提案，同时还讨论了2020年路线图和论坛迁移事宜。
+* 资金申请提案：[区块链免费教育书籍](https://forum.grin.mw/t/request-for-funding-free-educational-book-about-blockchain/6951/)。
+### 生态
+* 芯动矿机宣布[取消ASIC矿机生产](https://forum.grin.mw/t/innosilicon-grin-asic-cancelled/6941)。
+* Grin++的开发人员DavidBurkett[为Tor用户引入了中继器](https://forum.grin.mw/t/an-easier-way-to-receive-grins/6959)，使用户能够通过http和https接收来自交易所的Grin代币，作为hedwig、ngrok等的替代方法。开放给所有Grin钱包用户使用。
+* [Niffler v0.5.0](https://github.com/grinfans/Niffler/releases/tag/v0.5.0)发布，支持Grin v3.0.0。
+* [Ironbelly v3.0.2](https://ironbelly.app/2020/01/15/hard-fork-2.html)发布，支持Grin v3.0.0，包括安卓和iOS版本。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）
+***
 ## （2020年1月14日）第80期
 ### 新闻
 *[GRINOIRE开箱视频](https://www.youtube.com/watch?v=Ekc3TR5MUgQ)：如果你对密码朋克的故事很感兴趣，那么千万不要错过这本书。
