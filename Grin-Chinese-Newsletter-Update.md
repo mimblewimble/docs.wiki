@@ -3,7 +3,28 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 *** 
-（2020年1月28日）第82期
+## (2020年2月5日）第83期
+### 新闻
+* [grin-wallet用户指南](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide)已经更新到3.0.0版本。
+* 点击[此处](https://www.apollocap.io/blog/2020/1/28/grin-birth-of-a-newnbspasset)查看lehnberg与Apollo capital进行的视频访谈。
+* 曾经在论坛中提到过的区块链免费教育书籍，现在正在进行[社区众筹](https://forum.grin.mw/t/crowdfunding-for-free-educational-book-about-blockchain-branded-by-grin-community/7006)。
+* DavidBurkett发表[1月进展更新](https://litecointalk.io/t/mimblewimble-progress-update-thread/26678/13)，涉及Grin++和莱特币上的MW扩展区块。
+### 开发
+* 在grin代码库中，有96个待解决问题。在grin-wallet代码库中，有24个待解决问题。
+* grin代码库合并10个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有6名贡献者。
+### 研究
+* [Elder channels v4](https://gist.github.com/antiochp/42506a9a1b965dd3d4fd177cff67818d)，Grin上的支付通道，由antiochp提出。
+* DavidBurkett发表了[“Mimblewimble上的非交互式交易”](https://gist.github.com/DavidBurkett/32e33835b03f9101666690b7d6185203)提案。
+### 治理
+* 本次[治理会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200128-meeting-governance.md)讨论的内容包括：区块链免费教育书籍的资金请求、子团队更名、RFC的引导、网站和论坛更新。
+* Keybase chat-widget由nijynot提供，已[开源](https://github.com/mimblewimble/keybase-chat-widget)。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、[安全子团队](https://github.com/mimblewimble/grin-rfcs/pull/39)（核心团队）
+* 开放的RFC：
+[Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）
+***
+## （2020年1月28日）第82期
 ### 新闻
 * v4.0.0网络升级（预计于2020年6月）的[初步信息和时间表](https://forum.grin.mw/t/grin-v4-0-0-network-upgrade-hard-fork-3-july-2020/7001)发布。
 ### 开发
@@ -17,11 +38,11 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * joltz提交了新的[安全子团队RFC草案](https://github.com/mimblewimble/grin-rfcs/pull/39)。
 ### RFC
 * 草案：
-[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、(安全子团队)[https://github.com/mimblewimble/grin-rfcs/pull/39]（核心团队）
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、[安全子团队](https://github.com/mimblewimble/grin-rfcs/pull/39)（核心团队）
 * 开放的RFC：
 [Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）
 ***
-（2020年1月21日）第81期
+## （2020年1月21日）第81期
 ### 新闻
 * 在区块高度为524,160的地方，Grin成功升级至v3.0.0。
 * [CVE-2020-6638](https://github.com/mimblewimble/grin-security/blob/master/CVEs/CVE-2020-6638.md)的详细信息已发布，这是一个中等严重程度的漏洞，作为v3.0.0补丁的一部分进行了发布，无需采取其他措施。
