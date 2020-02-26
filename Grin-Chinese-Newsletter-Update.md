@@ -3,6 +3,24 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 *** 
+（2020年1月28日）第82期
+### 新闻
+* v4.0.0网络升级（预计于2020年6月）的[初步信息和时间表](https://forum.grin.mw/t/grin-v4-0-0-network-upgrade-hard-fork-3-july-2020/7001)发布。
+### 开发
+* 在grin代码库中，有95个待解决问题。在grin-wallet代码库中，有27个待解决问题。
+* grin代码库合并4个改进代码请求，grin-wallet代码库合并4个改进代码请求，共有6名贡献者。
+* [开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200121-meeting-development.md)讨论了很多内容：筛选流程、节点上的覆盖网络/ i2p、发布计划、决定不进行最低rust版本要求、对稳定的分支进行调查等。
+* yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-jan-to-march-2020/6878/3)。
+* jaspervdm发表在P2P层中实现[async / .await功能](https://github.com/mimblewimble/grin/pull/3206)的PR草案。
+* 论坛中对基于[VRF挖矿](https://forum.grin.mw/t/preventing-pooled-mining-by-vrf-based-mining/6972)进行了技术讨论。
+### 治理
+* joltz提交了新的[安全子团队RFC草案](https://github.com/mimblewimble/grin-rfcs/pull/39)。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）、(安全子团队)[https://github.com/mimblewimble/grin-rfcs/pull/39]（核心团队）
+* 开放的RFC：
+[Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）
+***
 （2020年1月21日）第81期
 ### 新闻
 * 在区块高度为524,160的地方，Grin成功升级至v3.0.0。
