@@ -3,6 +3,25 @@ Weekly updates for Grin Chinese newsletter which is published by [头等仓](htt
 
 Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin中文社群。基于[Daniel Lehnberg](https://github.com/lehnberg)的英文版[Grin Newsletter](https://grinnews.substack.com/)翻译，并综合Grin中文社群动态整理发布。
 *** 
+## （2020年1月14日）第80期
+### 新闻
+*[GRINOIRE开箱视频](https://www.youtube.com/watch?v=Ekc3TR5MUgQ)：如果你对密码朋克的故事很感兴趣，那么千万不要错过这本书。
+### 开发
+* 在grin代码库中，有112个待解决问题。在grin-wallet代码库中，有27个待解决问题。
+* grin代码库合并3个改进代码请求，grin-wallet代码库合并0个改进代码请求，共有0名贡献者。
+* [Grin v3.0.0](https://www.grin-forum.org/t/grin-grin-wallet-3-0-0-released/6853)网络升级将于北京时间1月16日进行，每位用户都需要升级至该版本。
+* 上周的[开发会议讨](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200107-meeting-development.md)论了最初的v3.1.0计划、集成测试和安装包资源库。
+* yeastplume发布[每周更新](https://www.grin-forum.org/t/yeastplume-progress-update-thread-jan-to-march-2020/6878)。
+* 用户alexbyrnes发布了一个先行版的[Grinbot](https://github.com/alexbyrnes/grinbot)，这是一个支持投放于Keybase或者Telegram的Grin钱包机器人。
+### 治理
+* 点击此处查看Grin官网新的[资金介绍](https://grin.mw/fund)界面。
+* [Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)初步草案发布。
+### RFC
+* 草案：
+[Relative kernels](https://github.com/mimblewimble/grin-rfcs/pull/19)（节点开发小组）、[通过继电器进行异步处理](https://github.com/mimblewimble/grin-rfcs/pull/25)（钱包开发小组）、[多重命名钱包](https://github.com/mimblewimble/grin-rfcs/pull/12)（钱包开发小组）
+* 开放的RFC：
+[Grin 2020年路线图](https://github.com/mimblewimble/grin-rfcs/pull/38)（Grin核心团队）
+***
 ## （2020年01月06日）第79期
 ### 新闻
 * 正如大家所担心的那样，grin-tech.org这个老域名落入了不知名人士之手。请不要再信任这个网站，捐款地址只以grin-pm资源库列出的地址为准。
