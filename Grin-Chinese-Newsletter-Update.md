@@ -9,13 +9,9 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * grin代码库合并2个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有3名贡献者。
 *上次的[开发会议](https://github.com/mimblewimble/grin-pm/blob/master/notes/20200218-meeting-development.md)确定节点将发布v3.1.0版本，钱包和节点的版本将于本周发布。
 * grin v3.1.0
-  · [beta 1](https://github.com/mimblewimble/grin/releases/tag/v3.1.0-beta.1)二进制文件发布
-  · [版本说明](https://github.com/mimblewimble/grin/issues/3239)
-  · [里程碑](https://github.com/mimblewimble/grin/milestone/16)
+[beta 1](https://github.com/mimblewimble/grin/releases/tag/v3.1.0-beta.1)二进制文件发布、[版本说明](https://github.com/mimblewimble/grin/issues/3239)、[里程碑](https://github.com/mimblewimble/grin/milestone/16)
 * grin-wallet 3.1.0：
-  · [beta 1](https://github.com/mimblewimble/grin-wallet/releases/tag/v3.1.0-beta.1)二进制文件发布
-  · [版本说明](https://github.com/mimblewimble/grin-wallet/issues/333)
-  · [里程碑](https://github.com/mimblewimble/grin-wallet/milestone/7)
+ [beta 1](https://github.com/mimblewimble/grin-wallet/releases/tag/v3.1.0-beta.1)二进制文件发布、[版本说明](https://github.com/mimblewimble/grin-wallet/issues/333)、[里程碑](https://github.com/mimblewimble/grin-wallet/milestone/7)
 ### 治理
 * 新的RFC：[创建QA（质量保证）团队](https://github.com/mimblewimble/grin-rfcs/pull/45)
 ### RFC
@@ -33,9 +29,7 @@ Grin中文版周报，由[头等仓](https://first.vip/)整理并发布到Grin�
 * 在grin代码库中，有94个待解决问题。在grin-wallet代码库中，有26个待解决问题。
 * grin代码库合并8个改进代码请求，grin-wallet代码库合并3个改进代码请求，共有5名贡献者。
 * grin-wallet 3.1.0：
-  · [beta 1](https://github.com/mimblewimble/grin-wallet/releases/tag/v3.1.0-beta.1)二进制文件发布
-  · [版本说明](https://github.com/mimblewimble/grin-wallet/issues/333)
-  · [里程碑](https://github.com/mimblewimble/grin-wallet/milestone/7)
+[beta 1](https://github.com/mimblewimble/grin-wallet/releases/tag/v3.1.0-beta.1)二进制文件发布、[版本说明](https://github.com/mimblewimble/grin-wallet/issues/333)、[里程碑](https://github.com/mimblewimble/grin-wallet/milestone/7)
 * yeastplume发布[每周更新](https://forum.grin.mw/t/yeastplume-progress-update-thread-jan-to-march-2020/6878/6)。
 ### 治理
 * 新的[审核团队](https://github.com/mimblewimble/grin-rfcs/pull/42)的RFC草案已创建。
