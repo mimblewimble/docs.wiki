@@ -4,8 +4,6 @@ This document outlines items and timelines for known deliverables for Grin. By d
 
 ## 2020
 
-# 2020
-
 Full details: https://forum.grin.mw/t/grin2020-roadmap/7096
 
 ### Development
