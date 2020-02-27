@@ -20,8 +20,9 @@
 **Contributing**
 - [Contributing Guide](https://github.com/mimblewimble/grin/blob/master/CONTRIBUTING.md)
 - [Code Structure](https://github.com/mimblewimble/grin/blob/master/doc/code_structure.md)
-- [Code coverage and metrics](Code-coverage-and-metrics)
+- [[Code coverage and metrics|Code-coverage-and-metrics]]
 - [[Code Reviews and Audits|Code-reviews-and-audits]]
+- [[Adding repos to /mimblewimble | Adding-repos-to--mimblewimble]]
 
 **Development**
 - [Release planning](Release-planning)
