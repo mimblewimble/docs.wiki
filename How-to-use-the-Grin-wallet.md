@@ -122,7 +122,7 @@ This will create a response file called `my_grin_transaction.tx.response` which 
 
 _Running a wallet listener is considered an advanced operation, and should only be done by those who have the infrastructure to support it and are able to deal with NAT/Firewall issues, DOS concerns, etc, all of which are well beyond the scope of this guide_
 
-By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you can edit `~./grin-wallet.toml` as follows:
+By default, the wallet will only listen to requests on the local machine. To accept wallet connections from other machines, you can edit `~/.grin/main/grin-wallet.toml` as follows:
 
 Change
 ```toml
