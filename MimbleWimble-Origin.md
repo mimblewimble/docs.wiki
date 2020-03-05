@@ -1,3 +1,5 @@
+    [https://scalingbitcoin.org/papers/mimblewimble.txt](https://scalingbitcoin.org/papers/mimblewimble.txt)
+
     MIMBLEWIMBLE
     Tom Elvis Jedusor
     19 July, 2016
