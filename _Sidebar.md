@@ -2,6 +2,7 @@
 
 - [[Getting Started|Getting-Started-With-Grin:-Links-and-Resources]]
     - [[How to run a Grin Node|How-to-run-a-Grin-node]]
+    - [[How-to-run-a-Grin-Node-(Windows)|How-to-run-a-Grin-Node-(Windows)]]
     - [[How to use the Grin Wallet|How-to-use-the-Grin-wallet]]
     - [[How to mine Grin|How-to-mine-Grin]]
 - User Documentation
