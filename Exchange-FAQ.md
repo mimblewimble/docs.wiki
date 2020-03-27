@@ -54,7 +54,7 @@ This document provides general information to exchanges that are considering lis
   * [Legal disclaimer](#legal-disclaimer)
   * [Law firms engaged](#law-firms-engaged)
   * [Financial auditors engaged](#financial-auditors-engaged)
-
+- [Exchanges contact](#Exchange-Contact)
 
 # General info
 
@@ -307,3 +307,38 @@ We have no plans to increase the value of the token. We do however make continuo
 
 ## Financial auditors engaged
 
+# Exchange-Contact 
+Some (not all) Exchanges and their contact details
+
+**Hotbit**
+
+help desk: https://help.hotbit.io/hc/en-us/requests/new
+
+telegram: https://t.co/BqeB9zmzRX
+
+**Tradeogre**
+
+twitter: https://twitter.com/tradeogre
+
+**Kucoin**
+
+help desk: https://kucoin.zendesk.com/hc/en-us/requests/new
+
+telegram: https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg
+
+twitter: https://twitter.com/kucoincom
+
+**Gate.io**
+
+email: support@mail.gate.io
+
+telegram: https://t.me/gate_io
+
+
+**Poloniex**
+
+telegram: https://t.me/PoloniexAnnouncements
+
+twitter: http://twitter.com/poloniex
+
+help desk: https://support.poloniex.com/hc/en-us/requests/new
