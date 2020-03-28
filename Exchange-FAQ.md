@@ -108,7 +108,7 @@ The one and only [Ignotus Peverell](https://harrypotter.fandom.com/wiki/Ignotus_
 
 ## How is the project funded?
 
-We rely solely on donations to keep working on the project. See https://grin-tech.org/funding
+We rely solely on donations to keep working on the project. See https://grin.mw/funding
 
 ## What about 
 
@@ -214,7 +214,7 @@ Every six months for the first two years.
 
 ## Security audits
 
-The [crowdfunding campaign](https://grin-tech.org/sec_audit) for the security audit is finalized. A company has been found to carry out the audit and they are meant to start on it soon. More details to be added soon. At the same time, Jean-Philippe Aumasson volunteered to do an independent security audit (read his report [here](https://grin-tech.org/audits/jpa-audit-report.html)).
+The [crowdfunding campaign](https://grin.mw/sec_audit) for the security audit is finalized. A company has been found to carry out the audit and they are meant to start on it soon. More details to be added soon. At the same time, Jean-Philippe Aumasson volunteered to do an independent security audit (read his report [here](https://grin.mw/audits/jpa-audit-report.html)).
 
 Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 
