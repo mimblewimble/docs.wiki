@@ -72,7 +72,7 @@ https://github.com/mimblewimble/grin/milestones
 
 ### Website
 
-https://grin-tech.org/
+https://grin.mw
 
 ### Whitepaper
 
