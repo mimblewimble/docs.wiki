@@ -60,6 +60,7 @@ This document provides general information to exchanges that are considering lis
 # General info
 
 ## What is Grin?
+https://github.com/mimblewimble/grin/blob/master/doc/intro.md
 
 ## Current status
 
