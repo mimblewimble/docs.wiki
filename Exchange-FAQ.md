@@ -148,63 +148,63 @@ On the development side, key contributors to the core project can be found in th
 
 ## Protocol overview
 
-1. Basic Features: Transaction model: is it similar to UTXO in Bitcoin or Account in ETH?
+### Basic Features: Transaction model: is it similar to UTXO in Bitcoin or Account in ETH?
 
 UTXO-based model, similar to Bitcoin, with the caveat that there are [no addresses](https://github.com/mimblewimble/grin/blob/master/doc/grin4bitcoiners.md#wait-what-no-address) supported at the protocol level.
 
-2. Block time? 
+### Block time? 
 
 1 minute
 
-3. How is consensus achieved?
+### How is consensus achieved?
 
 Similar to Bitcoin, we use PoW mining and Nakamoto consensus.
 
-4. Is it possible to generate orphan blocks?
+### Is it possible to generate orphan blocks?
 
 Yes, no different to Bitcoin, inherent of PoW mining.
 
-5. Confirmation for a transaction?
+### Confirmation for a transaction?
 
 Block time is 1 minute, the main grin wallet waits for 10 block confirmations before it enables reusing a transaction output.
 
-6. Are failed txs included in block and the fee of tx be spent?
-7. Are smart contracts supported?
+### Are failed txs included in block and the fee of tx be spent?
+### Are smart contracts supported?
 
 No smart contracts but we can still support [some logic](https://github.com/mimblewimble/grin/blob/master/doc/contracts.md) on top of simple transaction.
 
-8. Support for mutiple kinds of coins on one blockchain? (waves for example)
+### Support for mutiple kinds of coins on one blockchain? (waves for example)
 
 Not at the moment, but we may support [Confidential Assets](https://forum.grin.mw/t/confidential-assets/1217) in the future.
 
-9. How many transaction types?
+### How many transaction types?
 
 Only one.
 
-10. Any bonus, interest offered? if any, pls offer a **detailed** document
+### Any bonus, interest offered? if any, pls offer a **detailed** document
 
 No bonuses.
 
-11. How are tx fees calculated?
+### How are tx fees calculated?
 
-    1. Calculate tx_weight first: `MAX(-1 * (num_inputs + 4 * (num_change_outputs + 1), 1)` 
-        * (+1 covers a single output on the receiver's side)
-    2. Calculate fee: `tx_weight * 0.001 GRIN`
+1. Calculate tx_weight first: `MAX(-1 * (num_inputs + 4 * (num_change_outputs + 1), 1)` 
+    * (+1 covers a single output on the receiver's side)
+2. Calculate fee: `tx_weight * 0.001 GRIN`
 
-12. Do you need to register an account?
+### Do you need to register an account?
 
 No accounts.
 
-13. What's the Block structure?
+### What's the Block structure?
 
 Block Header structure documented [here](https://github.com/mimblewimble/docs/wiki/Block-Header)
 
-14. What's the transaction structure?
+### What's the transaction structure?
 
 See [Grin Transactions Explained, Step-by-Step](https://medium.com/@brandonarvanaghi/grin-transactions-explained-step-by-step-fdceb905a853) and [What’s inside a Grin Transaction File?](https://medium.com/@brandonarvanaghi/whats-inside-a-grin-transaction-file-f062a0dcbf99).
 
-15. What's the Coinbase Maturity
-16. Is Multi-sig supported?
+### What's the Coinbase Maturity
+### Is Multi-sig supported?
 
 ## Proof of Work
 
