@@ -313,35 +313,12 @@ We have no plans to increase the value of the token. We do however make continuo
 # Exchange-Contact 
 Some (not all) Exchanges and their contact details
 
-**Hotbit**
+| Exchanges | Email | Help Desk | Telegram | Twitter |
+| --- | --- | --- | --- | --- |
+| Gate.io | [✓¹](support@mail.gate.io) | | [✓¹](https://t.me/gate_io)
+| Hotbit | | [✓¹](https://help.hotbit.io/hc/en-us/requests/new) | [✓¹](https://t.co/BqeB9zmzRX) | |
+| Kucoin | | [✓¹](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓¹](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓¹](https://twitter.com/kucoincom) | 
+| Poloniex | | | [✓¹](https://t.me/PoloniexAnnouncements) | |
+| Tradeogre | | | | [✓¹](https://twitter.com/tradeogre) |
 
-help desk: https://help.hotbit.io/hc/en-us/requests/new
-
-telegram: https://t.co/BqeB9zmzRX
-
-**Tradeogre**
-
-twitter: https://twitter.com/tradeogre
-
-**Kucoin**
-
-help desk: https://kucoin.zendesk.com/hc/en-us/requests/new
-
-telegram: https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg
-
-twitter: https://twitter.com/kucoincom
-
-**Gate.io**
-
-email: support@mail.gate.io
-
-telegram: https://t.me/gate_io
-
-
-**Poloniex**
-
-telegram: https://t.me/PoloniexAnnouncements
-
-twitter: http://twitter.com/poloniex
-
-help desk: https://support.poloniex.com/hc/en-us/requests/new
+✓¹ = link included
