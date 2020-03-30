@@ -186,6 +186,11 @@ Only one.
 No bonuses.
 
 11. How are tx fees calculated?
+
+    1. Calculate tx_weight first: `MAX(-1 * (num_inputs + 4 * (num_change_outputs + 1), 1)` 
+        * (+1 covers a single output on the receiver's side)
+    2. Calculate fee: `tx_weight * 0.001 GRIN`
+
 12. Do you need to register an account?
 
 No accounts.
