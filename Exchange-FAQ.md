@@ -298,8 +298,8 @@ https://grin.mw/governance
 ツ
 
 ### Project Logo
-[png](https://github.com/mimblewimble/site/blob/master/assets/images/grin-logo.png)
-[svg](https://github.com/mimblewimble/site/tree/master/assets/images/grin-logo-master/svg)
+| [png](https://github.com/mimblewimble/site/blob/master/assets/images/grin-logo.png) | [svg](https://github.com/mimblewimble/site/tree/master/assets/images/grin-logo-master/svg) |
+| --- | --- |
 
 # Legal
 
