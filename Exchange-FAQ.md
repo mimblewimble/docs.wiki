@@ -47,6 +47,7 @@ This document provides general information to exchanges that are considering lis
 - [Community](#community)
 - [Exchange related integration](#exchange-related-integration)
   * [Listing details](#listing-details)
+    + [Currency Code](#currency-code)
     + [Currency Symbol](#currency-symbol)
     + [Project Logo](#project-logo)
 - [Legal](#legal)
@@ -294,8 +295,13 @@ https://grin.mw/governance
 
 ## Listing details
 
+### Currency Code
+| GRIN |
+| --- |
+
 ### Currency Symbol
-ツ
+| ツ |
+| --- |
 
 ### Project Logo
 | [png](https://github.com/mimblewimble/site/blob/master/assets/images/grin-logo.png) | [svg](https://github.com/mimblewimble/site/tree/master/assets/images/grin-logo-master/svg) |
