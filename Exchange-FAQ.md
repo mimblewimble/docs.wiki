@@ -211,7 +211,7 @@ See [Grin Transactions Explained, Step-by-Step](https://medium.com/@brandonarvan
 
 ## Proof of Work
 
-Dual PoW based on Cuckoo Cycle.
+Dual PoW based on [Cuckoo Cycle](https://github.com/tromp/cuckoo). See [How to mine Grin](https://github.com/mimblewimble/docs/wiki/How-to-mine-Grin) and [Grin's Proof of Work](https://github.com/mimblewimble/grin/blob/master/doc/pow/pow.md).
 
 ## Block explorers
 
