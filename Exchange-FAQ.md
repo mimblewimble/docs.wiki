@@ -332,10 +332,8 @@ Some (not all) Exchanges and their contact details
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
 | --- | --- | --- | --- | --- |
-| Gate.io | [✓¹](support@mail.gate.io) | | [✓¹](https://t.me/gate_io)
-| Hotbit | | [✓¹](https://help.hotbit.io/hc/en-us/requests/new) | [✓¹](https://t.co/BqeB9zmzRX) | |
-| Kucoin | | [✓¹](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓¹](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓¹](https://twitter.com/kucoincom) | 
-| Poloniex | | | [✓¹](https://t.me/PoloniexAnnouncements) | |
-| Tradeogre | | | | [✓¹](https://twitter.com/tradeogre) |
-
-✓¹ = link included
+| Gate.io | [✓<sup>link</sup>](support@mail.gate.io) | | [✓<sup>link</sup>](https://t.me/gate_io)
+| Hotbit | | [✓<sup>link</sup>](https://help.hotbit.io/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.co/BqeB9zmzRX) | |
+| Kucoin | | [✓<sup>link</sup>](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓<sup>link</sup>](https://twitter.com/kucoincom) | 
+| Poloniex | | | [✓<sup>link</sup>](https://t.me/PoloniexAnnouncements) | |
+| Tradeogre | | | | [✓<sup>link</sup>](https://twitter.com/tradeogre) |
