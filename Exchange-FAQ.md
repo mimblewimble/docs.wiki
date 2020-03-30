@@ -268,6 +268,7 @@ We have no plans to increase the value of the token. We do however make continuo
 
 
 # Governance
+https://grin.mw/governance
 
 ## Token voting rights
 
