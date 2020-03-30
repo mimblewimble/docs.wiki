@@ -334,7 +334,7 @@ https://grin.mw/governance
 ## Exchange supported transaction method
 Some (not all) exchanges and their supported transaction method (not completed yet):
 
-| Exchanges | Tor | HTTP | File |
+| Exchanges | [Tor](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-tor) | [HTTP](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-http) | [File](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-file) |
 | --- | :---: | :---: | :---: |
 | Gate.io | ? | ✓ | |
 | Hotbit | ? | ✓ | |
