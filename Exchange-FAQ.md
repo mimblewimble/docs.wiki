@@ -94,7 +94,9 @@ and many more in the [mimblewimble](https://github.com/mimblewimble) github org.
 
 ### Contact info
 
-Chat: https://gitter.im/grin_community/
+Keybase: https://keybase.io/team/grincoin
+
+Gitter: https://gitter.im/grin_community/
 
 Forum: https://forum.grin.mw/
 
