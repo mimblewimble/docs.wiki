@@ -55,7 +55,9 @@ This document provides general information to exchanges that are considering lis
   * [Legal disclaimer](#legal-disclaimer)
   * [Law firms engaged](#law-firms-engaged)
   * [Financial auditors engaged](#financial-auditors-engaged)
-- [Exchanges contact](#Exchange-Contact)
+- [Exchange info](#exchange-info)
+  * [Exchange supported transaction method](#exchange-supported-transaction-method)
+  * [Exchange contact info](#exchange-contact-info)
 
 # General info
 
@@ -327,8 +329,27 @@ https://grin.mw/governance
 
 ## Financial auditors engaged
 
-# Exchange-Contact 
-Some (not all) Exchanges and their contact details
+# Exchange info
+
+## Exchange supported transaction method
+Some (not all) exchanges and their supported transaction method (not completed yet):
+
+| Exchanges | Tor | HTTP | File |
+| --- | :---: | :---: | :---: |
+| Gate.io | ? | ✓ | |
+| Hotbit | ? | ✓ | |
+| Kucoin | ? | ✓ | |
+| Poloniex | ? | ✓ | |
+| Tradeogre | | | ✓ |
+
+✓ = supported
+
+✗ = will not support
+
+? = request sent
+
+## Exchange contact info 
+Some (not all) exchanges and their contact details:
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
 | --- | :---: | :---: | :---: | :---: |
