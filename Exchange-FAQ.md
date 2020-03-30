@@ -251,6 +251,8 @@ Ownership and distribution
 
 ## Total supply
 
+The total supply is unlimited.
+
 ## Token distribution plan
 
 There is **no token distribution plan** beyond the coinbase reward to the miner that mines a valid block.
