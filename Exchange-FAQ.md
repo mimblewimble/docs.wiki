@@ -294,8 +294,11 @@ We have no plans to increase the value of the token. We do however make continuo
 ## Listing details
 
 ### Currency Symbol
+ツ
 
 ### Project Logo
+[png](https://github.com/mimblewimble/site/blob/master/assets/images/grin-logo.png)
+[svg](https://github.com/mimblewimble/site/tree/master/assets/images/grin-logo-master/svg)
 
 # Legal
 
