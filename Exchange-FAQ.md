@@ -331,7 +331,7 @@ https://grin.mw/governance
 Some (not all) Exchanges and their contact details
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
-| --- | --- | --- | --- | --- |
+| --- | :---: | :---: | :---: | :---: |
 | Gate.io | [✓<sup>link</sup>](support@mail.gate.io) | | [✓<sup>link</sup>](https://t.me/gate_io)
 | Hotbit | | [✓<sup>link</sup>](https://help.hotbit.io/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.co/BqeB9zmzRX) | |
 | Kucoin | | [✓<sup>link</sup>](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓<sup>link</sup>](https://twitter.com/kucoincom) | 
