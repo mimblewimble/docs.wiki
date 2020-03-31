@@ -245,7 +245,7 @@ Security Process: https://github.com/mimblewimble/grin/blob/master/SECURITY.md
 # Economics
 
 ## Decimals supported
-9
+9 decimals.
 
 ## Emission rate
 
