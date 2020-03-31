@@ -341,10 +341,12 @@ Some (not all) exchanges and their supported transaction method (not completed y
 | Gate.io | ? | ✓ | |
 | Hotbit | ? | ✓ | |
 | Kucoin | ? | ✓ | |
-| Poloniex | ? | ✓ | |
+| Poloniex | ? | ✓ | ✓<sup>1</sup> |
 | Tradeogre | | | ✓ |
 
 ✓ = supported
+
+✓<sup>1</sup> = only deposit supported
 
 ✗ = will not support
 
