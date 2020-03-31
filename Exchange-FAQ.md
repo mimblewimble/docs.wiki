@@ -256,7 +256,7 @@ Ownership and distribution
 
 ## Total supply
 
-The total supply is unlimited.
+The total supply is unlimited. See our [Monetary Policy](https://github.com/mimblewimble/docs/wiki/Monetary-Policy) on why.
 
 ## Token distribution plan
 
