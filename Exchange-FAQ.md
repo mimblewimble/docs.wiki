@@ -355,9 +355,9 @@ Some (not all) exchanges and their contact details:
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
 | --- | :---: | :---: | :---: | :---: |
-| Bittrex | | [✓<sup>link</sup>](https://bittrexglobal.zendesk.com/hc/en-us/requests/new) | | Global: [@BittrexExchange](https://twitter.com/BittrexExchange), US: [@bittrexUS](https://twitter.com/bittrexUS), Co-Founder:  [@richiela](https://twitter.com/richiela)</sup>
-| Gate.io | [✓<sup>link</sup>](mailto:support@mail.gate.io) | | [✓<sup>link</sup>](https://t.me/gate_io)
-| Hotbit | | [✓<sup>link</sup>](https://help.hotbit.io/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.co/BqeB9zmzRX) | |
-| Kucoin | | [✓<sup>link</sup>](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓<sup>link</sup>](https://twitter.com/kucoincom) | 
-| Poloniex | | | [✓<sup>link</sup>](https://t.me/PoloniexAnnouncements) | |
-| Tradeogre | | | | [✓<sup>link</sup>](https://twitter.com/tradeogre) |
+| Bittrex | | [[Link]](https://bittrexglobal.zendesk.com/hc/en-us/requests/new) | | Global: [@BittrexExchange](https://twitter.com/BittrexExchange), US: [@bittrexUS](https://twitter.com/bittrexUS), Co-Founder:  [@richiela](https://twitter.com/richiela)</sup>
+| Gate.io | support@mail.gate.io | | [gate.io](https://t.me/gate_io) | |
+| Hotbit | | [[Link]](https://help.hotbit.io/hc/en-us/requests/new) | [Hotbit English](https://t.me/Hotbit_English), [Hotbit Chinese](https://t.me/Hotbit_Chinese) | [@Hotbit_news](https://twitter.com/Hotbit_news) |
+| Kucoin | | [[Link]](https://kucoin.zendesk.com/hc/en-us/requests/new) | [KuCoin Exchange](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [@kucoincom](https://twitter.com/kucoincom) | 
+| Poloniex | | | [Poloniex Announcements](https://t.me/PoloniexAnnouncements), [Poloniex English](https://t.me/PoloniexEnglish) | |
+| Tradeogre | | | | [@tradeogre](https://twitter.com/tradeogre) |
