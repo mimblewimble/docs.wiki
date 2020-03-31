@@ -341,6 +341,7 @@ Some (not all) exchanges and their supported transaction method (not completed y
 | Gate.io | ? | ✓ | |
 | Hotbit | ? | ✓ | |
 | Kucoin | ? | ✓ | |
+| MXC | | ✓ | |
 | Poloniex | ? | ✓ | ✓<sup>1</sup> |
 | Tradeogre | | | ✓ |
 
@@ -361,5 +362,6 @@ Some (not all) exchanges and their contact details:
 | Gate.io | support@mail.gate.io | | [gate.io](https://t.me/gate_io) | |
 | Hotbit | | [[Link]](https://help.hotbit.io/hc/en-us/requests/new) | [Hotbit English](https://t.me/Hotbit_English), [Hotbit Chinese](https://t.me/Hotbit_Chinese) | [@Hotbit_news](https://twitter.com/Hotbit_news) |
 | Kucoin | | [[Link]](https://kucoin.zendesk.com/hc/en-us/requests/new) | [KuCoin Exchange](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [@kucoincom](https://twitter.com/kucoincom) | 
+| MXC | service@mxc.com | | [MXC English (Official)](https://t.me/MXCEnglish), [MXC Community Channel](https://t.me/MXCofficialNews) | [@MXC_Exchange](https://twitter.com/MXC_Exchange), Community: [@MXC_Fans](https://twitter.com/MXC_Fans) |
 | Poloniex | | | [Poloniex Announcements](https://t.me/PoloniexAnnouncements), [Poloniex English](https://t.me/PoloniexEnglish) | |
 | Tradeogre | | | | [@tradeogre](https://twitter.com/tradeogre) |
