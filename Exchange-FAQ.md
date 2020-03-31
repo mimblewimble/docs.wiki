@@ -337,6 +337,7 @@ Some (not all) exchanges and their supported transaction method (not completed y
 
 | Exchanges | [Tor](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-tor) | [HTTP](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-http) | [File](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-file) |
 | --- | :---: | :---: | :---: |
+| Bittrex | | | ✓ |
 | Gate.io | ? | ✓ | |
 | Hotbit | ? | ✓ | |
 | Kucoin | ? | ✓ | |
@@ -354,6 +355,7 @@ Some (not all) exchanges and their contact details:
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
 | --- | :---: | :---: | :---: | :---: |
+| Bittrex | | [✓<sup>link</sup>](https://bittrexglobal.zendesk.com/hc/en-us/requests/new) | | Global: [@BittrexExchange](https://twitter.com/BittrexExchange), US: [@bittrexUS](https://twitter.com/bittrexUS), Co-Founder:  [@richiela](https://twitter.com/richiela)</sup>
 | Gate.io | [✓<sup>link</sup>](mailto:support@mail.gate.io) | | [✓<sup>link</sup>](https://t.me/gate_io)
 | Hotbit | | [✓<sup>link</sup>](https://help.hotbit.io/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.co/BqeB9zmzRX) | |
 | Kucoin | | [✓<sup>link</sup>](https://kucoin.zendesk.com/hc/en-us/requests/new) | [✓<sup>link</sup>](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [✓<sup>link</sup>](https://twitter.com/kucoincom) | 
