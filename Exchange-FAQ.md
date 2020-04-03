@@ -51,14 +51,14 @@ This document provides general information to exchanges that are considering lis
     + [Currency Symbol](#currency-symbol)
     + [Project Logo](#project-logo)
   * [About integrating Tor Hidden Services to wallet](#about-integrating-tor-hidden-services-to-wallet)
+- [Exchange info](#exchange-info)
+  * [Exchange supported transaction method](#exchange-supported-transaction-method)
+  * [Exchange contact info](#exchange-contact-info)
 - [Legal](#legal)
   * [License](#license)
   * [Legal disclaimer](#legal-disclaimer)
   * [Law firms engaged](#law-firms-engaged)
   * [Financial auditors engaged](#financial-auditors-engaged)
-- [Exchange info](#exchange-info)
-  * [Exchange supported transaction method](#exchange-supported-transaction-method)
-  * [Exchange contact info](#exchange-contact-info)
 
 # General info
 
@@ -327,26 +327,16 @@ https://grin.mw/governance
 Tor gives users addresses, which allow support of payment proofs.
 
 ### Will it run like a BitTorrent node to sync?
-No. Tor is only used for the wallet to wallet interaction, not by the node.
+No. Tor is only used for the wallet-to-wallet interaction, not by the node.
 
 ### Will Tor open myself up to extra random traffic?
-No. No extra ports will be publicly opened.
+No. Extra ports will not be publicly opened.
 
 ### What is Tor doing in the background?
 It sits idle in the background waiting to be used for depositing or withdrawing.
 
 ### What about Tor's reputation with the dark net?
 A diverse group of people are involved in Tor, and it is funded and used by [governments, universities, and other reputable organizations](https://www.Torproject.org/about/sponsors/).
-
-# Legal
-
-## License
-
-## Legal disclaimer
-
-## Law firms engaged
-
-## Financial auditors engaged
 
 # Exchange info
 
@@ -383,3 +373,13 @@ Some (not all) exchanges and their contact details:
 | MXC | service@mxc.com | | [MXC English (Official)](https://t.me/MXCEnglish), [MXC Community Channel](https://t.me/MXCofficialNews) | [@MXC_Exchange](https://twitter.com/MXC_Exchange), Community: [@MXC_Fans](https://twitter.com/MXC_Fans) |
 | Poloniex | | | [Poloniex Announcements](https://t.me/PoloniexAnnouncements), [Poloniex English](https://t.me/PoloniexEnglish) | |
 | Tradeogre | | | | [@tradeogre](https://twitter.com/tradeogre) |
+
+# Legal
+
+## License
+
+## Legal disclaimer
+
+## Law firms engaged
+
+## Financial auditors engaged
