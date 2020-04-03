@@ -57,6 +57,7 @@ This document provides general information to exchanges that are considering lis
   * [Financial auditors engaged](#financial-auditors-engaged)
 - [Exchange info](#exchange-info)
   * [Exchange supported transaction method](#exchange-supported-transaction-method)
+    + [FAQ about integrating Tor Hidden Services in wallet](#faq-about-integrating-tor-hidden-services-in-wallet)
   * [Exchange contact info](#exchange-contact-info)
 
 # General info
@@ -352,6 +353,23 @@ Some (not all) exchanges and their supported transaction method (not completed y
 ✗ = will not support
 
 ? = request sent
+
+### FAQ about integrating Tor Hidden Services in wallet
+
+#### What is the benefit of using Tor?
+Tor gives users addresses, which allow support of payment proofs.
+
+#### Will it run like a BitTorrent node to sync?
+No. Tor is only used for the wallet to wallet interaction, not by the node.
+
+#### Will Tor open myself up to extra random traffic?
+No. No extra ports will be publicly opened.
+
+#### What is Tor doing in the background?
+It sits idle in the background waiting to be used for depositing or withdrawing.
+
+#### What about Tor's reputation with the dark net?
+A diverse group of people are involved in Tor, and it is funded and used by [governments, universities, and other reputable organizations](https://www.Torproject.org/about/sponsors/).
 
 ## Exchange contact info 
 Some (not all) exchanges and their contact details:
