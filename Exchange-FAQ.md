@@ -50,7 +50,7 @@ This document provides general information to exchanges that are considering lis
     + [Currency Code](#currency-code)
     + [Currency Symbol](#currency-symbol)
     + [Project Logo](#project-logo)
-  * [FAQ about integrating Tor Hidden Services to wallet](#faq-about-integrating-tor-hidden-services-to-wallet)
+  * [About integrating Tor Hidden Services to wallet](#about-integrating-tor-hidden-services-to-wallet)
 - [Legal](#legal)
   * [License](#license)
   * [Legal disclaimer](#legal-disclaimer)
