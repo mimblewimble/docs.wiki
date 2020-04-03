@@ -324,7 +324,7 @@ https://grin.mw/governance
 ## About integrating Tor Hidden Services to wallet
 
 ### What is the benefit of using Tor?
-Tor gives users addresses, which allow support of payment proofs.
+Tor gives users addresses, which allow support of payment proofs. It improves privacy by not exposing their IP.
 
 ### Will it run like a BitTorrent node to sync?
 No. Tor is only used for the wallet-to-wallet interaction, not by the node.
