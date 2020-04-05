@@ -345,10 +345,10 @@ Some (not all) exchanges and their supported transaction method (not completed y
 
 | Exchanges | [Tor](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-tor) | [HTTP](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-http) | [File](https://github.com/mimblewimble/docs/wiki/Wallet-User-Guide#sending-via-file) |
 | --- | :---: | :---: | :---: |
-| Bittrex | | | ✓ |
-| Gate.io | ? | ✓ | |
+| Bittrex | ? | | ✓ |
+| Gate.io | ✗ | ✓ | |
 | Hotbit | ? | ✓ | |
-| Kucoin | ? | ✓ | |
+| Kucoin | ✗ | ✓ | |
 | MXC | | ✓ | |
 | Poloniex | ? | ✓ | ✓<sup>1</sup> |
 | Tradeogre | | | ✓ |
@@ -357,7 +357,7 @@ Some (not all) exchanges and their supported transaction method (not completed y
 
 ✓<sup>1</sup> = only deposit supported
 
-✗ = will not support
+✗ = will not support *at this time*
 
 ? = request sent
 
