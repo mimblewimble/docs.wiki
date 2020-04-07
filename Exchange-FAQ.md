@@ -53,6 +53,7 @@ This document provides general information to exchanges that are considering lis
   * [About integrating Tor Hidden Services to wallet](#about-integrating-tor-hidden-services-to-wallet)
 - [Exchange info](#exchange-info)
   * [Exchange supported transaction method](#exchange-supported-transaction-method)
+  * [Exchange KYC info](#exchange-kyc-info)
   * [Exchange contact info](#exchange-contact-info)
 - [Legal](#legal)
   * [License](#license)
@@ -366,6 +367,19 @@ Some (not all) exchanges and their supported transaction method (not completed y
   | ? = request sent |
 
 </details>
+
+## Exchange KYC info
+Some (not all) exchanges and their "Know Your Customer" details (not completed yet):
+
+| Exchanges | Non-KYC | Partial | KYC
+| --- | :---: | :---: | :---: |
+| Bittrex |  |  |  |
+| Gate.io |  |  |  |
+| Hotbit |  |  |  |
+| Kucoin |  |  |  |
+| MXC |  |  |  |
+| Poloniex |  |  |  |
+| Tradeogre |  |  |  |
 
 ## Exchange contact info 
 Some (not all) exchanges and their contact details:
