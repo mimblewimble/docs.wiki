@@ -353,13 +353,19 @@ Some (not all) exchanges and their supported transaction method (not completed y
 | Poloniex | ? | ✓ | ✓<sup>1</sup> |
 | Tradeogre | | | ✓ |
 
-✓ = supported
+<details>
+  <summary>
+  <i>Legend Table</i>
+  </summary>
 
-✓<sup>1</sup> = only deposit supported
+  | |
+  | :--- |
+  | ✓ = supported |
+  | ✓<sup>1</sup> = only deposit supported |
+  | ✗ = will not support *at this time* |
+  | ? = request sent |
 
-✗ = will not support *at this time*
-
-? = request sent
+</details>
 
 ## Exchange contact info 
 Some (not all) exchanges and their contact details:
