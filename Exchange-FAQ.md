@@ -366,12 +366,12 @@ Some (not all) exchanges and their contact details:
 
 | Exchanges | Email | Help Desk | Telegram | Twitter |
 | --- | :---: | :---: | :---: | :---: |
-| Bittrex | | [[Link]](https://bittrexglobal.zendesk.com/hc/en-us/requests/new) | | Global: [@BittrexExchange](https://twitter.com/BittrexExchange), US: [@bittrexUS](https://twitter.com/bittrexUS), Co-Founder:  [@richiela](https://twitter.com/richiela)</sup>
+| Bittrex | | [[Link]](https://bittrexglobal.zendesk.com/hc/en-us/requests/new) | | <ul><li>Global: [@BittrexExchange](https://twitter.com/BittrexExchange)</li><li>US: [@bittrexUS](https://twitter.com/bittrexUS)</li><li>Co-Founder:  [@richiela](https://twitter.com/richiela)</li><ul>
 | Gate.io | support@mail.gate.io | | [gate.io](https://t.me/gate_io) | |
-| Hotbit | | [[Link]](https://help.hotbit.io/hc/en-us/requests/new) | [Hotbit English](https://t.me/Hotbit_English), [Hotbit Chinese](https://t.me/Hotbit_Chinese) | [@Hotbit_news](https://twitter.com/Hotbit_news) |
+| Hotbit | | [[Link]](https://help.hotbit.io/hc/en-us/requests/new) | <ul><li>[Hotbit English](https://t.me/Hotbit_English)</li><li>[Hotbit Chinese](https://t.me/Hotbit_Chinese)</li></ul> | [@Hotbit_news](https://twitter.com/Hotbit_news) |
 | Kucoin | | [[Link]](https://kucoin.zendesk.com/hc/en-us/requests/new) | [KuCoin Exchange](https://t.me/joinchat/FMqUpg1_vED9MSDJPPcFkg) | [@kucoincom](https://twitter.com/kucoincom) | 
-| MXC | service@mxc.com | | [MXC English (Official)](https://t.me/MXCEnglish), [MXC Community Channel](https://t.me/MXCofficialNews) | [@MXC_Exchange](https://twitter.com/MXC_Exchange), Community: [@MXC_Fans](https://twitter.com/MXC_Fans) |
-| Poloniex | | Global: [[Link]](https://support.poloniex.com/hc/en-us/requests/new), US: [[Link]](https://support.poloniexus.circle.com/hc/en-us/requests/new) | [Poloniex Announcements](https://t.me/PoloniexAnnouncements), [Poloniex English](https://t.me/PoloniexEnglish) | [@Poloniex](http://twitter.com/poloniex) |
+| MXC | service@mxc.com | | <ul><li>[MXC English (Official)](https://t.me/MXCEnglish)</li><li>[MXC Community Channel](https://t.me/MXCofficialNews)</li></ul> | <ul><li>[@MXC_Exchange](https://twitter.com/MXC_Exchange)</li><li>Community: [@MXC_Fans](https://twitter.com/MXC_Fans)</li></ul> |
+| Poloniex | | <ul><li>Global: [[Link]](https://support.poloniex.com/hc/en-us/requests/new)</li><li>US: [[Link]](https://support.poloniexus.circle.com/hc/en-us/requests/new)</li></ul> | <ul><li>[Poloniex Announcements](https://t.me/PoloniexAnnouncements)</li><li>[Poloniex English](https://t.me/PoloniexEnglish)</li></ul> | [@Poloniex](http://twitter.com/poloniex) |
 | Tradeogre | | | | [@tradeogre](https://twitter.com/tradeogre) |
 
 # Legal
