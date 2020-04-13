@@ -17,10 +17,10 @@
 
 ## 2. Funding & Use of Funds
 
-1. As it's not possible to invest directly in the Grin project, **there are no investors**. As a result, there are no amounts raised from investors. **We are 100% community funded**, and this funding comes as donations with no enforceable strings attached. We are pretty much broke. 💸 On this note, we welcome contributions back to the [Grin development fund](http://grin-tech.org/funding) as part of any profits you will realise from listing Grin on your exchange.
+1. As it's not possible to invest directly in the Grin project, **there are no investors**. As a result, there are no amounts raised from investors. **We are 100% community funded**, and this funding comes as donations with no enforceable strings attached. We are pretty much broke. 💸 On this note, we welcome contributions back to the [Grin development fund](http://grin.mw/funding) as part of any profits you will realise from listing Grin on your exchange.
 1. In terms of **stakeholders**, we consider the entire Grin community to be stakeholders in the project.
 1. **There is no founders' reward.**
-1. In terms of **expenditures** and **crypto holdings**, see [currently active funding campaigns](https://grin-tech.org/funding) as well as the [previous campaigns](https://grin-tech.org/campaigns). Funds have been used for protocol development and security audits. 
+1. In terms of **expenditures** and **crypto holdings**, see [currently active funding campaigns](https://grin.mw/funding) as well as the [previous campaigns](https://grin.mw/campaigns). Funds have been used for protocol development and security audits. 
 
 ## 3. Use cases
 1. Grin aims to be a scalable, lightweight, privacy-preserving cryptocurrency that makes it easy to send  electronic transactions between any party that are fungible and censorship-resistant.
@@ -79,7 +79,7 @@
 1. Data over lead developers, core contributors, and GitHub profiles [here](https://github.com/mimblewimble/grin/graphs/contributors).
 1. Contributors are distributed all over the world, some in known locations such as Singapore, Berlin, The Netherlands, London, Dublin, Canada, and California, others working from unknown geographical locations.
 1. Project decisions are made in bi-weekly governance and development meetings on Gitter, in as transparent manner as possible. See [here](https://github.com/mimblewimble/grin-pm) for more information and past meeting notes summaries.
-1. The core contributors to this project are very dedicated, with daily participation for months and years, without receiving any form of payment or compensation for their involvement. With the sole exception to this rule being [Yeastplume](https://github.com/yeastplume), who's been financed to work on the project full time via donations from the community [since Feb 2018](https://grin-tech.org/campaigns).
+1. The core contributors to this project are very dedicated, with daily participation for months and years, without receiving any form of payment or compensation for their involvement. With the sole exception to this rule being [Yeastplume](https://github.com/yeastplume), who's been financed to work on the project full time via donations from the community [since Feb 2018](https://grin.mw/campaigns).
 1. The project team has no official advisors, but considers members of the community and subscribers to the [technical mailing list](https://launchpad.net/~mimblewimble) to be advisors to the project.
 
 ## 7. Token Governance
@@ -97,7 +97,7 @@
 
 ## 9. Commercial / Partnerships
 1. The project has no partnerships.
-1. All donations received come with no strings attached. Donors cannot exert influence over the project. More info [here](https://grin-tech.org/funding).
+1. All donations received come with no strings attached. Donors cannot exert influence over the project. More info [here](https://grin.mw/funding).
 1. Grin does not comment on other projects, in general. A statement about other mimblewimble projects can be found [here](https://forum.grin.mw/t/on-alternative-mimblewimble-projects/773).
 1. Grin does not offer perfect privacy, see details [here](https://github.com/mimblewimble/docs/wiki/Grin-Privacy-Primer). It's a functional implementation with good privacy capabilities, especially when factors like usability, scalability, and overall performance has been taken into account.
 1. With regards to **exchange integrations**, this was discussed in a [recent governance meeting](https://github.com/mimblewimble/grin-pm/blob/master/notes/20190117-meeting-governance.md#7-exchange-integrations). In general, we welcome any serious exchange to list the coin. We do not approach exchanges ourselves, and we do not make applications to be listed. We do not pay listing fees. Thus far we've have had conversations with 10+ exchanges, ranging from the small and relatively unknown, to the most known and well established actors in the industry.
