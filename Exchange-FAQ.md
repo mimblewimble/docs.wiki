@@ -50,7 +50,7 @@ This document provides general information to exchanges that are considering lis
     + [Currency Code](#currency-code)
     + [Currency Symbol](#currency-symbol)
     + [Project Logo](#project-logo)
-  * [About integrating Tor Hidden Services to wallet](#about-integrating-tor-hidden-services-to-wallet)
+  * [About integrating Tor as a transaction method](#about-integrating-tor-as-a-transaction-method)
 - [Exchange info](#exchange-info)
   * [Exchange supported transaction method](#exchange-supported-transaction-method)
   * [Exchange KYC info](#exchange-kyc-info)
@@ -322,7 +322,9 @@ https://grin.mw/governance
 | [png](https://github.com/mimblewimble/site/blob/master/assets/images/grin-logo.png) | [svg](https://github.com/mimblewimble/site/tree/master/assets/images/grin-logo-master/svg) |
 | --- | --- |
 
-## About integrating Tor Hidden Services to wallet
+## About integrating Tor as a transaction method
+
+Wallet Guide: https://github.com/mimblewimble/docs/wiki/wallet-user-guide#listening-via-tor
 
 ### What is the benefit of using Tor?
 Tor gives users addresses, which allow support of payment proofs. It improves privacy by not exposing their IP.
