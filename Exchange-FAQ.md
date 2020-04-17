@@ -326,8 +326,8 @@ https://grin.mw/governance
 
 Wallet Guide: https://github.com/mimblewimble/docs/wiki/wallet-user-guide#listening-via-tor
 
-### What is the benefit of using Tor?
-Tor gives users addresses, which allow support of payment proofs. It improves privacy by not exposing their IP.
+### What is the benefit of using Tor as wallet listeners?
+Tor gives users addresses, which allow support of payment proofs. It is private and more user-friendly to configure than HTTP listeners.
 
 ### Will it run like a BitTorrent node to sync?
 No. Tor is only used for the wallet-to-wallet interaction, not by the node.
