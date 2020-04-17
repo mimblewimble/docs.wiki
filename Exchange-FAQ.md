@@ -341,6 +341,8 @@ A diverse group of people are involved in Tor, and it is funded and used by [gov
 
 # Exchange info
 
+![Exchange Warning](https://place-hold.it/850x30/f03c15/ffffff?text=Note:%20None%20of%20the%20exchanges%20listed%20below%20are%20endorsed%20or%20vetted.%20Use%20them%20at%20your%20own%20risk!&bold)
+
 ## Exchange supported transaction method
 Some (not all) exchanges and their supported transaction method (not completed yet):
 
