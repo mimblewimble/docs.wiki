@@ -26,14 +26,11 @@ To build and try out Grin, see the [Build Doc](https://github.com/mimblewimble/g
 
 ## Find us
 
-Come by the gitter chat channels and talk to us!
-* [Dev chat](https://gitter.im/grin_community/dev)
-* [General discussion chat](https://gitter.im/grin_community/Lobby)
-* [Support chat](https://gitter.im/grin_community/support)
+Come by the keybase channels in team [Grincoin](https://keybase.io/team/grincoin) and talk to us!
 
 Check out our website, forum, and the mailing list:
-* [Website](https://grin-tech.org)
-* [Forum](https://www.grin-forum.org/)
+* [Website](https://grin.mw/)
+* [Forum](https://forum.grin.mw/)
 * [Mailing list](https://launchpad.net/~mimblewimble)
 
 Follow us on Twitter:
