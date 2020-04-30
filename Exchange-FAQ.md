@@ -375,13 +375,15 @@ Some (not all) exchanges and their "Know Your Customer" details (not completed y
 
 | Exchanges | Non-KYC | Partial | KYC
 | --- | :---: | :---: | :---: |
-| Bittrex |  |  |  |
+| Bittrex |  | ✓ |  |
 | Gate.io |  |  |  |
-| Hotbit |  |  |  |
-| Kucoin |  |  |  |
+| Hotbit |  | ✓ |  |
+| Kucoin |  | ✓ |  |
 | MXC |  |  |  |
-| Poloniex |  |  |  |
-| Tradeogre |  |  |  |
+| Poloniex |  | ✓ |  |
+| Tradeogre | ✓ |  |  |
+
+Note: "Partial" is defined as having no KYC under a certain withdrawal limit.
 
 ## Exchange contact info 
 Some (not all) exchanges and their contact details:
