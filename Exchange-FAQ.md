@@ -339,7 +339,11 @@ No. Extra ports will not be publicly opened.
 It sits idle in the background waiting to be used for depositing or withdrawing.
 
 ### What about Tor's reputation with the dark net?
-A diverse group of people are involved in Tor, and it is funded and used by [governments, universities, and other reputable organizations](https://www.Torproject.org/about/sponsors/).
+A diverse group of people are involved in Tor, and it is funded and used by governments, universities, and other reputable organizations.
+
+See "Who uses Tor?": https://2019.www.torproject.org/about/torusers.html
+
+See the Tor Project's sponsors: https://www.torproject.org/about/sponsors/
 
 # Exchange info
 
