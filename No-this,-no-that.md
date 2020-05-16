@@ -2,8 +2,8 @@
 no addresses
 no visible amounts
 no transaction history
-no reward changes
-no fixed supply
+no reward halvings
+no supply cap
 no trusted setup
 no ring signatures
 no moon math
@@ -19,5 +19,6 @@ no middlemen
 no partnerships
 no room for spam
 no staking
+no coin burning
 no drama
 `````
