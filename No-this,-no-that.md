@@ -1,5 +1,5 @@
 ````
-no addresses
+no on-chain addresses
 no visible amounts
 no transaction history
 no reward halvings
