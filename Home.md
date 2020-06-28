@@ -35,7 +35,7 @@ Check out our website, forum, and the mailing list:
 
 Follow us on Twitter:
 * [Grin Council account](https://twitter.com/grincouncil)
-* [Retweeter bot](https://twitter.com/grinmw) collects headlines, mailing list posts, and reddit posts related to MimbleWimble/Grin.
+* [Retweeter bot](https://twitter.com/grinmw) collects mailing list posts.
 
 ## Philosophy
 
