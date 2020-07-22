@@ -16,8 +16,8 @@ General format of a **Block Header** in a MimbleWimble/Grin:
 | kernel_mmr_size | Total size of the kernel MMR after applying this block. | 8 bytes  |
 |   |   | Sub-Total: **226** bytes  |
 | - | - | - |
-| pow  | Proof of work data | For cuck(AR)oo 29: 174 bytes. <br>For cuck(AT)oo 31: 184 bytes. |
-|   |   | Total:<br> **400** bytes for C29<br>or **410** bytes for C31  |
+| pow  | Proof of work data | For cuck(AR)oo 29: 174 bytes.<br>For cuck(AT)oo 31: 184 bytes.<br>For cuck(AT)oo 32: 189 bytes. |
+|   |   | Total:<br> **400** bytes for C29<br>or **410** bytes for C31<br> or **415** bytes for C32  |
 
 ### PoW
 General format of a **Proof Of Work** in a MimbleWimble/Grin:
@@ -27,8 +27,8 @@ General format of a **Proof Of Work** in a MimbleWimble/Grin:
 | total_difficulty   | Total accumulated difficulty since genesis block | 8 bytes  |
 | secondary_scaling   | Variable difficulty scaling factor for secondary proof of work  | 4 bytes  |
 | nonce | Nonce increment used to mine this block. | 8 bytes  |
-| proof   | Proof of work data | cuckoo_size: 1byte<br>cuckoo_solution of C29: 42&lowast;29 bits=153 bytes<br>cuckoo_solution of C31: 42&lowast;31 bits=163 bytes  |
-|   |   | Sub-Total: **174** bytes for C29 and **184** bytes for C31  |
+| proof   | Proof of work data | cuckoo_size: 1byte<br>cuckoo_solution of C29: 42&lowast;29 bits=153 bytes<br>cuckoo_solution of C31: 42&lowast;31 bits=163 bytes<br>cuckoo_solution of C32: 42&lowast;32 bits=168 bytes  |
+|   |   | Sub-Total: **174** bytes for C29 and **184/189** bytes for C31/C32  |
 
 
 ## Example
