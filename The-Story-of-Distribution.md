@@ -1,4 +1,4 @@
-**Stories are important**; We remember them for a long time, and they broadly impact our perception.
+**Stories are important**; We often commemorate them, and they broadly impact our perception.
 
 Bitcoin's story of inception cannot be matched in its perfection. Its story of distribution however, will remain flawed, gradually turning into a bigger stain with each passing year. Aside from its clear financial implications, it presents an unwelcoming & discouraging narrative to new adopters, as if they are valued less than the previous ones.
 
