@@ -2,7 +2,7 @@ Currently, *[a new grin is emitted every second](https://docs.google.com/spreads
 
 ## It's very close to Bitcoin in the first decade
 
-[The first four years of Bitcoin emission rate are identical to the first four of Grin.](https://plot.ly/~Bobby_Digital/1/#/) Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 25% less. Compare that to daily price fluctuations（is there not completed？）. 
+[The first four years of Bitcoin emission rate are identical to the first four of Grin.](https://plot.ly/~Bobby_Digital/1/#/) Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 25% less. Compare that to daily price fluctuations.
 
 ## It's more similar to Ethereum
 
