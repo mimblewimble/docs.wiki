@@ -2,7 +2,7 @@ Currently, *[a new grin is emitted every second](https://docs.google.com/spreads
 
 ## It's very close to Bitcoin in the first decade
 
-[The first four years of Bitcoin emission rate are identical to the first four of Grin.](https://plot.ly/~Bobby_Digital/1/#/) Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 33% less. Compare that to daily price fluctuations（is there not completed？）. 
+[The first four years of Bitcoin emission rate are identical to the first four of Grin.](https://plot.ly/~Bobby_Digital/1/#/) Bitcoin had a full reward for 4 years, followed by half that for the following 4 years. So compared to a constant supply, after 8 years, the total amount of coins emitted is only 25% less. Compare that to daily price fluctuations（is there not completed？）. 
 
 ## It's more similar to Ethereum
 
@@ -73,7 +73,7 @@ There is a long discussion regarding Grin's monetary policy in the community [fo
 > To be more specific:
 >
 > * At a minimum consider the loss rate when building supply curve. Ever wondered at which point 50% of those 21M bitcoins will have disappeared, for example?
-> * Compare with other slow emission coins. After 8 years, grin only has 33% more supply than bitcoin or, to pick something more recent, zcash. Argue why this matters (or not).
+> * Compare with other slow emission coins. After 8 years, grin only has 25% more supply than bitcoin or, to pick something more recent, zcash. Argue why this matters (or not).
 > * Compare with fast emissions coins. Monero had over half emitted in 17 months. How does that affect long term adoption? How about use?
 > * Rich lists and coin decentralization. What affects them.
 > * Analyze average crypto user and investor behavior. How does multi-year emission curves, fast or slow, influence them? What are the real adoption drivers, both long and short term?
