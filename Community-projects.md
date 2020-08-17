@@ -3,26 +3,24 @@
 
 # Exchanges
 ## Support deposit, withdraw, and trading
-* [Hotbit](https://hotbit.io)
-* [BitMesh](https://bitmesh.com/) ([_Announcement_](https://help.bitmesh.com/hc/en-us/articles/360015587734))
-* [BHex](https://www.bhex.com)
-* [ChainRift](https://www.chainrift.com/)
-* [Kaiserex](https://www.kaiserex.com/) No KYC for crypto/crypto trading. Supported [_trading pairs_](https://www.kaiserex.com/buy-grin/)
 * [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
-* [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
+* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [BitForex](https://www.bitforex.com/)
+* [Hotbit](https://hotbit.io)
+* [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
+* [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
+* [HBTC](https://www.hbtc.com/)
+* [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
+* [ChainRift](https://www.chainrift.com/)
+* [Kaiserex](https://www.kaiserex.com/) 
+* [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
 * [TradeOgre](https://tradeogre.com/)
 * [BitcoinMeester](https://www.bitcoinmeester.nl/grin)
-* [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 ## Support deposit and trading
 * [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
 * [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
-* [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
 * [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
-* [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
 * [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
-* [GrinSwap](https://713.mw/) First grin atomic swap exchange. [Under development](https://medium.com/grinswap/first-grin-atomic-swap-a16b4cc19196) by [@jaspervdm](https://twitter.com/jaspervdm)
-* [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
 * [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
 
 # Explorers 
