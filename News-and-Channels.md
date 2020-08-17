@@ -15,13 +15,6 @@
 * [Grin subreddit](https://www.reddit.com/r/grin)
 
 # Communities
-## Gitter
-* [Grin Lobby at Gitter](https://gitter.im/grin_community/Lobby) General discussions.
-* [Grin Support at Gitter](https://gitter.im/grin_community/Support) Support related questions.
-* [Grin Dev at Gitter](https://gitter.im/grin_community/dev) Development related.
-* [Grin Design at Gitter](https://gitter.im/grin_community/design) Design related.
-* [Grin Events at Gitter](https://gitter.im/grin_community/events) Events such as Grincon or meetups.
-* [Grin Ecosystem at Gitter](https://gitter.im/grin_community/ecosystem) Third party builders and projects.
 
 ## Keybase
 * [Grin on Keybase](https://keybase.io/team/grincoin). End to end encrypted chat group on Keybase.
