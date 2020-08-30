@@ -63,7 +63,7 @@ Clone grin and build a release version
 ```
 git clone https://github.com/mimblewimble/grin.git
 cd grin
-git checkout current/4.0.x
+git checkout v4.0.2
 cargo build --release
 ```
 Building takes ~90 minutes on the `grin-node1` instance. Slow, but it's free. Good time for a coffee break. Alternatively, you can skip the build process by downloading the latest Grin binary from [here](https://github.com/mimblewimble/grin/releases).
