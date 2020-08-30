@@ -102,6 +102,10 @@ This will allow you to use your wallet quickly and easily without the need to wa
 Follow instructions for setting up a Grin node as above. Once built and synched continue below.
 
 To enable external api calls to your Grin node, edit your `~/.grin/main/grin-server.toml` configuration file on your Google instance:
+```
+nano grin-server.toml
+```
+
 - set api_http_addr to `0.0.0.0:3413` and host to `0.0.0.0`:
 ```
 api_http_addr = "0.0.0.0:3413"
