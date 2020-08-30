@@ -3,10 +3,9 @@
 - [Google Cloud Set up](#google-cloud-set-up)
 - [Provisioning an instance](#provisioning-an-instance)
 - [Building](#building)
-- [Syncing a floonet (testnet) Grin node](#syncing-a-floonet-testnet-grin-node)
-- [Syncing a mainnet Grin node](#syncing-a-mainnet-grin-node)
+- [Syncing a Grin node](#syncing-a-grin-node)
 - [Connection to Google Grin node from local wallet](#connecting-to-google-grin-node-from-local-wallet)
-- [Future work](#future-work)
+
 ------
 
 # Introduction
@@ -50,12 +49,6 @@ Install some tools:
 You can now enter a tmux session by `tmux` and at any time you can close down your connection by `CTRL+b` and then `d` as in detach, and then return to it later by `tmux a` as in attach.
 
 Next install all dependencies:
-* clang
-* cmake
-* ncurse
-* zlibs
-* openssl 
-* tor
 
 ```
 sudo apt-get install clang cmake libncurses5-dev libncursesw5-dev zlib1g-dev libssl-dev tor
@@ -85,26 +78,24 @@ cargo build --release
 Building takes ~60 minutes on the `grin-node1` instance. Slow, but it's free. Good time for a coffee break. Alternatively, you can skip the build process by downloading the latest Grin binary from [here](https://github.com/mimblewimble/grin-wallet/releases).
 
 
-# Syncing a floonet (testnet) Grin node
+# Syncing a Grin node
 
 When the build has completed, create a new `tmux` session and launch your Grin node in it:
 ```
-tmux new -s floo
+tmux new -s main
 cd target/release
-./grin --floonet
+./grin
 ```
 The node should automatically connect to peers and begin syncing. This might also take a while, so you might want to go for another break. 
 
-Once completed, the node should be at the same block height as https://floonet.grinscan.net/. We can now detach from the tmux session running the node by pressing `ctrl+b`, then `d`. This will allow us to continue interfacing with the gcloud instance command line, with the node running in the background. If you want to check in on the node at a later time, you can attach back into it's tmux session with `tmux a -t floo`
+Once completed, the node should be at the same block height as https://grinscan.net/. We can now detach from the tmux session running the node by pressing `ctrl+b`, then `d`. This will allow us to continue interfacing with the gcloud instance command line, with the node running in the background. If you want to check in on the node at a later time, you can attach back into it's tmux session with `tmux a -t main`
 
-# Syncing a mainnet Grin node
-To sync and use a mainnet grin node, perform the above steps with the following modifications:
-- omit the `--floonet` flag when running `./grin`
-- substitute `floo` with `main` when navigating directories and managing tmux sessions
-- open up your node's p2p port so it can receive inbound connections
+Optionally, from the cloud shell, open up your node's p2p port so it can receive inbound connections:
+
 ```
-gcloud compute firewall-rules create main-p2p-port --direction=INGRESS --action=ALLOW --rules=tcp:3414 --target-tags=grin-node
+gcloud compute firewall-rules create main-p2p-port --direction=INGRESS --action=ALLOW --rules=tcp:3414 --target-tags=grin-node1
 ```
+
 
 # Connecting to Google Grin node from local wallet
 This will allow you to use your wallet quickly and easily without the need to wait for your local node to sync! 
@@ -120,7 +111,7 @@ host = "0.0.0.0"
 ```
 - open up your node's api port so it can receive inbound connections
 ```
-gcloud compute firewall-rules create main-api-port --direction=INGRESS --action=ALLOW --rules=tcp:3413 --target-tags=grin-node
+gcloud compute firewall-rules create main-api-port --direction=INGRESS --action=ALLOW --rules=tcp:3413 --target-tags=grin-node1
 ```
 - your `~/.grin/main/grin-server.toml` file on your Google instance will have an api_secret_path field (ex: `~/.grin/main/.api_secret` unless changed.) Copy the value in the file and save this for later as you will need to provide this to your local wallet.
 - on your local machine, create a new file for storing the api secret from the previous step (ex: `~/.grin/main/.remote_api_secret`, but can be any location). Save file with key value copied in previous step.
