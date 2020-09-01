@@ -39,16 +39,15 @@
 # Miners
 * [bminer](https://www.bminer.me/) Added Grin support in 12.0.1. Use latest version.
 * [ePIC Boost Miner](https://github.com/EPICBOOST/ePIC-Boost-Miner), designed to give the best performance on Sapphire’s RX 570 16GB Graphics Card
-* [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner) (Windows & Linux)
 * [grin-miner](https://github.com/mimblewimble/grin-miner) (Linux only)
 * [MinerBabe](https://www.minerbabe.com/)
 
 # Mining Calculators
 
-* [whattomine](https://whattomine.com/coins/293-grin-cuckaroo29)  cuckaroo29 
-* [whattomine](https://whattomine.com/coins/299-grin-cuckatoo31)  cuckaroo31 
-* [2cryptocalc](https://2cryptocalc.com/calculator/GRIN29)  cuckaroo29 PPLNS & SOLO calculator
-* [2cryptocalc](https://2cryptocalc.com/calculator/GRIN31)  cuckaroo31 PPLNS & SOLO calculator
+* [whattomine](https://whattomine.com/coins/293-grin-cuckaroo29)  Cuckaroo29 
+* [whattomine](https://whattomine.com/coins/324-grin-cuckatoo32)  Cuckatoo32 
+* [2cryptocalc](https://2cryptocalc.com/calculator/GRIN29)  Cuckaroo29 PPLNS & SOLO calculator
+* [2cryptocalc](https://2cryptocalc.com/grin32-mining-calculator)  Cuckatoo32 PPLNS & SOLO calculator
 
 # Mining Pools
 For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
