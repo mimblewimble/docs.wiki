@@ -1,7 +1,6 @@
 # News/updates
 * [@grincouncil](https://twitter.com/grincouncil) Official account of Grin's technocratic council, focusing on project announcements and updates.
 * [@grinMW](https://twitter.com/grinMW) Aggregator from many sources (github, reddit, forum, etc), maintained by @0xb100d; moderated by @lehnberg and @yeastplume.
-* [Proof of Work](http://proofofwork.news/) newsletter, submissions are [community generated](https://github.com/mimblewimble/docs/wiki/Proof-of-Work-Newsletter-updates). 
 * [Dedicated newsletter](https://grinnews.substack.com/) with in-depth updates by @lehnberg.
 * [GrinHub](https://grin-hub.org/) Community hub for news, updates and discussions.
 
@@ -11,13 +10,12 @@
 
 # Forums
 * [Grin Main Forum](https://forum.grin.mw/)
-* [Mimblewimble subreddit](https://www.reddit.com/r/mimblewimble)
-* [Grin subreddit](https://www.reddit.com/r/grin)
+* [Grin subreddit](https://www.reddit.com/r/grincoin)
 
 # Communities
 
 ## Keybase
-* [Grin on Keybase](https://keybase.io/team/grincoin). End to end encrypted chat group on Keybase.
+* [Grin on Keybase](https://keybase.io/team/grincoin). End to end encrypted chat group on Keybase, where governance and development meeting happen.
 
 ## Discord
 * [Grin Community at Discord](https://discord.gg/wH6uj7z)
@@ -30,8 +28,3 @@
 * [GrinMining](https://t.me/GrinMining)
 * [GrinPool](https://t.me/grinpool), from grin-pool.org
 * [GrinFrance](https://telegram.me/GrinFrance) (French) 
-
-
-## Facebook 
-
-* [Grin - Mimble Wimble protocol](https://www.facebook.com/GRIN.MimbleWimble) Grin FB page.
