@@ -42,6 +42,7 @@
 * [ePIC Boost Miner](https://github.com/EPICBOOST/ePIC-Boost-Miner), designed to give the best performance on Sapphire’s RX 570 16GB Graphics Card
 * [lolMiner](https://github.com/Lolliedieb/lolMiner-releases)
 * [MinerBabe](https://www.minerbabe.com/)
+(Comment: not sure about a complete list, I imagine it's large. But I would only mention grin-miner as the only open sourced (and nvidia only) and the best two for nvidia are bminer & gminer (windows and Linux) and best for amd is lolminer (windows and Linux)
 
 # Mining Calculators
 
@@ -61,7 +62,7 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi) closed on 2019-12-31
 * [LeafPool](https://grin.leafpool.com/)
 * [Luxor](https://grin.luxor.tech/)
-* [mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool](https://github.com/grin-pool/grin-pool) by @bladedoyle
+* ~~[mwgrinpool](https://www.mwgrinpool.com/), open-sourced at [grin-pool/grin-pool (https://github.com/grin-pool/grin-pool) by @bladedoyle sadly, no one supported the only open sourced pool ~~
 * [Sparkpool](https://sparkpool.com)
 * [Uupool](https://uupool.cn/)
 * [666pool](http://www.666pool.cn/pool/)
