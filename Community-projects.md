@@ -61,8 +61,6 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 * [GrinPool.co](https://grinpool.co)
 * [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi) closed on 2019-12-31
 * [Sparkpool](https://sparkpool.com)
-* [Uupool](https://uupool.cn/)
-* [666pool](http://www.666pool.cn/pool/)
 * [2Miners](https://2miners.com) PPLNS 1% fee, SOLO 1.5% fee
 * [MinerGate](https://minergate.com/grin-mining-pool) (0% Fee PPS)
 * [TheGrinPool](http://thegrinpool.com/) PPLNS 0.5% Fee, Auto-Conversion to BTC & ETH 
