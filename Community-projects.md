@@ -53,17 +53,15 @@
 
 # Mining Pools
 For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
-* [BTC.com](https://pool.btc.com) (1.5% Fee PPS)
-* [CuckooMine](https://cuckoomine.org)
-* [F2Pool](https://www.f2pool.com) ([_Announcement_](https://twitter.com/f2pool_official/status/1083676790449684481))
-* [GrinCoin](https://www.grincoin.pl/)
-* [GrinMint](https://www.grinmint.com) by [BlockCypher](https://www.blockcypher.com/) ([Mining guide here](https://blog.blockcypher.com/mining-grin-on-grinmint-a-step-by-step-tutorial-98235c038876))
-* [GrinPool.co](https://grinpool.co)
-* [Grin-Pool](https://grin-pool.org/) by [@hendi](https://twitter.com/hendi) closed on 2019-12-31
+
+* [GrinMint](https://www.grinmint.com)
 * [Sparkpool](https://sparkpool.com)
-* [2Miners](https://2miners.com) PPLNS 1% fee, SOLO 1.5% fee
-* [MinerGate](https://minergate.com/grin-mining-pool) (0% Fee PPS)
-* [TheGrinPool](http://thegrinpool.com/) PPLNS 0.5% Fee, Auto-Conversion to BTC & ETH 
+* [F2Pool](https://www.f2pool.com)
+* [WoolyPooly](https://woolypooly.com)
+* [BTC.com](https://pool.btc.com)
+* [2Miners](https://2miners.com)
+* [MinerGate](https://minergate.com)
+
 
 # Nodes
 * [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows, MacOS & Linux
