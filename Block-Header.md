@@ -51,7 +51,7 @@ https://grinscan.net/block/430112
 | 226   | total_difficulty      | 00046c9f5c61a1e3 |
 | 234   | secondary_scaling     | 00000248 |
 | 238   | nonce                 | b45e24f0d020cef8 |
-| 246   | edge_bits             | 1d |
+| 246   | edge_bits             | 20 |
 | 247   | edge_nonces           | 71030000df6d270503fa270adbf94a0b6034dd10608e0e13eb2fba17d1780b1fe881b729e5864b2c28f18538a084de39a77e313ccf6823471dca8d56b20d656b9b5f17827caaca8b4d0efd8efa203099e45136a17abbc3aa1d6c30ab4394dab3b01f28b516acc1b5868879b639d739b95adff3bf652844c235c081c927b38fca66393bd805b091d8aa40f2db7a408ddd4047e6df8531eedfcf80e4ea308bd0eee2b7ebf4b3c131fb |
 | 415 |
 
