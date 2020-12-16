@@ -32,60 +32,50 @@ General format of a **Proof Of Work** in a MimbleWimble/Grin:
 
 
 ## Example
-Here is a **principle example** of a MimbleWimle/Grin block header. The related block is included in Mainnet chain block: [1869](https://grinscan.net/block/1869).
+Here is a **principle example** of a MimbleWimble/Grin block header. The very first Cuckatoo32 block on mainnet chain block: [430112](https://grinscan.net/block/430112).
+https://grinscan.net/block/430112
 
 | Offset        | Field           | Hex Value  |
 |:-------------|:-------------|:-----|
-|   0   | version               | 0001 |
-|   2   | height                | 000000000000074d |
-|  10   | timestamp             | 000000005c3ff107 |
-|  18   | prev_hash             | 00001915c97bfad5bf9bb30a1035771446770502a937bd16a8c8a8f1fc6db730 |
-|  50   | prev_root             | 2eb356e36c03f16796dd4a6eef8cbcbeabaade84eecf013516367b376d646db7  |
-|  82   | output_root           | b56ccc990181d04d57585d3f0163b4f636fe3208a024596d14221bfa7739e693 |
-| 114   | range_proof_root      | a341b87862f430f9dda5fd0b88be175b6cc81b5e84bf6882d98cc31750b5001a |
-| 146   | kernel_root           | b3e9708378ef256d479c6b166ba0a56c26d1b2e985c5e48065dbaa8a1fa6e606 |
-| 178   | total_kernel_offset   | 0755f37fa67bc3d3f0a7eddec7117013be42afff3602e7480d7271fff92763f1 |
-| 210   | output_mmr_size       | 0000000000001445 |
-| 218   | kernel_mmr_size       | 0000000000001130 |
-| 226   | total_difficulty      | 00000108e24af3bb |
-| 234   | secondary_scaling     | 00000473 |
-| 238   | nonce                 | 712493895227b883 |
+|   0   | version               | 0002 |
+|   2   | height                | 0000000000069020 |
+|  10   | timestamp             | 000000005dc96cbf |
+|  18   | prev_hash             | 00000129112e9b07770d2a14eab26006da0ecf2947dbfd20c522f45f3ac95e13 |
+|  50   | prev_root             | b211dedfb9a3644e5db0a1c2631d090e2bf33817002b76e442c242c2999eb090 |
+|  82   | output_root           | 54864c65172d55846c6a478aee8c3bb03047a4b768944eeb2e1f32a10a815523 |
+| 114   | range_proof_root      | 9022b292b308d104af54662643505c7ae80c182b41c2dc0c4bccd3de0bd39cc7 |
+| 146   | kernel_root           | 9300bccf4796b80e2feb509f08ea4817fcc1ce241a4e2e3287eee589f6855fef |
+| 178   | total_kernel_offset   | cb1299bccfe1b99ce989a71b2ae8529931767f80269b1adbcbab5e6f1bee099c |
+| 210   | output_mmr_size       | 0000000000465600 |
+| 218   | kernel_mmr_size       | 0000000000265e38 |
+| 226   | total_difficulty      | 00046c9f5c61a1e3 |
+| 234   | secondary_scaling     | 00000248 |
+| 238   | nonce                 | b45e24f0d020cef8 |
 | 246   | edge_bits             | 1d |
-| 247   | edge_nonces           | 43c8d2e098ba28f4f3748aab7d8be1aab3353259e6c6d4c046293f1c2f92afe7c5868bc5007fc51bae789ab3776d7efefb71547144b70ae8e764921bad8cb821a0c5d2adb455e1c406e1b2e39a2db51d7c552e4c1dd78bde1eea91f0843da6b3f1cb86e4ccb93371452b66c0ab292cd42525bcbf832fe358a3b22bcf7615e8397516ad8135a709213a77347cf4de104df5585984df0246fa03 |
-| 400 |
+| 247   | edge_nonces           | 71030000df6d270503fa270adbf94a0b6034dd10608e0e13eb2fba17d1780b1fe881b729e5864b2c28f18538a084de39a77e313ccf6823471dca8d56b20d656b9b5f17827caaca8b4d0efd8efa203099e45136a17abbc3aa1d6c30ab4394dab3b01f28b516acc1b5868879b639d739b95adff3bf652844c235c081c927b38fca66393bd805b091d8aa40f2db7a408ddd4047e6df8531eedfcf80e4ea308bd0eee2b7ebf4b3c131fb |
+| 415 |
 
 ## Description
 
-To reproduce the proof of work for block 1968 with the [reference cpu mean solver](https://github.com/tromp/cuckoo/blob/master/src/cuckaroo/mean.cpp) available as a [grin-miner plugin](https://github.com/mimblewimble/grin-miner/tree/master/cuckoo-miner/src/cuckoo_sys/plugins), compile with HEADERLEN=246 and run
+To reproduce the proof of work for block 430112 with the [reference cpu lean solver](https://github.com/tromp/cuckoo/blob/master/src/cuckatoo/lean.cpp) available as a [grin-miner plugin](https://github.com/mimblewimble/grin-miner/tree/master/cuckoo-miner/src/cuckoo_sys/plugins), compile and run
 
 <pre>
-$ ./mean29x8 -x 0001000000000000074d000000005c3ff10700001915c97bfad5bf9bb30a1035771446770502a937bd16a8c8a8f1fc6db7302eb356e36c03f16796dd4a6eef8cbcbeabaade84eecf013516367b376d646db7b56ccc990181d04d57585d3f0163b4f636fe3208a024596d14221bfa7739e693a341b87862f430f9dda5fd0b88be175b6cc81b5e84bf6882d98cc31750b5001ab3e9708378ef256d479c6b166ba0a56c26d1b2e985c5e48065dbaa8a1fa6e6060755f37fa67bc3d3f0a7eddec7117013be42afff3602e7480d7271fff92763f10000000000001445000000000000113000000108e24af3bb00000473712493895227b883 -n 659720595 -s
-Looking for 42-cycle on cuckaroo29("",659720595) with 50% edges
-Using 3752MB bucket memory at 106e55000,
-1x25MB thread memory at 1f1695000,
-8-way siphash, and 128 buckets.
-nonce 659720595 k0 k1 k2 k3 2a19d2a799213637 34da44e4123eb76 aaf4eb8132d503a 25af7154b3a0c87c
-genUVnodes size 536870912 rdtsc: 11582318731
-sortVnodes round  1 size 339366261 rdtsc: 12444604916
-trimedges id 0 round  3 size 94071091 rdtsc: 4322291767
-trimedges id 0 round  7 size 26425030 rdtsc: 864460691
-trimrename id 0 round 14 size 8139955 rdtsc: 425070799 maxnnid 31733
-trimrename id 0 round 15 size 7201653 rdtsc: 444656879 maxnnid 27950
-trimedges1 id 0 round 31 size 1906932 rdtsc: 35389089
-trimedges1 id 0 round 63 size 497051 rdtsc: 22820057
-trimrename1 id 0 round 66 size 454675 rdtsc: 26397569 maxnnid 1942
-trimrename1 id 0 round 67 size 441696 rdtsc: 23213276 maxnnid 1854
-  6-cycle found
-  8-cycle found
+$ time ./lean32x8 -x 00020000000000069020000000005dc96cbf00000129112e9b07770d2a14eab26006da0ecf2947dbfd20c522f45f3ac95e13b211dedfb9a3644e5db0a1c2631d090e2bf33817002b76e442c242c2999eb09054864c65172d55846c6a478aee8c3bb03047a4b768944eeb2e1f32a10a8155239022b292b308d104af54662643505c7ae80c182b41c2dc0c4bccd3de0bd39cc79300bccf4796b80e2feb509f08ea4817fcc1ce241a4e2e3287eee589f6855fefcb1299bccfe1b99ce989a71b2ae8529931767f80269b1adbcbab5e6f1bee099c00000000004656000000000000265e3800046c9f5c61a1e300000248b45e24f0d020cef8
+Looking for 42-cycle on cuckatoo32("00020000000000069020000000005dc96cbf00000129112e9b07770d2a14eab26006da0ecf2947dbfd20c522f45f3ac95e13b211dedfb9a3644e5db0a1c2631d090e2bf33817002b76e442c242c2999eb09054864c65172d55846c6a478aee8c3bb03047a4b768944eeb2e1f32a10a8155239022b292b308d104af54662643505c7ae80c182b41c2dc0c4bccd3de0bd39cc79300bccf4796b80e2feb509f08ea4817fcc1ce241a4e2e3287eee589f6855fefcb1299bccfe1b99ce989a71b2ae8529931767f80269b1adbcbab5e6f1bee099c00000000004656000000000000265e3800046c9f5c61a1e300000248b45e24f0d020cef8",12996866191340392184) with trimming to 24 bits, 2 threads
+Using 512MB edge and 512MB node memory, and 8-way siphash
+cg.bytes 536870912 NEDGES/8 536870912
+nonce -803156232 k0 k1 k2 k3 559a5c96c3567a41 54f8565e6e6f5cdb bcca9fedbbfe39ed f59465d6692f3047
+95 trims completed  1753309 edges left
   2-cycle found
-  32-cycle found
   42-cycle found
-matchUnodes id 0 rdtsc: 9459309257
-findcycles rdtsc: 10050627872
-Time: 18049 ms
-Solution d2c843 145d4c7 29d3cfd 316fb57 35b3aae 3732c99 51b0353 5e387e5 5e7af92 62c5c36 6f15fc0 734f15c 7e6d77b a38fdff add11c5 c9cfd01 cad1b92 d010dc4 d2b74b1 d89c2ab e3b2e10 eda96cd 10b955f0 117ae3a9 11ea1ede 11ec2784 12fc6ce9 1399c90d 1457133b 15e03315 1750b0a6 17f784a4 18e32f83 195d951a 1a055db3 1a2cea73 1a73581a 1b9d1084 1bd1f0d1 1ea9a21b 1f845958 1fd23016
-Verified with cyclehash 9c50298a86c18d6660a65f94759354b4ca27122d2486cad224bbb86f347a35fb
+Time: 455187 ms
+Solution 371 5276ddf a27fa03 b4af9db 10dd3460 130e8e60 17ba2feb 1f0b78d1 29b781e8 2c4b86e5 3885f128 39de84a0 3c317ea7 472368cf 568dca1d 6b650db2 82175f9b 8bcaaa7c 8efd0e4d 993020fa a13651e4 aac3bb7a ab306c1d b3da9443 b5281fb0 b5c1ac16 b6798886 b939d739 bff3df5a c2442865 c981c035 ca8fb327 d83b3966 d891b005 dbf240aa dd8d407a dfe64740 dfee3185 eae480cf eed08b30 f4ebb7e2 fb31c1b3
+Verified with cyclehash 00004c782afccb4ea6dee4579e3e2a23e2e6379b2a34502856811a78c58c15f3
 1 total solutions
+
+real	7m15.781s
+user	14m0.621s
+sys	0m3.623s
 </pre>
 
-Note that this solver overwrites the last aligned 4 bytes of the header with the provided nonce, so we pass the decimal equivalent of 0x27528993. Finally, note that this solver computes cyclehashes on the uncompressed edge nonces whereas Grin computes it on the 153 bytes (with 0 bit padding) compressed edge nonces.
+We can check that the [next block](https://grinscan.net/block/430113) has that cyclehash as prev_hash.
