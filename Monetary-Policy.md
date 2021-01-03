@@ -1,4 +1,4 @@
-Currently, *[a new grin is emitted every second](https://docs.google.com/spreadsheets/d/1hGyC8tSivtZqjlu8aQgjG0pKfKc0L0RO0leMfjPADp0/edit#gid=0)*, and it's likely to stay that way forever, meaning that the supply inflation rate stays constant. Why? Consider the following points.
+*[a new grin is emitted every second](https://docs.google.com/spreadsheets/d/1hGyC8tSivtZqjlu8aQgjG0pKfKc0L0RO0leMfjPADp0/edit#gid=0)*, and will stay that way forever, meaning that the supply behaves like time since genesis.
 
 ## It's very close to Bitcoin in the first decade
 
@@ -17,14 +17,14 @@ Gold has historically had a linear emission, like Grin. [See this graph](https:/
 
 Every year that passes makes the overall dilution smaller. After 10 years, this falls below 10%. After 20, below 5%. After 25 years Grin will have 4% supply inflation, the same as Bitcoin 10 years after its genesis (2018).
 
-## It's highly likely that at least 2% of coins get lost per year
+## A small percentage of coins get lost every year
 
-Multiple studies have shown that a considerable amount of coins get lost, burnt and generally disappear from circulation with no chance to get them back. The rate at which coins get lost has been conservatively estimated at 2%, but is likely slightly higher. 
+Multiple studies have shown that a considerable amount of coins get lost, burnt and generally disappear from circulation with no chance to get them back. The rate at which coins get lost has been conservatively estimated at 2%.
 
 
 ## Tail emission may be required for long term stability
 
-Currencies with set supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
+Currencies with fixed supply are extremely experimental. Miners likely need incentives to secure the chain beyond only fees.
 
 ## Sound money has more to do with transparent emission than a capped supply
 
