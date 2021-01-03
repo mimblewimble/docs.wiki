@@ -1,4 +1,4 @@
-*[a new grin is emitted every second](https://docs.google.com/spreadsheets/d/1hGyC8tSivtZqjlu8aQgjG0pKfKc0L0RO0leMfjPADp0/edit#gid=0)*, and will stay that way forever, meaning that the supply behaves like time since genesis.
+A new grin is emitted *[every second](https://docs.google.com/spreadsheets/d/1hGyC8tSivtZqjlu8aQgjG0pKfKc0L0RO0leMfjPADp0/edit#gid=0)*, and emission will stay that way forever, meaning that the supply behaves like time since genesis.
 
 ## It's very close to Bitcoin in the first decade
 
