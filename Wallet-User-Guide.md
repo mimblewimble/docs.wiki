@@ -41,6 +41,7 @@ The information on this page is current as of release v3.0.0
     - [export_proof and verify_proof](#export_proof-and-verify_proof)
 - [Wallet Plugins](#wallet-plugins)
     - [Keybase](#keybase)
+- [System requirements](#system-requirements)
 
 # General Information
 
@@ -722,3 +723,11 @@ grin-wallet send <amount> -m keybase -d <recipient>
 ```
 
 Where recipient is a keybase username. If everything goes well the transaction is finalized and sent to the node for broadcasting.
+
+# System requirements
+
+Wallet requires `GLIBC_2.27`, you can check your system version by running
+
+```sh
+ldd --version
+```
