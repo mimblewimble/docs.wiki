@@ -726,7 +726,7 @@ Where recipient is a keybase username. If everything goes well the transaction i
 
 # System requirements
 
-Wallet requires `GLIBC_2.27`, you can check your system version by running
+Wallet requires `GLIBC_2.27` or higher, you can check your system version by running
 
 ```sh
 ldd --version
