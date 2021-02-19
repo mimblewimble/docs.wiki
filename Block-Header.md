@@ -27,7 +27,7 @@ General format of a **Proof Of Work** in a MimbleWimble/Grin:
 | total_difficulty   | Total accumulated difficulty since genesis block | 8 bytes  |
 | secondary_scaling   | Variable difficulty scaling factor for secondary proof of work  | 4 bytes  |
 | nonce | Nonce increment used to mine this block. | 8 bytes  |
-| proof   | Proof of work data | cuckoo_size: 1byte<br>cuckoo_solution of C29: 42&lowast;29 bits=153 bytes<br>cuckoo_solution of C31: 42&lowast;31 bits=163 bytes<br>cuckoo_solution of C32: 42&lowast;32 bits=168 bytes  |
+| proof   | Proof of work data | edge_bits: 1byte<br>cuckoo_solution of C29: 42&lowast;29 bits=153 bytes<br>cuckoo_solution of C31: 42&lowast;31 bits=163 bytes<br>cuckoo_solution of C32: 42&lowast;32 bits=168 bytes  |
 |   |   | Sub-Total: **174** bytes for C29 and **184/189** bytes for C31/C32  |
 
 
