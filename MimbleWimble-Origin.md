@@ -95,7 +95,7 @@
     Attached to this output is a rangeproof which proves that v is in [0, 2^64], so
     that user cannot exploit the blinding to produce overflow attacks, etc.
 
-    To validate a transaction, the verifer will add commitments for all outputs, plus
+    To validate a transaction, the verifier will add commitments for all outputs, plus
     f*H (f here is the transaction fee which is given explicitly) and subtracts all
     input commitments. The result must be 0, which proves that no amount was created
     or destroyed overall.
