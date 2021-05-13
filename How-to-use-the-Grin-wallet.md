@@ -86,7 +86,7 @@ This will create a transaction file called `my_grin_transaction.tx` in the curre
 
 ### Send the transaction file to the recipient
 
-Send this file through whatever means you like (email, ftp) to the intended recipient. The recipient will have to perform their part of the transaction in their wallet, and send the file back to you. See [Receiving a transaction file](#via-file) below.
+Send this file through whichever method you like (email, ftp) to the intended recipient. The recipient will have to perform their part of the transaction in their wallet, and send the file back to you. See [Receiving a transaction file](#via-file) below.
 
 ### Finalize the transaction
 
