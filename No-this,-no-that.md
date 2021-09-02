@@ -5,6 +5,7 @@ no transaction history
 no reward halvings
 no supply cap
 no trusted setup
+no checkpoints
 no ring signatures
 no moon math
 no hashcash
