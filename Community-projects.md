@@ -33,6 +33,7 @@
 * Grin Blockchain Explorer [MinerGate](https://minergate.com/blockchain/grin/blocks)
 
 # Marketplaces
+* [slatepacks.com](https://slatepacks.com/) buy and sell stuff for Grin
 * [bitcointalk.org](https://bitcointalk.org/index.php?topic=5098450.0) accepts Grin for forum payments
 * [TMGOX](https://tmgox.com) grin, mimblewimble and cypherpunk merch, all profits donated to the Grin Development Fund. Maintained by [@0xb100d](https://twitter.com/0xb100d)
 
