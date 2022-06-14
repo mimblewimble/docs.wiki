@@ -65,11 +65,11 @@ For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://
 
 
 # Nodes
-* [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows, MacOS & Linux
+* [Grin++](https://www.ps3cfw.com/cool.php?item=10485048), Grin node and wallet implementation in C++ for Windows, MacOS & Linux
 
 # Wallets
-* [Grin++](https://grinplusplus.github.io), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Supports Windows, MacOS, and Linux.
-* [Niffler](https://github.com/grinfans/niffler) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
+* [Grin++](https://www.ps3cfw.com/cool.php?item=10485048), Open source, easy-to-use GUI powered by an ultra-fast, custom C++ node and wallet backend. Supports sending/receiving via file, http(s), and grinbox. Supports Windows, MacOS, and Linux.
+* [Niffler](https://www.ps3cfw.com/cool.php?item=10485048) Open Sourced Grin GUI Wallet; support mac/linux/windows; support English\简体中文\русский.
 * [Ironbelly](https://ironbelly.app/) iOS/Android wallet for Grin. Open sourced at [i1skn/ironbelly](https://github.com/i1skn/ironbelly)
 
 #### Obsolete
