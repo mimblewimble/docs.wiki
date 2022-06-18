@@ -3,34 +3,34 @@
 
 # Exchanges
 ## Support deposit, withdraw, and trading
-* [Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))
+* ~~[Poloniex](https://www.poloniex.com/) ([_Announcement_](https://blog.circle.com/2019/02/14/poloniex-welcomes-grin/))~~
 * [Kucoin](https://www.kucoin.com/) ([_Announcement_](https://news.kucoin.com/en/grin-grin-gets-listed-on-kucoin/))
 * [BitForex](https://www.bitforex.com/)
 * [Hotbit](https://hotbit.io)
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
-* [Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
-* [HBTC](https://www.hbtc.com/)
+* ~~[Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
+* ~~[HBTC](https://www.hbtc.com/)~~
 * [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
-* [ChainRift](https://www.chainrift.com/)
-* [Kaiserex](https://www.kaiserex.com/) 
-* [BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))
+* ~~[ChainRift](https://www.chainrift.com/)~~
+* ~~[Kaiserex](https://www.kaiserex.com/)~~ 
+* ~~[BigONE](https://big.one/) ([_Announcement_](https://bigone.zendesk.com/hc/en-us/articles/360015737174-BigONE-has-Listed-GRIN-USDT-GRIN-BTC-Trading-Pairs))~~
 * [TradeOgre](https://tradeogre.com/)
 
 ## Support deposit and trading
-* [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))
-* [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))
-* [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))
-* [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
-* [qTrade](https://qtrade.io/) US based exchange. BTC base pair.
+* ~~ [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))~~
+* ~~ [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))~~
+* ~~ [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))~~
+*    [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
+* ~~ [qTrade](https://qtrade.io/) US based exchange. BTC base pair.~~
 
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi) ([_floonet_](https://floonet.grinexplorer.net/))
   * [GrinMint.com/explorer](https://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)
   * [Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com
-* [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
-* [Blockscan](https://grin.blockscan.com/) by the same team behind *Etherscan*
-* Grin Blockchain Explorer [MinerGate](https://minergate.com/blockchain/grin/blocks)
+  * [GrinScan](https://grinscan.net) maintained by @jaspervdm ([_floonet_](https://floonet.grinscan.net/))
+  * [Blockscan](https://grin.blockscan.com/) by the same team behind *Etherscan*
+  * [ScanGrinMoney](https://scan.grin.money/)
 
 # Marketplaces
 * [slatepacks.com](https://slatepacks.com/) buy and sell stuff for Grin
@@ -56,13 +56,15 @@
 For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
 
 * [GrinMint](https://www.grinmint.com)
-* [Sparkpool](https://sparkpool.com)
-* [F2Pool](https://www.f2pool.com)
+*  ~~[Sparkpool](https://sparkpool.com) ~~
+*  ~~ [F2Pool](https://www.f2pool.com) ~~
 * [WoolyPooly](https://woolypooly.com)
-* [BTC.com](https://pool.btc.com)
+*  ~~[BTC.com](https://pool.btc.com) ~~
 * [2Miners](https://2miners.com)
-* [MinerGate](https://minergate.com)
-
+*  ~~[MinerGate](https://minergate.com) ~~
+* [Alwaysvip](https://pool.always.vip)
+* [GaeaPool](https://gaeapool.com)
+* [Easygrin](https://pool.easygrin.org)  
 
 # Nodes
 * [Grin++](https://github.com/GrinPlusPlus/GrinPlusPlus), Grin node and wallet implementation in C++ for Windows, MacOS & Linux
