@@ -8,7 +8,7 @@
 * [BitForex](https://www.bitforex.com/)
 * [Hotbit](https://hotbit.io)
 * [Gate.io](https://www.gate.io/) ([_Announcement_](https://www.gate.io/article/16751))
-* ~~[Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))
+* ~~[Bittrex](https://international.bittrex.com) ([_Announcement_](https://bittrex.zendesk.com/hc/en-us/articles/360022902072-Deposit-and-Trade-Grin-on-Bittrex-International))~~
 * ~~[HBTC](https://www.hbtc.com/)~~
 * [HitBTC](https://hitbtc.com/) ([_Announcement_](https://blog.hitbtc.com/grin-launch-announcement/))
 * ~~[ChainRift](https://www.chainrift.com/)~~
