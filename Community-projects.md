@@ -17,12 +17,11 @@
 * [TradeOgre](https://tradeogre.com/)
 
 ## Support deposit and trading
-* ~~ [A1 Exchange](https://a1.exchange) ([_Grin Analysis_](https://a1.exchange/analyses/grin))~~
-* ~~ [Bgogo](https://bgogo.com/) ([_Announcement_](https://bgogohelp.zendesk.com/hc/en-us/articles/360021879232-Bgogo-Lists-GRIN-ETH-GRIN-BTC-Trading-Pair))~~
-* ~~ [Deex.Exchange](https://deex.exchange/), decentralized ([_Announcement and instructions_](https://deex.blog/2019/01/25/grin-private-coin-listing-on-deex-eng/))~~
-*    [GrinPay](https://grinpay.org/) Trade Grin on Stellar DEX
-* ~~ [qTrade](https://qtrade.io/) US based exchange. BTC base pair.~~
-
+* [TradeOgre](https://tradeogre.com/markets)
+* [Gate.io](https://www.gate.io/)
+* 
+* 
+*    
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi) ([_floonet_](https://floonet.grinexplorer.net/))
@@ -56,12 +55,8 @@
 For a comparison of all the different pool hashrates, see [Cuckaroo-29](https://miningpoolstats.stream/grin-c29) and [Cuckatoo-31](https://miningpoolstats.stream/grin-c31).
 
 * [GrinMint](https://www.grinmint.com)
-*  ~~[Sparkpool](https://sparkpool.com) ~~
-*  ~~ [F2Pool](https://www.f2pool.com) ~~
 * [WoolyPooly](https://woolypooly.com)
-*  ~~[BTC.com](https://pool.btc.com) ~~
 * [2Miners](https://2miners.com)
-*  ~~[MinerGate](https://minergate.com) ~~
 * [Alwaysvip](https://pool.always.vip)
 * [GaeaPool](https://gaeapool.com)
 * [Easygrin](https://pool.easygrin.org)  
