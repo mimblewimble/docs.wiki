@@ -8,7 +8,7 @@ no trusted setup
 no checkpoints
 no ring signatures
 no moon math
-no hashcash
+no symmetric PoW
 no ASIC aversion
 no ICO
 no premine
@@ -19,6 +19,8 @@ no masternodes
 no middlemen
 no partnerships
 no room for spam
+no ordinals
+no NFTs
 no staking
 no coin burning
 no drama
