@@ -2,6 +2,7 @@
 no on-chain addresses
 no visible amounts
 no transaction history
+no bloat
 no reward halvings
 no supply cap
 no trusted setup
@@ -9,7 +10,7 @@ no checkpoints
 no ring signatures
 no moon math
 no symmetric PoW
-no ASIC aversion
+no ASIC resistance
 no ICO
 no premine
 no instamine
@@ -23,5 +24,5 @@ no ordinals
 no NFTs
 no staking
 no coin burning
-no drama
+no bs
 `````
