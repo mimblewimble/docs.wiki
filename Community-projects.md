@@ -24,7 +24,7 @@
 *    
 # Explorers 
 * Grin Explorer [GitHub](https://github.com/mimblewimble/grin-explorer)
-  * [Grincoin.org](https://grincoin.org/) by [aglkm] (https://github.com/aglkm/grin-explorer)
+  * [Grincoin.org](https://grincoin.org/) by [aglkm](https://github.com/aglkm/grin-explorer)
   * [GrinExplorer.net](https://grinexplorer.net/) by [@hendi](https://twitter.com/hendi) ([_floonet_](https://floonet.grinexplorer.net/))
   * ~~[GrinMint.com/explorer](https://grinmint.com/explorer/) by [BlockCypher](https://www.blockcypher.com/)~~
   * ~~[Grin-Fans.org](http://www.grin-fans.org) (English\chinese 简体中文 version) by xiaojay@gmail.com~~
