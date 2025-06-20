@@ -33,9 +33,9 @@ Check out our website, forum, and the mailing list:
 * [Forum](https://forum.grin.mw/)
 * [Mailing list](https://launchpad.net/~mimblewimble)
 
-Follow us on Twitter:
-* [Grin Council account](https://twitter.com/grincouncil)
-* [Retweeter bot](https://twitter.com/grinmw) collects mailing list posts.
+Follow us on Telegram:
+* [Grinprivacy](https://t.me/grinprivacy/1)
+* [Grin Council public](https://t.me/Grin_Governance)
 
 ## Philosophy
 
