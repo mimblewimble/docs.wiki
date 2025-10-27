@@ -19,7 +19,7 @@ no mining tax
 no masternodes
 no middlemen
 no partnerships
-no room for spam
+no much room for spam
 no ordinals
 no NFTs
 no staking
